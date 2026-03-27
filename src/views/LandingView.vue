@@ -1,14 +1,13 @@
 <template>
   <div class="landing">
 
-    <!-- ── Hero ─────────────────────────────────────────────────────────── -->
     <section class="hero">
       <img src="/logo_uqbar.png" alt="uqbar" class="hero-logo" />
       <h1 class="hero-title">uqbar</h1>
       <p class="hero-sub">la mappa delle tue prossime letture</p>
       <p class="hero-desc">
-        Un sistema di raccomandazione che impara dai tuoi gusti — senza pubblicità,
-        senza case editrici, senza algoritmi nascosti.
+        Un sistema di raccomandazione che impara dai tuoi gusti letterari per
+        suggerirti libri che amerai
       </p>
       <div class="hero-cta">
         <RouterLink :to="{ name: 'signup' }" class="btn btn-accent btn-lg">Inizia ora</RouterLink>
@@ -16,43 +15,41 @@
       </div>
     </section>
 
-    <!-- ── Stats catalogo ─────────────────────────────────────────────── -->
     <section class="stats-section">
       <p class="section-eyebrow">Il catalogo</p>
       <div class="stats-grid">
         <div class="stat-card">
-          <span class="stat-number">867</span>
+          <span class="stat-number">{{ catalogStats?.total ?? '-' }}</span>
           <span class="stat-label">libri selezionati</span>
         </div>
         <div class="stat-card">
-          <span class="stat-number">32</span>
+          <span class="stat-number">{{ catalogStats?.nats ?? '-' }}</span>
           <span class="stat-label">nazionalità</span>
         </div>
         <div class="stat-card">
-          <span class="stat-number">9</span>
+          <span class="stat-number">{{ catalogStats?.periods ?? '-' }}</span>
           <span class="stat-label">periodi storici</span>
         </div>
         <div class="stat-card">
-          <span class="stat-number">42</span>
+          <span class="stat-number">{{ catalogStats?.genres ?? '-' }}</span>
           <span class="stat-label">generi</span>
         </div>
         <div class="stat-card">
-          <span class="stat-number">28</span>
+          <span class="stat-number">{{ catalogStats?.moods ?? '-' }}</span>
           <span class="stat-label">atmosfere</span>
         </div>
         <div class="stat-card">
-          <span class="stat-number">25</span>
+          <span class="stat-number">{{ catalogStats?.styles ?? '-' }}</span>
           <span class="stat-label">stili narrativi</span>
         </div>
       </div>
     </section>
 
-    <!-- ── Vocabolario pill cloud ──────────────────────────────────────── -->
     <section class="vocab-section">
       <p class="section-eyebrow">Il vocabolario</p>
       <h2 class="section-title">Ogni libro è descritto con precisione</h2>
       <p class="section-body">
-        Niente stelle, niente voti medi. Ogni libro viene classificato con un vocabolario
+        Ogni libro viene classificato con un vocabolario
         chiuso di attributi — genere, atmosfera, stile, ritmo, lunghezza, complessità —
         che il motore usa per costruire la tua impronta di lettura.
       </p>
@@ -63,7 +60,6 @@
       </div>
     </section>
 
-    <!-- ── Pillar cards ────────────────────────────────────────────────── -->
     <section class="pillars-section">
       <p class="section-eyebrow">Come funziona</p>
       <div class="pillars-grid">
@@ -73,16 +69,17 @@
           <p class="pillar-body">
             Ogni like, skip e preferenza costruisce un vettore del tuo profilo.
             Il motore content-based calcola la similarità coseno tra quel vettore
-            e ogni libro del catalogo — nessun dato di altri utenti, solo i tuoi.
+            e ogni libro del catalogo.
           </p>
         </div>
         <div class="pillar-card">
           <span class="pillar-icon">◌</span>
-          <h3 class="pillar-title">Nessuna agenda nascosta</h3>
+          <h3 class="pillar-title">Il tuo gusto, non la media</h3>
           <p class="pillar-body">
-            Non siamo una libreria. Non abbiamo accordi con editori.
-            Nessun libro paga per essere mostrato: l'ordine dipende solo
-            da quanto si avvicina a ciò che ami leggere.
+            I sistemi collaborativi convergono verso ciò che piace alla
+            maggioranza - e finiscono per raccomandare sempre gli stessi
+            bestseller. Uqbar usa solo il tuo vettore personale: nessun
+            dato di altri utenti influenza le tue raccomandazioni.
           </p>
         </div>
         <div class="pillar-card">
@@ -97,7 +94,6 @@
       </div>
     </section>
 
-    <!-- ── Modalità ────────────────────────────────────────────────────── -->
     <section class="modes-section">
       <p class="section-eyebrow">Due modalità</p>
       <div class="modes-grid">
@@ -118,11 +114,10 @@
       </div>
     </section>
 
-    <!-- ── Footer CTA ───────────────────────────────────────────────────── -->
     <section class="footer-cta">
       <h2 class="footer-cta-title">Pronto a scoprire il prossimo libro?</h2>
       <RouterLink :to="{ name: 'signup' }" class="btn btn-accent btn-lg">
-        Crea il tuo profilo — è gratis
+        Crea il tuo profilo - è gratis
       </RouterLink>
       <p class="footer-links">
         <RouterLink :to="{ name: 'dataset' }">Esplora il catalogo</RouterLink>
@@ -135,6 +130,25 @@
 </template>
 
 <script setup lang="ts">
+import { computed, onMounted } from 'vue'
+import { useBooks } from '@/composables/useBooks'
+
+const { books, ensureLoaded } = useBooks()
+onMounted(() => ensureLoaded())
+
+const catalogStats = computed(() => {
+  const b = books.value
+  if (!b.length) return null
+  return {
+    total:      b.length,
+    nats:       new Set(b.map(x => x.author_nationality)).size,
+    periods:    new Set(b.map(x => x.historical_period)).size,
+    genres:     new Set(b.flatMap(x => x.genres)).size,
+    moods:      new Set(b.flatMap(x => x.mood)).size,
+    styles:     new Set(b.flatMap(x => x.style)).size,
+  }
+})
+
 const sampleTags = [
   { label: 'Narrativa',         type: 'genre' },
   { label: 'Fantasy',           type: 'genre' },
