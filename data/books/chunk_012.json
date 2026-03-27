@@ -1,0 +1,1755 @@
+[
+  {
+    "id": "de-carlo-treno-di-panna",
+    "title": "Treno di panna",
+    "author": "Andrea De Carlo",
+    "year": 1981,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "freedom",
+      "society",
+      "alienation",
+      "desire",
+      "youth",
+      "immigration",
+      "consumerism"
+    ],
+    "mood": [
+      "sardonic",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "de-carlo-uccelli-da-gabbia",
+    "title": "Uccelli da gabbia e da voliera",
+    "author": "Andrea De Carlo",
+    "year": 1982,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "freedom",
+      "conformity",
+      "society",
+      "alienation",
+      "identity",
+      "nature",
+      "solitude"
+    ],
+    "mood": [
+      "sardonic",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "tomizza-la-miglior-vita",
+    "title": "La miglior vita",
+    "author": "Fulvio Tomizza",
+    "year": 1977,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "identity",
+      "exile",
+      "history",
+      "coexistence",
+      "community",
+      "belonging",
+      "memory",
+      "tradition"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "linear"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lodoli-i-pretendenti",
+    "title": "I pretendenti",
+    "author": "Marco Lodoli",
+    "year": 1990,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "youth",
+      "society",
+      "boredom",
+      "identity",
+      "alienation",
+      "desire",
+      "conformity"
+    ],
+    "mood": [
+      "sardonic",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "morante-menzogna-sortilegio",
+    "title": "Menzogna e sortilegio",
+    "author": "Elsa Morante",
+    "year": 1948,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "family",
+      "obsession",
+      "illusion",
+      "memory",
+      "love",
+      "myth",
+      "identity",
+      "self_deception"
+    ],
+    "mood": [
+      "haunting",
+      "intense",
+      "melancholic",
+      "lyrical"
+    ],
+    "style": [
+      "maximalist",
+      "dense",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "veronesi-terre-rare",
+    "title": "Terre rare",
+    "author": "Sandro Veronesi",
+    "year": 2021,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "family",
+      "love",
+      "loss",
+      "society",
+      "identity",
+      "crisis",
+      "life",
+      "humanity"
+    ],
+    "mood": [
+      "bittersweet",
+      "contemplative",
+      "warm"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "maraini-la-lunga-vita-di-marianna",
+    "title": "La lunga vita di Marianna Ucrìa",
+    "author": "Dacia Maraini",
+    "year": 1990,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "feminism",
+      "silence",
+      "oppression",
+      "identity",
+      "disability",
+      "history",
+      "freedom",
+      "body"
+    ],
+    "mood": [
+      "intense",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "jahier-relazione-a-nome",
+    "title": "Con me e con gli alpini",
+    "author": "Piero Jahier",
+    "year": 1919,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "war",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "community",
+      "identity",
+      "humanity",
+      "solidarity",
+      "poverty",
+      "duty",
+      "courage"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "warm"
+    ],
+    "style": [
+      "fragmented",
+      "poetic",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "franzen-freedom",
+    "title": "Freedom",
+    "author": "Jonathan Franzen",
+    "year": 2010,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "marriage",
+      "family",
+      "freedom",
+      "society",
+      "identity",
+      "politics",
+      "ecology",
+      "conformity"
+    ],
+    "mood": [
+      "intense",
+      "sardonic",
+      "contemplative"
+    ],
+    "style": [
+      "maximalist",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "eugenides-middlesex",
+    "title": "Middlesex",
+    "author": "Jeffrey Eugenides",
+    "year": 2002,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "gender",
+      "immigration",
+      "family",
+      "history",
+      "sexuality",
+      "coming_of_age",
+      "legacy"
+    ],
+    "mood": [
+      "epic",
+      "bittersweet",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "non_linear",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lahiri-omonimo",
+    "title": "Lo stesso mare",
+    "author": "Jhumpa Lahiri",
+    "year": 2003,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "immigration",
+      "identity",
+      "family",
+      "belonging",
+      "coming_of_age",
+      "tradition",
+      "loss",
+      "nostalgia"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "saunders-lincoln-nel-bardo",
+    "title": "Lincoln nel Bardo",
+    "author": "George Saunders",
+    "year": 2017,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "fantasy"
+    ],
+    "themes": [
+      "death",
+      "grief",
+      "history",
+      "parenthood",
+      "war",
+      "humanity",
+      "spirituality",
+      "loss"
+    ],
+    "mood": [
+      "haunting",
+      "melancholic",
+      "bittersweet"
+    ],
+    "style": [
+      "experimental",
+      "fragmented",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "powers-albero-della-vita",
+    "title": "L'albero della vita",
+    "author": "Richard Powers",
+    "year": 2018,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "humanity",
+      "survival",
+      "ecology",
+      "science",
+      "community",
+      "solidarity",
+      "time",
+      "consciousness"
+    ],
+    "mood": [
+      "lyrical",
+      "epic",
+      "contemplative"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "mccarthy-suttree",
+    "title": "Suttree",
+    "author": "Cormac McCarthy",
+    "year": 1979,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "survival",
+      "solitude",
+      "society",
+      "alcoholism",
+      "identity",
+      "death",
+      "poverty",
+      "life"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "lyrical"
+    ],
+    "style": [
+      "dense",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "ishiguro-il-gigante-sepolto",
+    "title": "Il gigante sepolto",
+    "author": "Kazuo Ishiguro",
+    "year": 2015,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "fantasy"
+    ],
+    "themes": [
+      "memory",
+      "loss",
+      "love",
+      "aging",
+      "war",
+      "legend",
+      "time",
+      "identity"
+    ],
+    "mood": [
+      "melancholic",
+      "haunting",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "swift-ultima-gita",
+    "title": "L'ultima gita",
+    "author": "Graham Swift",
+    "year": 1996,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "family",
+      "death",
+      "grief",
+      "identity",
+      "aging",
+      "tradition",
+      "regret"
+    ],
+    "mood": [
+      "melancholic",
+      "bittersweet",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "handke-infelicita-senza-desideri",
+    "title": "L'ora del vero sentire",
+    "author": "Peter Handke",
+    "year": 1975,
+    "original_language": "de",
+    "author_nationality": "austrian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "consciousness",
+      "alienation",
+      "identity",
+      "reality",
+      "solitude",
+      "transformation",
+      "existence"
+    ],
+    "mood": [
+      "unsettling",
+      "contemplative",
+      "intense"
+    ],
+    "style": [
+      "experimental",
+      "philosophical",
+      "fragmented"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "jelinek-voglia",
+    "title": "Voglia",
+    "author": "Elfriede Jelinek",
+    "year": 1989,
+    "original_language": "de",
+    "author_nationality": "austrian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "sexuality",
+      "power",
+      "violence",
+      "gender",
+      "society",
+      "body",
+      "oppression",
+      "desire"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "intense"
+    ],
+    "style": [
+      "experimental",
+      "visceral",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "kehlmann-misurare-il-mondo",
+    "title": "Misurare il mondo",
+    "author": "Daniel Kehlmann",
+    "year": 2005,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "knowledge",
+      "ambition",
+      "science",
+      "identity",
+      "civilization",
+      "humor",
+      "journey",
+      "legacy"
+    ],
+    "mood": [
+      "sardonic",
+      "humorous",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "pelevin-omon-ra",
+    "title": "Omon Ra",
+    "author": "Viktor Pelevin",
+    "year": 1992,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "contemporary",
+    "genres": [
+      "satire",
+      "literary_fiction",
+      "absurdist"
+    ],
+    "themes": [
+      "freedom",
+      "politics",
+      "illusion",
+      "society",
+      "identity",
+      "conspiracy",
+      "courage",
+      "bureaucracy"
+    ],
+    "mood": [
+      "sardonic",
+      "dark",
+      "absurd"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "dry"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "perec-la-vita-istruzioni-per-luso",
+    "title": "La vita istruzioni per l'uso",
+    "author": "Georges Perec",
+    "year": 1978,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "life",
+      "obsession",
+      "art",
+      "time",
+      "storytelling",
+      "community",
+      "memory",
+      "creativity"
+    ],
+    "mood": [
+      "playful",
+      "contemplative",
+      "sardonic"
+    ],
+    "style": [
+      "experimental",
+      "maximalist",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "queneau-zazie-nel-metro",
+    "title": "Zazie nel metrò",
+    "author": "Raymond Queneau",
+    "year": 1959,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "freedom",
+      "identity",
+      "society",
+      "humor",
+      "language",
+      "youth",
+      "rebellion"
+    ],
+    "mood": [
+      "playful",
+      "humorous",
+      "sardonic"
+    ],
+    "style": [
+      "experimental",
+      "colloquial",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "multaschen-simple-storys",
+    "title": "Simple Storys",
+    "author": "Ingo Schulze",
+    "year": 1998,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "contemporary",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "society",
+      "transformation",
+      "identity",
+      "community",
+      "loneliness",
+      "history",
+      "decline"
+    ],
+    "mood": [
+      "melancholic",
+      "sardonic",
+      "contemplative"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "couperus-piccole-zieleni",
+    "title": "Piccole anime",
+    "author": "Louis Couperus",
+    "year": 1901,
+    "original_language": "nl",
+    "author_nationality": "dutch",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "family",
+      "society",
+      "conformity",
+      "tragedy",
+      "class",
+      "hypocrisy",
+      "fate",
+      "suffering"
+    ],
+    "mood": [
+      "melancholic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "psychological",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "seferis-mithistorema",
+    "title": "Mitistòrima",
+    "author": "Giorgos Seferis",
+    "year": 1935,
+    "original_language": "el",
+    "author_nationality": "greek",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "poetry"
+    ],
+    "themes": [
+      "exile",
+      "history",
+      "myth",
+      "identity",
+      "loss",
+      "time",
+      "memory",
+      "loneliness"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "haunting"
+    ],
+    "style": [
+      "poetic",
+      "lyrical",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "obreht-la-moglie-della-tigre",
+    "title": "La moglie della tigre",
+    "author": "Téa Obreht",
+    "year": 2011,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "myth",
+      "memory",
+      "family",
+      "legend",
+      "history",
+      "death",
+      "identity"
+    ],
+    "mood": [
+      "atmospheric",
+      "haunting",
+      "melancholic"
+    ],
+    "style": [
+      "non_linear",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "pamuk-il-museo-dellinnocenza",
+    "title": "Il museo dell'innocenza",
+    "author": "Orhan Pamuk",
+    "year": 2008,
+    "original_language": "tr",
+    "author_nationality": "turkish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "obsession",
+      "memory",
+      "identity",
+      "society",
+      "tradition",
+      "loss",
+      "time"
+    ],
+    "mood": [
+      "melancholic",
+      "nostalgic",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "de-aanslag",
+    "title": "L'attentato",
+    "author": "Harry Mulisch",
+    "year": 1982,
+    "original_language": "nl",
+    "author_nationality": "dutch",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "trauma",
+      "guilt",
+      "memory",
+      "history",
+      "identity",
+      "fate",
+      "survival"
+    ],
+    "mood": [
+      "dark",
+      "haunting",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "linear"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "de-ontdekking-van-de-hemel",
+    "title": "La scoperta del cielo",
+    "author": "Harry Mulisch",
+    "year": 1992,
+    "original_language": "nl",
+    "author_nationality": "dutch",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "philosophy"
+    ],
+    "themes": [
+      "knowledge",
+      "god",
+      "fate",
+      "friendship",
+      "science",
+      "humanity",
+      "consciousness",
+      "myth"
+    ],
+    "mood": [
+      "epic",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "turks-fruit",
+    "title": "Carne viva",
+    "author": "Jan Wolkers",
+    "year": 1969,
+    "original_language": "nl",
+    "author_nationality": "dutch",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "loss",
+      "grief",
+      "sexuality",
+      "body",
+      "illness",
+      "death",
+      "desire"
+    ],
+    "mood": [
+      "intense",
+      "visceral",
+      "melancholic"
+    ],
+    "style": [
+      "visceral",
+      "accessible",
+      "poetic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "de-avonden",
+    "title": "Le serate",
+    "author": "Gerard Reve",
+    "year": 1947,
+    "original_language": "nl",
+    "author_nationality": "dutch",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "boredom",
+      "alienation",
+      "solitude",
+      "youth",
+      "society",
+      "consciousness",
+      "family",
+      "despair"
+    ],
+    "mood": [
+      "bleak",
+      "sardonic",
+      "dark"
+    ],
+    "style": [
+      "dry",
+      "minimalist",
+      "ironic"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "het-gouden-ei",
+    "title": "L'uovo d'oro",
+    "author": "Tim Krabbé",
+    "year": 1984,
+    "original_language": "nl",
+    "author_nationality": "dutch",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "thriller",
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "obsession",
+      "loss",
+      "evil",
+      "survival",
+      "consciousness",
+      "fate",
+      "crime",
+      "grief"
+    ],
+    "mood": [
+      "tense",
+      "dark",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "linear"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "het-verdriet-van-belgie",
+    "title": "Il dolore del Belgio",
+    "author": "Hugo Claus",
+    "year": 1983,
+    "original_language": "nl",
+    "author_nationality": "belgian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "war",
+      "childhood",
+      "identity",
+      "history",
+      "family",
+      "racism",
+      "society",
+      "shame"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "sardonic"
+    ],
+    "style": [
+      "maximalist",
+      "dense",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "la-promesse-de-laube",
+    "title": "La promessa dell'alba",
+    "author": "Romain Gary",
+    "year": 1960,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "autobiography",
+      "literary_fiction"
+    ],
+    "themes": [
+      "motherhood",
+      "love",
+      "war",
+      "identity",
+      "courage",
+      "devotion",
+      "ambition",
+      "nostalgia"
+    ],
+    "mood": [
+      "warm",
+      "bittersweet",
+      "humorous"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "les-gommes-robbe-grillet",
+    "title": "Le gomme",
+    "author": "Alain Robbe-Grillet",
+    "year": 1953,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "mystery",
+      "postmodern"
+    ],
+    "themes": [
+      "reality",
+      "time",
+      "identity",
+      "crime",
+      "consciousness",
+      "myth",
+      "deception"
+    ],
+    "mood": [
+      "mysterious",
+      "unsettling",
+      "contemplative"
+    ],
+    "style": [
+      "experimental",
+      "non_linear",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "la-modification-butor",
+    "title": "La modificazione",
+    "author": "Michel Butor",
+    "year": 1957,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "marriage",
+      "consciousness",
+      "ambiguity",
+      "memory",
+      "time",
+      "alienation"
+    ],
+    "mood": [
+      "contemplative",
+      "unsettling",
+      "intense"
+    ],
+    "style": [
+      "experimental",
+      "philosophical",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "second_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "soldados-de-salamina",
+    "title": "Soldati di Salamina",
+    "author": "Javier Cercas",
+    "year": 2001,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "history",
+      "courage",
+      "memory",
+      "truth",
+      "dignity",
+      "politics",
+      "storytelling"
+    ],
+    "mood": [
+      "contemplative",
+      "bittersweet",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "anatomia-de-un-instante",
+    "title": "Anatomia di un istante",
+    "author": "Javier Cercas",
+    "year": 2009,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "politics",
+      "courage",
+      "history",
+      "justice",
+      "power",
+      "duty",
+      "truth",
+      "dignity"
+    ],
+    "mood": [
+      "contemplative",
+      "tense",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "philosophical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "el-corazon-helado",
+    "title": "Il cuore ghiacciato",
+    "author": "Almudena Grandes",
+    "year": 2007,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "memory",
+      "family",
+      "history",
+      "betrayal",
+      "identity",
+      "secrets",
+      "justice"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "vila-matas-historia-abreviada",
+    "title": "Storia abbreviata della letteratura portatile",
+    "author": "Enrique Vila-Matas",
+    "year": 1985,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern",
+      "essay"
+    ],
+    "themes": [
+      "literature",
+      "art",
+      "creativity",
+      "identity",
+      "storytelling",
+      "humor",
+      "freedom"
+    ],
+    "mood": [
+      "playful",
+      "sardonic",
+      "whimsical"
+    ],
+    "style": [
+      "experimental",
+      "ironic",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "prowadz-swoj-plug",
+    "title": "Guida il tuo aratro sulle ossa dei morti",
+    "author": "Olga Tokarczuk",
+    "year": 2009,
+    "original_language": "pl",
+    "author_nationality": "polish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "mystery",
+      "crime"
+    ],
+    "themes": [
+      "justice",
+      "nature",
+      "ecology",
+      "society",
+      "rebellion",
+      "aging",
+      "philosophy",
+      "cruelty"
+    ],
+    "mood": [
+      "sardonic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "philosophical"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "dom-dzienny-dom-nocny",
+    "title": "Casa di giorno, casa di notte",
+    "author": "Olga Tokarczuk",
+    "year": 1998,
+    "original_language": "pl",
+    "author_nationality": "polish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "community",
+      "memory",
+      "myth",
+      "history",
+      "identity",
+      "legend",
+      "time",
+      "spirituality"
+    ],
+    "mood": [
+      "atmospheric",
+      "dreamy",
+      "nostalgic"
+    ],
+    "style": [
+      "fragmented",
+      "lyrical",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "prolis-hlucna-samota",
+    "title": "Una solitudine troppo rumorosa",
+    "author": "Bohumil Hrabal",
+    "year": 1976,
+    "original_language": "cs",
+    "author_nationality": "czech",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "knowledge",
+      "literature",
+      "solitude",
+      "beauty",
+      "society",
+      "rebellion",
+      "art",
+      "work"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "erudite",
+      "philosophical",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "bavlnkari",
+    "title": "Bambini alla tintoria",
+    "author": "Bohumil Hrabal",
+    "year": 1954,
+    "original_language": "cs",
+    "author_nationality": "czech",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "community",
+      "work",
+      "humor",
+      "poverty",
+      "life",
+      "tradition",
+      "society",
+      "humanity"
+    ],
+    "mood": [
+      "humorous",
+      "warm",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "dialogue_driven"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  }
+]

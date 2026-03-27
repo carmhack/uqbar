@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "una-vita-violenta",
+    "title": "Una vita violenta",
+    "author": "Pier Paolo Pasolini",
+    "year": 1959,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "poverty",
+      "violence",
+      "identity",
+      "society",
+      "politics",
+      "youth",
+      "redemption",
+      "class"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "visceral"
+    ],
+    "style": [
+      "visceral",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "se-non-ora-quando",
+    "title": "Se non ora, quando?",
+    "author": "Primo Levi",
+    "year": 1982,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "war",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "survival",
+      "identity",
+      "freedom",
+      "community",
+      "courage",
+      "rebellion",
+      "belonging"
+    ],
+    "mood": [
+      "epic",
+      "intense",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "linear"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-noia-moravia",
+    "title": "La noia",
+    "author": "Alberto Moravia",
+    "year": 1960,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "boredom",
+      "desire",
+      "identity",
+      "love",
+      "obsession",
+      "alienation",
+      "society",
+      "art"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-ciociara",
+    "title": "La ciociara",
+    "author": "Alberto Moravia",
+    "year": 1957,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "survival",
+      "motherhood",
+      "violence",
+      "innocence",
+      "humanity",
+      "suffering",
+      "courage"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "visceral"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "colloquial"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "todo-modo",
+    "title": "Todo modo",
+    "author": "Leonardo Sciascia",
+    "year": 1974,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "mystery",
+      "political",
+      "satire",
+      "crime"
+    ],
+    "themes": [
+      "power",
+      "corruption",
+      "religion",
+      "politics",
+      "crime",
+      "society",
+      "evil",
+      "conspiracy"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-consiglio-degitto",
+    "title": "Il Consiglio d'Egitto",
+    "author": "Leonardo Sciascia",
+    "year": 1963,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "deception",
+      "power",
+      "history",
+      "truth",
+      "politics",
+      "society",
+      "justice",
+      "manipulation"
+    ],
+    "mood": [
+      "sardonic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "libera-nos-a-malo",
+    "title": "Libera nos a Malo",
+    "author": "Luigi Meneghello",
+    "year": 1963,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "autobiography",
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "childhood",
+      "community",
+      "tradition",
+      "identity",
+      "language",
+      "history",
+      "memory",
+      "belonging"
+    ],
+    "mood": [
+      "nostalgic",
+      "warm",
+      "humorous"
+    ],
+    "style": [
+      "colloquial",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "quer-pasticciaccio-brutto",
+    "title": "Quer pasticciaccio brutto de via Merulana",
+    "author": "Carlo Emilio Gadda",
+    "year": 1957,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "crime",
+      "literary_fiction",
+      "mystery"
+    ],
+    "themes": [
+      "truth",
+      "absurdism",
+      "corruption",
+      "identity",
+      "society",
+      "power",
+      "reality",
+      "language"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "absurd"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "experimental"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "le-libere-donne-di-magliano",
+    "title": "Le libere donne di Magliano",
+    "author": "Mario Tobino",
+    "year": 1953,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "autobiography"
+    ],
+    "themes": [
+      "madness",
+      "freedom",
+      "society",
+      "feminism",
+      "humanity",
+      "illness",
+      "solidarity",
+      "dignity"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "warm"
+    ],
+    "style": [
+      "lyrical",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "un-amore-buzzati",
+    "title": "Un amore",
+    "author": "Dino Buzzati",
+    "year": 1963,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "obsession",
+      "aging",
+      "desire",
+      "loneliness",
+      "illusion",
+      "sexuality",
+      "society"
+    ],
+    "mood": [
+      "melancholic",
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-prete-bello",
+    "title": "Il prete bello",
+    "author": "Goffredo Parise",
+    "year": 1954,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "childhood",
+      "identity",
+      "religion",
+      "community",
+      "innocence",
+      "desire",
+      "society",
+      "coming_of_age"
+    ],
+    "mood": [
+      "nostalgic",
+      "warm",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "lettera-a-un-bambino-mai-nato",
+    "title": "Lettera a un bambino mai nato",
+    "author": "Oriana Fallaci",
+    "year": 1975,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "motherhood",
+      "feminism",
+      "life",
+      "death",
+      "freedom",
+      "society",
+      "identity",
+      "existence"
+    ],
+    "mood": [
+      "intense",
+      "lyrical",
+      "dark"
+    ],
+    "style": [
+      "epistolary",
+      "confessional",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "un-uomo-fallaci",
+    "title": "Un uomo",
+    "author": "Oriana Fallaci",
+    "year": 1979,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "biography",
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "courage",
+      "freedom",
+      "love",
+      "politics",
+      "rebellion",
+      "identity",
+      "death",
+      "courage"
+    ],
+    "mood": [
+      "intense",
+      "epic",
+      "lyrical"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "la-donna-della-domenica",
+    "title": "La donna della domenica",
+    "author": "Carlo Fruttero, Franco Lucentini",
+    "year": 1972,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "crime",
+      "mystery",
+      "literary_fiction"
+    ],
+    "themes": [
+      "class",
+      "society",
+      "crime",
+      "truth",
+      "identity",
+      "community",
+      "power",
+      "secrets"
+    ],
+    "mood": [
+      "sardonic",
+      "mysterious",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "dialogue_driven"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "le-nozze-di-cadmo-e-armonia",
+    "title": "Le nozze di Cadmo e Armonia",
+    "author": "Roberto Calasso",
+    "year": 1988,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "essay",
+      "literary_fiction",
+      "philosophy"
+    ],
+    "themes": [
+      "myth",
+      "legend",
+      "consciousness",
+      "beauty",
+      "creativity",
+      "history",
+      "god",
+      "humanity"
+    ],
+    "mood": [
+      "lyrical",
+      "eerie",
+      "contemplative"
+    ],
+    "style": [
+      "erudite",
+      "lyrical",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "mythological",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "microcosmi-magris",
+    "title": "Microcosmi",
+    "author": "Claudio Magris",
+    "year": 1997,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "travel",
+      "essay"
+    ],
+    "themes": [
+      "identity",
+      "community",
+      "history",
+      "memory",
+      "belonging",
+      "tradition",
+      "time",
+      "coexistence"
+    ],
+    "mood": [
+      "contemplative",
+      "nostalgic",
+      "lyrical"
+    ],
+    "style": [
+      "erudite",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "venere-privata",
+    "title": "Venere privata",
+    "author": "Giorgio Scerbanenco",
+    "year": 1966,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "crime",
+      "noir",
+      "mystery"
+    ],
+    "themes": [
+      "crime",
+      "society",
+      "justice",
+      "violence",
+      "evil",
+      "truth",
+      "community",
+      "corruption"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "lultima-estate-a-roma",
+    "title": "L'ultima estate a Roma",
+    "author": "Gianfranco Calligarich",
+    "year": 1973,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "youth",
+      "love",
+      "loss",
+      "nostalgia",
+      "alienation",
+      "dreams",
+      "society",
+      "decline"
+    ],
+    "mood": [
+      "melancholic",
+      "nostalgic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "q-luther-blissett",
+    "title": "Q",
+    "author": "Luther Blissett",
+    "year": 1999,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "adventure",
+      "political"
+    ],
+    "themes": [
+      "religion",
+      "power",
+      "rebellion",
+      "conspiracy",
+      "identity",
+      "history",
+      "deception",
+      "freedom"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "tense"
+    ],
+    "style": [
+      "immersive",
+      "non_linear",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "nanni-balestrini-vogliamo-tutto",
+    "title": "Vogliamo tutto",
+    "author": "Nanni Balestrini",
+    "year": 1971,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "work",
+      "rebellion",
+      "class",
+      "politics",
+      "society",
+      "solidarity",
+      "anger",
+      "freedom"
+    ],
+    "mood": [
+      "visceral",
+      "intense",
+      "absurd"
+    ],
+    "style": [
+      "experimental",
+      "colloquial",
+      "fragmented"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "le-piccole-virtu",
+    "title": "Le piccole virtù",
+    "author": "Natalia Ginzburg",
+    "year": 1962,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "essay",
+      "memoir",
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "parenthood",
+      "identity",
+      "community",
+      "life",
+      "tradition",
+      "wisdom",
+      "childhood"
+    ],
+    "mood": [
+      "warm",
+      "contemplative",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "dacia-maraini-lettere-a-marina",
+    "title": "Lettere a Marina",
+    "author": "Dacia Maraini",
+    "year": 1981,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "feminism",
+      "love",
+      "identity",
+      "sexuality",
+      "politics",
+      "friendship",
+      "freedom",
+      "self_discovery"
+    ],
+    "mood": [
+      "intense",
+      "contemplative",
+      "lyrical"
+    ],
+    "style": [
+      "epistolary",
+      "accessible",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "giuseppe-pontiggia-la-grande-sera",
+    "title": "La grande sera",
+    "author": "Giuseppe Pontiggia",
+    "year": 1989,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "aging",
+      "mortality",
+      "identity",
+      "solitude",
+      "memory",
+      "time",
+      "society",
+      "decline"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "rosetta-loy-le-strade-di-polvere",
+    "title": "Le strade di polvere",
+    "author": "Rosetta Loy",
+    "year": 1987,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "history",
+      "memory",
+      "community",
+      "tradition",
+      "land",
+      "time",
+      "nostalgia"
+    ],
+    "mood": [
+      "nostalgic",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "lyrical",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "alberto-arbasino-fratelli-ditalia",
+    "title": "Fratelli d'Italia",
+    "author": "Alberto Arbasino",
+    "year": 1963,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "society",
+      "youth",
+      "sexuality",
+      "art",
+      "art",
+      "alienation",
+      "conformity"
+    ],
+    "mood": [
+      "sardonic",
+      "playful",
+      "intense"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "ironic"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "gli-occhiali-doro-bassani",
+    "title": "Gli occhiali d'oro",
+    "author": "Giorgio Bassani",
+    "year": 1958,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "racism",
+      "identity",
+      "solitude",
+      "community",
+      "shame",
+      "belonging",
+      "society",
+      "oppression"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "dark"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "pratolini-lo-scialo",
+    "title": "Lo scialo",
+    "author": "Vasco Pratolini",
+    "year": 1960,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "class",
+      "history",
+      "society",
+      "family",
+      "decline",
+      "power",
+      "community",
+      "tradition"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "maximalist"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-chute-camus",
+    "title": "La Chute",
+    "author": "Albert Camus",
+    "year": 1956,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "philosophy"
+    ],
+    "themes": [
+      "guilt",
+      "identity",
+      "deception",
+      "morality",
+      "consciousness",
+      "self_deception",
+      "truth",
+      "society"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "claustrophobic"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "les-mandarins",
+    "title": "Les Mandarins",
+    "author": "Simone de Beauvoir",
+    "year": 1954,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "politics",
+      "identity",
+      "feminism",
+      "freedom",
+      "love",
+      "society",
+      "solidarity",
+      "existence"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "bonjour-tristesse",
+    "title": "Bonjour tristesse",
+    "author": "Françoise Sagan",
+    "year": 1954,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance",
+      "coming_of_age"
+    ],
+    "themes": [
+      "love",
+      "desire",
+      "youth",
+      "freedom",
+      "jealousy",
+      "guilt",
+      "identity",
+      "loss"
+    ],
+    "mood": [
+      "melancholic",
+      "bittersweet",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "confessional"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "lamant-duras",
+    "title": "L'Amant",
+    "author": "Marguerite Duras",
+    "year": 1984,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "autobiography",
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "desire",
+      "colonialism",
+      "youth",
+      "memory",
+      "sexuality",
+      "identity",
+      "poverty"
+    ],
+    "mood": [
+      "lyrical",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "lyrical",
+      "fragmented",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "le-roi-des-aulnes",
+    "title": "Le Roi des Aulnes",
+    "author": "Michel Tournier",
+    "year": 1970,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "evil",
+      "myth",
+      "war",
+      "obsession",
+      "power",
+      "identity",
+      "childhood",
+      "fate"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "epic"
+    ],
+    "style": [
+      "erudite",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "tous-les-matins-du-monde",
+    "title": "Tous les matins du monde",
+    "author": "Pascal Quignard",
+    "year": 1991,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "art",
+      "death",
+      "solitude",
+      "creativity",
+      "silence",
+      "grief",
+      "spirituality",
+      "devotion"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "contemplative"
+    ],
+    "style": [
+      "minimalist",
+      "lyrical",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "desert-le-clezio",
+    "title": "Désert",
+    "author": "J.M.G. Le Clézio",
+    "year": 1980,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "freedom",
+      "colonialism",
+      "identity",
+      "migration",
+      "nature",
+      "survival",
+      "exile",
+      "belonging"
+    ],
+    "mood": [
+      "epic",
+      "lyrical",
+      "atmospheric"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "les-particules-elementaires",
+    "title": "Les Particules élémentaires",
+    "author": "Michel Houellebecq",
+    "year": 1998,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "science_fiction",
+      "satire"
+    ],
+    "themes": [
+      "loneliness",
+      "sexuality",
+      "society",
+      "science",
+      "humanity",
+      "freedom",
+      "technology",
+      "nihilism"
+    ],
+    "mood": [
+      "bleak",
+      "sardonic",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "les-choses-perec",
+    "title": "Les Choses",
+    "author": "Georges Perec",
+    "year": 1965,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "consumerism",
+      "society",
+      "desire",
+      "ambition",
+      "identity",
+      "conformity",
+      "wealth",
+      "alienation"
+    ],
+    "mood": [
+      "sardonic",
+      "melancholic",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "enfance-sarraute",
+    "title": "Enfance",
+    "author": "Nathalie Sarraute",
+    "year": 1983,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "autobiography",
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "childhood",
+      "memory",
+      "identity",
+      "consciousness",
+      "truth",
+      "family",
+      "language",
+      "self_discovery"
+    ],
+    "mood": [
+      "contemplative",
+      "lyrical",
+      "nostalgic"
+    ],
+    "style": [
+      "fragmented",
+      "experimental",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "texaco-chamoiseau",
+    "title": "Texaco",
+    "author": "Patrick Chamoiseau",
+    "year": 1992,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "colonialism",
+      "identity",
+      "community",
+      "history",
+      "survival",
+      "freedom",
+      "belonging",
+      "memory"
+    ],
+    "mood": [
+      "epic",
+      "lyrical",
+      "atmospheric"
+    ],
+    "style": [
+      "lyrical",
+      "colloquial",
+      "maximalist"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "die-blechtrommel",
+    "title": "Die Blechtrommel",
+    "author": "Günter Grass",
+    "year": 1959,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "history",
+      "guilt",
+      "identity",
+      "society",
+      "childhood",
+      "evil",
+      "memory"
+    ],
+    "mood": [
+      "dark",
+      "absurd",
+      "epic"
+    ],
+    "style": [
+      "maximalist",
+      "ironic",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "ansichten-eines-clowns",
+    "title": "Ansichten eines Clowns",
+    "author": "Heinrich Böll",
+    "year": 1963,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "religion",
+      "society",
+      "conformity",
+      "love",
+      "identity",
+      "conscience",
+      "hypocrisy",
+      "class"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "confessional"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "die-verlorene-ehre-katharina-blum",
+    "title": "Die verlorene Ehre der Katharina Blum",
+    "author": "Heinrich Böll",
+    "year": 1974,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "injustice",
+      "society",
+      "dignity",
+      "surveillance",
+      "truth",
+      "power",
+      "freedom",
+      "journalism"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "deutschstunde",
+    "title": "Deutschstunde",
+    "author": "Siegfried Lenz",
+    "year": 1968,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "duty",
+      "art",
+      "war",
+      "guilt",
+      "society",
+      "conformity",
+      "freedom",
+      "conscience"
+    ],
+    "mood": [
+      "dark",
+      "contemplative",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "christa-wolf-der-geteilte-himmel",
+    "title": "Der geteilte Himmel",
+    "author": "Christa Wolf",
+    "year": 1963,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance",
+      "political"
+    ],
+    "themes": [
+      "love",
+      "politics",
+      "freedom",
+      "identity",
+      "society",
+      "belonging",
+      "sacrifice",
+      "belonging"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "das-dreissigste-jahr",
+    "title": "Das Dreißigste Jahr",
+    "author": "Ingeborg Bachmann",
+    "year": 1961,
+    "original_language": "de",
+    "author_nationality": "austrian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "aging",
+      "freedom",
+      "consciousness",
+      "truth",
+      "existence",
+      "society",
+      "alienation"
+    ],
+    "mood": [
+      "lyrical",
+      "contemplative",
+      "unsettling"
+    ],
+    "style": [
+      "lyrical",
+      "philosophical",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  }
+]

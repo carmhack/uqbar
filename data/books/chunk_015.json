@@ -1,0 +1,1897 @@
+[
+  {
+    "id": "sula",
+    "title": "Sula",
+    "author": "Toni Morrison",
+    "year": 1973,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "friendship",
+      "identity",
+      "community",
+      "race",
+      "freedom",
+      "evil",
+      "society",
+      "morality"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "intense"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-color-purple",
+    "title": "The Color Purple",
+    "author": "Alice Walker",
+    "year": 1982,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "racism",
+      "feminism",
+      "oppression",
+      "family",
+      "love",
+      "redemption",
+      "identity",
+      "community"
+    ],
+    "mood": [
+      "dark",
+      "hopeful",
+      "intense"
+    ],
+    "style": [
+      "epistolary",
+      "accessible",
+      "visceral"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "humboldts-gift",
+    "title": "Humboldt's Gift",
+    "author": "Saul Bellow",
+    "year": 1975,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "art",
+      "ambition",
+      "friendship",
+      "identity",
+      "creativity",
+      "society",
+      "mortality",
+      "decline"
+    ],
+    "mood": [
+      "sardonic",
+      "melancholic",
+      "humorous"
+    ],
+    "style": [
+      "erudite",
+      "confessional",
+      "maximalist"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "henderson-the-rain-king",
+    "title": "Henderson the Rain King",
+    "author": "Saul Bellow",
+    "year": 1959,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "adventure"
+    ],
+    "themes": [
+      "identity",
+      "existence",
+      "humanity",
+      "redemption",
+      "spirituality",
+      "absurdism",
+      "wealth",
+      "aging"
+    ],
+    "mood": [
+      "humorous",
+      "intense",
+      "epic"
+    ],
+    "style": [
+      "confessional",
+      "erudite",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "underworld",
+    "title": "Underworld",
+    "author": "Don DeLillo",
+    "year": 1997,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern",
+      "historical_fiction"
+    ],
+    "themes": [
+      "history",
+      "memory",
+      "society",
+      "war",
+      "consumerism",
+      "community",
+      "identity",
+      "time"
+    ],
+    "mood": [
+      "atmospheric",
+      "melancholic",
+      "epic"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "libra-delillo",
+    "title": "Libra",
+    "author": "Don DeLillo",
+    "year": 1988,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "political",
+      "literary_fiction"
+    ],
+    "themes": [
+      "conspiracy",
+      "power",
+      "history",
+      "identity",
+      "fate",
+      "politics",
+      "violence",
+      "secrets"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "intense"
+    ],
+    "style": [
+      "non_linear",
+      "erudite",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "pale-fire",
+    "title": "Pale Fire",
+    "author": "Vladimir Nabokov",
+    "year": 1962,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "postmodern",
+      "literary_fiction",
+      "mystery"
+    ],
+    "themes": [
+      "art",
+      "obsession",
+      "literature",
+      "identity",
+      "truth",
+      "deception",
+      "reality",
+      "consciousness"
+    ],
+    "mood": [
+      "mysterious",
+      "humorous",
+      "unsettling"
+    ],
+    "style": [
+      "fragmented",
+      "erudite",
+      "experimental"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "pnin",
+    "title": "Pnin",
+    "author": "Vladimir Nabokov",
+    "year": 1957,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "exile",
+      "identity",
+      "nostalgia",
+      "loneliness",
+      "humanity",
+      "loss",
+      "alienation",
+      "community"
+    ],
+    "mood": [
+      "bittersweet",
+      "humorous",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-world-according-to-garp",
+    "title": "The World According to Garp",
+    "author": "John Irving",
+    "year": 1978,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "death",
+      "family",
+      "mortality",
+      "sexuality",
+      "feminism",
+      "society",
+      "creativity",
+      "tragedy"
+    ],
+    "mood": [
+      "dark",
+      "humorous",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "a-prayer-for-owen-meany",
+    "title": "A Prayer for Owen Meany",
+    "author": "John Irving",
+    "year": 1989,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "faith",
+      "fate",
+      "friendship",
+      "death",
+      "war",
+      "identity",
+      "innocence",
+      "time"
+    ],
+    "mood": [
+      "melancholic",
+      "mysterious",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-shining",
+    "title": "The Shining",
+    "author": "Stephen King",
+    "year": 1977,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "horror",
+      "literary_fiction"
+    ],
+    "themes": [
+      "madness",
+      "family",
+      "violence",
+      "evil",
+      "alcoholism",
+      "solitude",
+      "fear",
+      "supernatural"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "claustrophobic"
+    ],
+    "style": [
+      "immersive",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "breakfast-of-champions",
+    "title": "Breakfast of Champions",
+    "author": "Kurt Vonnegut",
+    "year": 1973,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "satire",
+      "postmodern",
+      "science_fiction"
+    ],
+    "themes": [
+      "consumerism",
+      "society",
+      "identity",
+      "freedom",
+      "humanity",
+      "creativity",
+      "madness",
+      "art"
+    ],
+    "mood": [
+      "sardonic",
+      "absurd",
+      "humorous"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "experimental"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "sophies-choice",
+    "title": "Sophie's Choice",
+    "author": "William Styron",
+    "year": 1979,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "guilt",
+      "trauma",
+      "war",
+      "survival",
+      "love",
+      "death",
+      "evil",
+      "memory"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-bonfire-of-the-vanities",
+    "title": "The Bonfire of the Vanities",
+    "author": "Tom Wolfe",
+    "year": 1987,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "satire",
+      "contemporary_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "class",
+      "power",
+      "society",
+      "race",
+      "corruption",
+      "ambition",
+      "justice",
+      "greed"
+    ],
+    "mood": [
+      "sardonic",
+      "dark",
+      "tense"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-poisonwood-bible",
+    "title": "The Poisonwood Bible",
+    "author": "Barbara Kingsolver",
+    "year": 1998,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "colonialism",
+      "family",
+      "religion",
+      "faith",
+      "power",
+      "identity",
+      "history",
+      "guilt"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "epistolary"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "house-of-leaves",
+    "title": "House of Leaves",
+    "author": "Mark Z. Danielewski",
+    "year": 2000,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "horror",
+      "postmodern",
+      "literary_fiction"
+    ],
+    "themes": [
+      "fear",
+      "identity",
+      "family",
+      "consciousness",
+      "reality",
+      "obsession",
+      "madness",
+      "supernatural"
+    ],
+    "mood": [
+      "dark",
+      "claustrophobic",
+      "unsettling"
+    ],
+    "style": [
+      "fragmented",
+      "experimental",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-kite-runner",
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "year": 2003,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "guilt",
+      "redemption",
+      "friendship",
+      "war",
+      "family",
+      "betrayal",
+      "love",
+      "identity"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "linear"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-woman-warrior",
+    "title": "The Woman Warrior",
+    "author": "Maxine Hong Kingston",
+    "year": 1976,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "autobiography",
+      "memoir",
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "family",
+      "immigration",
+      "feminism",
+      "tradition",
+      "myth",
+      "community",
+      "belonging"
+    ],
+    "mood": [
+      "lyrical",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "lyrical",
+      "non_linear",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "a-lesson-before-dying",
+    "title": "A Lesson Before Dying",
+    "author": "Ernest J. Gaines",
+    "year": 1993,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "race",
+      "dignity",
+      "death",
+      "justice",
+      "identity",
+      "community",
+      "guilt",
+      "humanity"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "minimalist",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "interpreter-of-maladies",
+    "title": "Interpreter of Maladies",
+    "author": "Jhumpa Lahiri",
+    "year": 1999,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "immigration",
+      "identity",
+      "marriage",
+      "loneliness",
+      "belonging",
+      "family",
+      "love",
+      "community"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "east-of-eden",
+    "title": "East of Eden",
+    "author": "John Steinbeck",
+    "year": 1952,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "good_vs_evil",
+      "family",
+      "fate",
+      "identity",
+      "history",
+      "ambition",
+      "freedom",
+      "tradition"
+    ],
+    "mood": [
+      "epic",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "erudite",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "no-country-for-old-men",
+    "title": "No Country for Old Men",
+    "author": "Cormac McCarthy",
+    "year": 2005,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "crime",
+      "literary_fiction",
+      "thriller"
+    ],
+    "themes": [
+      "evil",
+      "fate",
+      "violence",
+      "mortality",
+      "justice",
+      "freedom",
+      "aging",
+      "society"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "bleak"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "dry"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-executioners-song",
+    "title": "The Executioner's Song",
+    "author": "Norman Mailer",
+    "year": 1979,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime",
+      "biography"
+    ],
+    "themes": [
+      "crime",
+      "violence",
+      "death",
+      "justice",
+      "society",
+      "identity",
+      "fate",
+      "murder"
+    ],
+    "mood": [
+      "dark",
+      "bleak",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-hours",
+    "title": "The Hours",
+    "author": "Michael Cunningham",
+    "year": 1998,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "death",
+      "identity",
+      "art",
+      "literature",
+      "depression",
+      "sexuality",
+      "time",
+      "existence"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "intense"
+    ],
+    "style": [
+      "lyrical",
+      "non_linear",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "gilead",
+    "title": "Gilead",
+    "author": "Marilynne Robinson",
+    "year": 2004,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "faith",
+      "death",
+      "family",
+      "legacy",
+      "love",
+      "time",
+      "community",
+      "memory"
+    ],
+    "mood": [
+      "contemplative",
+      "warm",
+      "melancholic"
+    ],
+    "style": [
+      "epistolary",
+      "lyrical",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "the-known-world",
+    "title": "The Known World",
+    "author": "Edward P. Jones",
+    "year": 2003,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "slavery",
+      "race",
+      "power",
+      "freedom",
+      "community",
+      "history",
+      "mortality",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "erudite",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "middle-passage-johnson",
+    "title": "Middle Passage",
+    "author": "Charles Johnson",
+    "year": 1990,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "adventure",
+      "literary_fiction"
+    ],
+    "themes": [
+      "slavery",
+      "freedom",
+      "identity",
+      "race",
+      "philosophy",
+      "fate",
+      "transformation",
+      "humanity"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "epic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "erudite"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "a-fable-faulkner",
+    "title": "A Fable",
+    "author": "William Faulkner",
+    "year": 1954,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "faith",
+      "sacrifice",
+      "humanity",
+      "power",
+      "redemption",
+      "god",
+      "existence"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "dense",
+      "erudite",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "kindred",
+    "title": "Kindred",
+    "author": "Octavia E. Butler",
+    "year": 1979,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "science_fiction",
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "slavery",
+      "race",
+      "power",
+      "time",
+      "identity",
+      "survival",
+      "trauma",
+      "history"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "tense"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "linear"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "do-androids-dream-of-electric-sheep",
+    "title": "Do Androids Dream of Electric Sheep?",
+    "author": "Philip K. Dick",
+    "year": 1968,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "science_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "humanity",
+      "identity",
+      "technology",
+      "reality",
+      "consciousness",
+      "society",
+      "duality",
+      "existence"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "psychological"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "post_apocalyptic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "calvino-marcovaldo",
+    "title": "Marcovaldo ovvero Le stagioni in città",
+    "author": "Italo Calvino",
+    "year": 1963,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "poverty",
+      "nature",
+      "society",
+      "dreams",
+      "community",
+      "alienation",
+      "humanity",
+      "work"
+    ],
+    "mood": [
+      "warm",
+      "humorous",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "poetic",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "all_ages",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "le-citta-invisibili",
+    "title": "Le città invisibili",
+    "author": "Italo Calvino",
+    "year": 1972,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "fantasy",
+      "postmodern"
+    ],
+    "themes": [
+      "memory",
+      "time",
+      "identity",
+      "civilization",
+      "language",
+      "desire",
+      "nostalgia",
+      "journey"
+    ],
+    "mood": [
+      "dreamy",
+      "lyrical",
+      "contemplative"
+    ],
+    "style": [
+      "lyrical",
+      "fragmented",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "second_person",
+    "setting_type": "fantasy_world",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "il-castello-dei-destini-incrociati",
+    "title": "Il castello dei destini incrociati",
+    "author": "Italo Calvino",
+    "year": 1973,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern",
+      "fantasy"
+    ],
+    "themes": [
+      "fate",
+      "storytelling",
+      "identity",
+      "silence",
+      "myth",
+      "language",
+      "fate",
+      "ambiguity"
+    ],
+    "mood": [
+      "mysterious",
+      "lyrical",
+      "atmospheric"
+    ],
+    "style": [
+      "experimental",
+      "fragmented",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "palomar",
+    "title": "Palomar",
+    "author": "Italo Calvino",
+    "year": 1983,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "existence",
+      "consciousness",
+      "nature",
+      "philosophy",
+      "time",
+      "reality",
+      "knowledge",
+      "silence"
+    ],
+    "mood": [
+      "contemplative",
+      "eerie",
+      "lyrical"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "lisola-di-arturo",
+    "title": "L'isola di Arturo",
+    "author": "Elsa Morante",
+    "year": 1957,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "childhood",
+      "identity",
+      "love",
+      "loss",
+      "family",
+      "innocence",
+      "coming_of_age",
+      "freedom"
+    ],
+    "mood": [
+      "lyrical",
+      "nostalgic",
+      "melancholic"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-storia-morante",
+    "title": "La storia",
+    "author": "Elsa Morante",
+    "year": 1974,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "poverty",
+      "survival",
+      "family",
+      "history",
+      "innocence",
+      "suffering",
+      "humanity"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "intense"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "aracoeli",
+    "title": "Aracoeli",
+    "author": "Elsa Morante",
+    "year": 1982,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "motherhood",
+      "memory",
+      "identity",
+      "loss",
+      "obsession",
+      "sexuality",
+      "grief",
+      "consciousness"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "lyrical",
+      "psychological",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "le-voci-della-sera",
+    "title": "Le voci della sera",
+    "author": "Natalia Ginzburg",
+    "year": 1961,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "love",
+      "family",
+      "community",
+      "solitude",
+      "decline",
+      "nostalgia",
+      "tradition",
+      "society"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "dry"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "una-questione-privata",
+    "title": "Una questione privata",
+    "author": "Beppe Fenoglio",
+    "year": 1963,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "love",
+      "jealousy",
+      "betrayal",
+      "youth",
+      "memory",
+      "obsession",
+      "survival"
+    ],
+    "mood": [
+      "tense",
+      "melancholic",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "linear",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-partigiano-johnny",
+    "title": "Il partigiano Johnny",
+    "author": "Beppe Fenoglio",
+    "year": 1968,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "war",
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "freedom",
+      "courage",
+      "identity",
+      "survival",
+      "friendship",
+      "rebellion",
+      "death"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "intense"
+    ],
+    "style": [
+      "dense",
+      "immersive",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "ragazzi-di-vita",
+    "title": "Ragazzi di vita",
+    "author": "Pier Paolo Pasolini",
+    "year": 1955,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "youth",
+      "community",
+      "survival",
+      "identity",
+      "crime",
+      "society",
+      "innocence"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "atmospheric"
+    ],
+    "style": [
+      "visceral",
+      "descriptive",
+      "colloquial"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "metello",
+    "title": "Metello",
+    "author": "Vasco Pratolini",
+    "year": 1955,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "class",
+      "work",
+      "politics",
+      "identity",
+      "solidarity",
+      "family",
+      "struggle",
+      "community"
+    ],
+    "mood": [
+      "epic",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "linear"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lalla-romano-le-parole-tra-noi-leggere",
+    "title": "Le parole tra noi leggere",
+    "author": "Lalla Romano",
+    "year": 1969,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "autobiography",
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "family",
+      "parenthood",
+      "identity",
+      "language",
+      "love",
+      "silence",
+      "memory",
+      "belonging"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "warm"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "giovanni-arpino-unalma-persa",
+    "title": "Un'anima persa",
+    "author": "Giovanni Arpino",
+    "year": 1966,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "gothic"
+    ],
+    "themes": [
+      "family",
+      "secrets",
+      "evil",
+      "identity",
+      "fear",
+      "society",
+      "decline",
+      "consciousness"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "mario-soldati-lettere-da-capri",
+    "title": "Le lettere da Capri",
+    "author": "Mario Soldati",
+    "year": 1954,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "deception",
+      "identity",
+      "desire",
+      "marriage",
+      "secrets",
+      "betrayal",
+      "society"
+    ],
+    "mood": [
+      "mysterious",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "ignazio-silone-il-segreto-di-luca",
+    "title": "Il segreto di Luca",
+    "author": "Ignazio Silone",
+    "year": 1956,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "justice",
+      "secrets",
+      "love",
+      "sacrifice",
+      "community",
+      "truth",
+      "dignity",
+      "silence"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "minimalist"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "italo-calvino-ti-con-zero",
+    "title": "Ti con zero",
+    "author": "Italo Calvino",
+    "year": 1967,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "science_fiction",
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "time",
+      "existence",
+      "consciousness",
+      "reality",
+      "death",
+      "infinity",
+      "language",
+      "creation"
+    ],
+    "mood": [
+      "playful",
+      "contemplative",
+      "mysterious"
+    ],
+    "style": [
+      "experimental",
+      "lyrical",
+      "philosophical"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  }
+]

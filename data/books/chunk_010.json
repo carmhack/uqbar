@@ -1,0 +1,1525 @@
+[
+  {
+    "id": "io-speriamo-che-me-la-cavo",
+    "title": "Io speriamo che me la cavo",
+    "author": "Marcello D'Orta",
+    "year": 1990,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "essay"
+    ],
+    "themes": [
+      "childhood",
+      "poverty",
+      "humor",
+      "society",
+      "knowledge",
+      "innocence"
+    ],
+    "mood": [
+      "humorous",
+      "warm",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "acque-della-memoria-de-luca",
+    "title": "Acque in bocca",
+    "author": "Erri De Luca",
+    "year": 2010,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "language",
+      "silence",
+      "love",
+      "solitude",
+      "philosophy"
+    ],
+    "mood": [
+      "contemplative",
+      "lyrical",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "montedidio",
+    "title": "Montedidio",
+    "author": "Erri De Luca",
+    "year": 2001,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "coming_of_age",
+      "poverty",
+      "love",
+      "god",
+      "work",
+      "innocence",
+      "belonging"
+    ],
+    "mood": [
+      "lyrical",
+      "warm",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "otto-montagne",
+    "title": "Le otto montagne",
+    "author": "Paolo Cognetti",
+    "year": 2016,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "friendship",
+      "nature",
+      "identity",
+      "belonging",
+      "parenthood",
+      "solitude",
+      "journey",
+      "tradition"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "lyrical"
+    ],
+    "style": [
+      "minimalist",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "senza-mai-arrivare-in-cima",
+    "title": "Senza mai arrivare in cima",
+    "author": "Paolo Cognetti",
+    "year": 2018,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "travel",
+      "literary_fiction"
+    ],
+    "themes": [
+      "nature",
+      "journey",
+      "solitude",
+      "identity",
+      "freedom"
+    ],
+    "mood": [
+      "contemplative",
+      "lyrical",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "descriptive",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "io-non-ho-paura-ammaniti",
+    "title": "Io non ho paura",
+    "author": "Niccolò Ammaniti",
+    "year": 2001,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "thriller",
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "childhood",
+      "fear",
+      "innocence",
+      "evil",
+      "secrets",
+      "courage",
+      "betrayal",
+      "poverty"
+    ],
+    "mood": [
+      "tense",
+      "dark",
+      "atmospheric",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "come-dio-comanda-ammaniti",
+    "title": "Come Dio comanda",
+    "author": "Niccolò Ammaniti",
+    "year": 2006,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "family",
+      "poverty",
+      "violence",
+      "masculinity",
+      "society",
+      "cruelty",
+      "parenthood"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "tense",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "visceral",
+      "immersive"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "caos-calmo-veronesi",
+    "title": "Caos calmo",
+    "author": "Sandro Veronesi",
+    "year": 2005,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "grief",
+      "parenthood",
+      "loss",
+      "waiting",
+      "life",
+      "transformation",
+      "work",
+      "love"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-colibri",
+    "title": "Il colibrì",
+    "author": "Sandro Veronesi",
+    "year": 2019,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "loss",
+      "grief",
+      "time",
+      "memory",
+      "love",
+      "survival",
+      "hope"
+    ],
+    "mood": [
+      "melancholic",
+      "bittersweet",
+      "contemplative"
+    ],
+    "style": [
+      "non_linear",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "tondelli-rimini",
+    "title": "Rimini",
+    "author": "Pier Vittorio Tondelli",
+    "year": 1985,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "sexuality",
+      "identity",
+      "society",
+      "youth",
+      "desire",
+      "loneliness",
+      "consumerism"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "sardonic"
+    ],
+    "style": [
+      "maximalist",
+      "visceral",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "tondelli-altri-libertini",
+    "title": "Altri libertini",
+    "author": "Pier Vittorio Tondelli",
+    "year": 1980,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "youth",
+      "sexuality",
+      "rebellion",
+      "identity",
+      "addiction",
+      "freedom",
+      "society"
+    ],
+    "mood": [
+      "intense",
+      "visceral",
+      "sardonic"
+    ],
+    "style": [
+      "colloquial",
+      "visceral",
+      "experimental"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "parise-il-padrone",
+    "title": "Il padrone",
+    "author": "Goffredo Parise",
+    "year": 1964,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "power",
+      "alienation",
+      "work",
+      "conformity",
+      "society",
+      "fear",
+      "surveillance"
+    ],
+    "mood": [
+      "unsettling",
+      "dark",
+      "sardonic"
+    ],
+    "style": [
+      "psychological",
+      "accessible",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "parise-sillabari",
+    "title": "Sillabari",
+    "author": "Goffredo Parise",
+    "year": 1982,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "love",
+      "friendship",
+      "loss",
+      "life",
+      "beauty",
+      "solitude",
+      "humanity"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "volponi-memoriale",
+    "title": "Memoriale",
+    "author": "Paolo Volponi",
+    "year": 1962,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "alienation",
+      "work",
+      "madness",
+      "society",
+      "identity",
+      "illness",
+      "bureaucracy"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "bleak"
+    ],
+    "style": [
+      "psychological",
+      "dense",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "malerba-il-serpente",
+    "title": "Il serpente",
+    "author": "Luigi Malerba",
+    "year": 1966,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "madness",
+      "reality",
+      "deception",
+      "humor",
+      "identity",
+      "murder",
+      "self_deception"
+    ],
+    "mood": [
+      "absurd",
+      "sardonic",
+      "unsettling"
+    ],
+    "style": [
+      "experimental",
+      "ironic",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "mazzucco-vita",
+    "title": "Vita",
+    "author": "Melania Mazzucco",
+    "year": 2003,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "immigration",
+      "family",
+      "identity",
+      "history",
+      "survival",
+      "legacy"
+    ],
+    "mood": [
+      "epic",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "arpino-un-delitto-donore",
+    "title": "Un delitto d'onore",
+    "author": "Giovanni Arpino",
+    "year": 1961,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "honor",
+      "family",
+      "society",
+      "violence",
+      "tradition",
+      "guilt",
+      "shame"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "la-babysitter",
+    "title": "La babysitter",
+    "author": "Giovanni Arpino",
+    "year": 1971,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "youth",
+      "identity",
+      "society",
+      "consumerism",
+      "loneliness",
+      "desire"
+    ],
+    "mood": [
+      "melancholic",
+      "sardonic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "carver-di-cosa-parliamo",
+    "title": "Di cosa parliamo quando parliamo d'amore",
+    "author": "Raymond Carver",
+    "year": 1981,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "love",
+      "marriage",
+      "alcoholism",
+      "loneliness",
+      "violence",
+      "language",
+      "despair"
+    ],
+    "mood": [
+      "bleak",
+      "contemplative",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "dry"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "carver-cathedral",
+    "title": "Cathedral",
+    "author": "Raymond Carver",
+    "year": 1983,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "loneliness",
+      "humanity",
+      "disability",
+      "transformation",
+      "love",
+      "hope"
+    ],
+    "mood": [
+      "contemplative",
+      "warm",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "dry"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "yates-revolutionary-road",
+    "title": "Revolutionary Road",
+    "author": "Richard Yates",
+    "year": 1961,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "marriage",
+      "conformity",
+      "despair",
+      "identity",
+      "society",
+      "ambition",
+      "illusion",
+      "regret"
+    ],
+    "mood": [
+      "bleak",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "bukowski-post-office",
+    "title": "Post Office",
+    "author": "Charles Bukowski",
+    "year": 1971,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "work",
+      "alcoholism",
+      "freedom",
+      "society",
+      "humor",
+      "survival",
+      "masculinity"
+    ],
+    "mood": [
+      "sardonic",
+      "visceral",
+      "humorous"
+    ],
+    "style": [
+      "colloquial",
+      "minimalist",
+      "dry"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "bukowski-factotum",
+    "title": "Factotum",
+    "author": "Charles Bukowski",
+    "year": 1975,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "work",
+      "alcoholism",
+      "freedom",
+      "poverty",
+      "survival",
+      "society",
+      "humor",
+      "rebellion"
+    ],
+    "mood": [
+      "sardonic",
+      "visceral",
+      "humorous"
+    ],
+    "style": [
+      "colloquial",
+      "minimalist",
+      "dry"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "tim-obrien-things-they-carried",
+    "title": "The Things They Carried",
+    "author": "Tim O'Brien",
+    "year": 1990,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "war",
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "war",
+      "trauma",
+      "memory",
+      "guilt",
+      "friendship",
+      "storytelling",
+      "death",
+      "courage"
+    ],
+    "mood": [
+      "haunting",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "non_linear",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "flannery-oconnor-a-good-man",
+    "title": "A Good Man Is Hard to Find",
+    "author": "Flannery O'Connor",
+    "year": 1955,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "religion",
+      "redemption",
+      "violence",
+      "evil",
+      "death",
+      "morality",
+      "tradition",
+      "faith"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "oconnor-wise-blood",
+    "title": "Wise Blood",
+    "author": "Flannery O'Connor",
+    "year": 1952,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "religion",
+      "faith",
+      "doubt",
+      "identity",
+      "redemption",
+      "obsession",
+      "sin",
+      "tradition"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "paul-auster-new-york-trilogy",
+    "title": "The New York Trilogy",
+    "author": "Paul Auster",
+    "year": 1987,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "mystery",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "language",
+      "reality",
+      "solitude",
+      "obsession",
+      "storytelling",
+      "duality",
+      "surveillance"
+    ],
+    "mood": [
+      "mysterious",
+      "unsettling",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "philosophical"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "javier-marias-un-cuore-cosi-bianco",
+    "title": "Un cuore così bianco",
+    "author": "Javier Marías",
+    "year": 1992,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "secrets",
+      "marriage",
+      "memory",
+      "language",
+      "truth",
+      "deception",
+      "fate",
+      "silence"
+    ],
+    "mood": [
+      "mysterious",
+      "contemplative",
+      "melancholic"
+    ],
+    "style": [
+      "dense",
+      "philosophical",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "gli-emigranti",
+    "title": "Gli emigranti",
+    "author": "W.G. Sebald",
+    "year": 1992,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "exile",
+      "memory",
+      "loss",
+      "trauma",
+      "history",
+      "identity",
+      "migration",
+      "solitude"
+    ],
+    "mood": [
+      "melancholic",
+      "haunting",
+      "contemplative"
+    ],
+    "style": [
+      "dense",
+      "non_linear",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "vertigini-sebald",
+    "title": "Vertigini",
+    "author": "W.G. Sebald",
+    "year": 1990,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "travel"
+    ],
+    "themes": [
+      "memory",
+      "time",
+      "identity",
+      "solitude",
+      "journey",
+      "literature",
+      "history",
+      "obsession"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "mysterious"
+    ],
+    "style": [
+      "dense",
+      "non_linear",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "nel-caffe-della-gioventu-perduta",
+    "title": "Nel caffè della gioventù perduta",
+    "author": "Patrick Modiano",
+    "year": 2007,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "memory",
+      "youth",
+      "solitude",
+      "loss",
+      "nostalgia",
+      "time",
+      "belonging"
+    ],
+    "mood": [
+      "melancholic",
+      "mysterious",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "modiano-rue-des-boutiques-obscures",
+    "title": "Rue des boutiques obscures",
+    "author": "Patrick Modiano",
+    "year": 1978,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "mystery"
+    ],
+    "themes": [
+      "identity",
+      "memory",
+      "loss",
+      "time",
+      "nostalgia",
+      "exile"
+    ],
+    "mood": [
+      "melancholic",
+      "mysterious",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "peter-handke-sventura-indifferente",
+    "title": "Sventura indifferente",
+    "author": "Peter Handke",
+    "year": 1972,
+    "original_language": "de",
+    "author_nationality": "austrian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "grief",
+      "motherhood",
+      "silence",
+      "language",
+      "identity",
+      "society",
+      "death",
+      "suffering"
+    ],
+    "mood": [
+      "bleak",
+      "contemplative",
+      "haunting"
+    ],
+    "style": [
+      "minimalist",
+      "philosophical",
+      "fragmented"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "christa-wolf-cassandra",
+    "title": "Cassandra",
+    "author": "Christa Wolf",
+    "year": 1983,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "myth",
+      "war",
+      "feminism",
+      "power",
+      "truth",
+      "fate",
+      "silence",
+      "legend"
+    ],
+    "mood": [
+      "intense",
+      "melancholic",
+      "haunting"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "lyrical",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "denis-johnson-jesus-son",
+    "title": "Jesus' Son",
+    "author": "Denis Johnson",
+    "year": 1992,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "addiction",
+      "violence",
+      "redemption",
+      "identity",
+      "loss",
+      "darkness",
+      "survival"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "haunting"
+    ],
+    "style": [
+      "colloquial",
+      "minimalist",
+      "visceral"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "jeffrey-eugenides-vergini-suicide",
+    "title": "Le vergini suicide",
+    "author": "Jeffrey Eugenides",
+    "year": 1993,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "coming_of_age",
+      "death",
+      "secrets",
+      "memory",
+      "feminism",
+      "obsession",
+      "family",
+      "society"
+    ],
+    "mood": [
+      "melancholic",
+      "mysterious",
+      "haunting"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "joyce-carol-oates-them",
+    "title": "Them",
+    "author": "Joyce Carol Oates",
+    "year": 1969,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "violence",
+      "class",
+      "identity",
+      "ambition",
+      "society",
+      "survival",
+      "family"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "visceral"
+    ],
+    "style": [
+      "descriptive",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "siti-resistere-non-serve-a-niente",
+    "title": "Resistere non serve a niente",
+    "author": "Walter Siti",
+    "year": 2012,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "greed",
+      "corruption",
+      "society",
+      "wealth",
+      "crime",
+      "consumerism",
+      "power",
+      "duality"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "intense"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "prisco-la-provincia-addormentata",
+    "title": "La provincia addormentata",
+    "author": "Michele Prisco",
+    "year": 1949,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "society",
+      "tradition",
+      "conformity",
+      "boredom",
+      "solitude",
+      "identity"
+    ],
+    "mood": [
+      "atmospheric",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "descriptive",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  }
+]

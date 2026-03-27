@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "il-fu-mattia-pascal",
+    "title": "Il fu Mattia Pascal",
+    "author": "Luigi Pirandello",
+    "year": 1904,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "identity",
+      "freedom",
+      "self_deception",
+      "society",
+      "fate",
+      "alienation"
+    ],
+    "mood": [
+      "sardonic",
+      "bittersweet",
+      "humorous",
+      "contemplative"
+    ],
+    "style": [
+      "ironic",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "uno-nessuno-centomila",
+    "title": "Uno, nessuno e centomila",
+    "author": "Luigi Pirandello",
+    "year": 1926,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic",
+      "philosophy"
+    ],
+    "themes": [
+      "identity",
+      "madness",
+      "society",
+      "self_deception",
+      "alienation",
+      "existence"
+    ],
+    "mood": [
+      "sardonic",
+      "dark",
+      "absurd",
+      "contemplative"
+    ],
+    "style": [
+      "psychological",
+      "ironic",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "fontamara",
+    "title": "Fontamara",
+    "author": "Ignazio Silone",
+    "year": 1933,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political",
+      "historical_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "oppression",
+      "justice",
+      "solidarity",
+      "class",
+      "politics",
+      "rebellion"
+    ],
+    "mood": [
+      "bleak",
+      "intense",
+      "dark"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-visconte-dimezzato",
+    "title": "Il visconte dimezzato",
+    "author": "Italo Calvino",
+    "year": 1952,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "fantasy",
+      "literary_fiction",
+      "adventure",
+      "satire"
+    ],
+    "themes": [
+      "good_vs_evil",
+      "identity",
+      "war",
+      "society",
+      "humanity"
+    ],
+    "mood": [
+      "whimsical",
+      "humorous",
+      "dark",
+      "lyrical"
+    ],
+    "style": [
+      "accessible",
+      "poetic",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "all_ages",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "il-cavaliere-inesistente",
+    "title": "Il cavaliere inesistente",
+    "author": "Italo Calvino",
+    "year": 1959,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "fantasy",
+      "literary_fiction",
+      "adventure",
+      "satire"
+    ],
+    "themes": [
+      "identity",
+      "existence",
+      "faith",
+      "duty",
+      "war",
+      "illusion"
+    ],
+    "mood": [
+      "whimsical",
+      "humorous",
+      "contemplative",
+      "lyrical"
+    ],
+    "style": [
+      "accessible",
+      "poetic",
+      "ironic"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "all_ages",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "se-una-notte-dinverno-un-viaggiatore",
+    "title": "Se una notte d'inverno un viaggiatore",
+    "author": "Italo Calvino",
+    "year": 1979,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "language",
+      "identity",
+      "art",
+      "creativity",
+      "knowledge"
+    ],
+    "mood": [
+      "playful",
+      "mysterious",
+      "dreamy",
+      "whimsical"
+    ],
+    "style": [
+      "experimental",
+      "non_linear",
+      "fragmented"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "second_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "la-luna-e-i-falo",
+    "title": "La luna e i falò",
+    "author": "Cesare Pavese",
+    "year": 1950,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "identity",
+      "memory",
+      "nostalgia",
+      "war",
+      "class",
+      "community",
+      "death"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "atmospheric",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "cristo-si-e-fermato-a-eboli",
+    "title": "Cristo si è fermato a Eboli",
+    "author": "Carlo Levi",
+    "year": 1945,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "memoir",
+      "literary_fiction",
+      "essay"
+    ],
+    "themes": [
+      "politics",
+      "poverty",
+      "community",
+      "identity",
+      "exile",
+      "history",
+      "society"
+    ],
+    "mood": [
+      "atmospheric",
+      "contemplative",
+      "warm",
+      "melancholic"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "paesi-tuoi",
+    "title": "Paesi tuoi",
+    "author": "Cesare Pavese",
+    "year": 1941,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "violence",
+      "class",
+      "sexuality",
+      "nature",
+      "fate",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "atmospheric",
+      "visceral",
+      "bleak"
+    ],
+    "style": [
+      "minimalist",
+      "visceral",
+      "colloquial",
+      "dialogue_driven"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-giardino-dei-finzi-contini",
+    "title": "Il giardino dei Finzi-Contini",
+    "author": "Giorgio Bassani",
+    "year": 1962,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "classic"
+    ],
+    "themes": [
+      "memory",
+      "love",
+      "loss",
+      "racism",
+      "war",
+      "nostalgia",
+      "class",
+      "death"
+    ],
+    "mood": [
+      "melancholic",
+      "nostalgic",
+      "atmospheric",
+      "bittersweet"
+    ],
+    "style": [
+      "poetic",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lessico-famigliare",
+    "title": "Lessico famigliare",
+    "author": "Natalia Ginzburg",
+    "year": 1963,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "memoir",
+      "literary_fiction",
+      "autobiography"
+    ],
+    "themes": [
+      "family",
+      "memory",
+      "identity",
+      "war",
+      "community",
+      "language",
+      "childhood"
+    ],
+    "mood": [
+      "warm",
+      "nostalgic",
+      "bittersweet",
+      "humorous"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "colloquial"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "la-madre",
+    "title": "La madre",
+    "author": "Grazia Deledda",
+    "year": 1920,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "religion",
+      "duty",
+      "love",
+      "guilt",
+      "motherhood",
+      "fate",
+      "sacrifice",
+      "morality"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "atmospheric",
+      "tense"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "poetic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "ferito-a-morte",
+    "title": "Ferito a morte",
+    "author": "Raffaele La Capria",
+    "year": 1961,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "coming_of_age",
+      "nostalgia",
+      "loss",
+      "identity",
+      "youth",
+      "memory"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "nostalgic",
+      "bittersweet"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "non_linear",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "il-conformista",
+    "title": "Il conformista",
+    "author": "Alberto Moravia",
+    "year": 1951,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political",
+      "historical_fiction"
+    ],
+    "themes": [
+      "conformity",
+      "identity",
+      "politics",
+      "betrayal",
+      "power",
+      "guilt",
+      "sexuality"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "unsettling",
+      "atmospheric"
+    ],
+    "style": [
+      "psychological",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-sergente-nella-neve",
+    "title": "Il sergente nella neve",
+    "author": "Mario Rigoni Stern",
+    "year": 1953,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "memoir",
+      "war",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "survival",
+      "courage",
+      "friendship",
+      "death",
+      "humanity"
+    ],
+    "mood": [
+      "intense",
+      "bleak",
+      "contemplative",
+      "hopeful"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "visceral"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "i-vicere",
+    "title": "I Viceré",
+    "author": "Federico De Roberto",
+    "year": 1894,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "19th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "family",
+      "power",
+      "decline",
+      "politics",
+      "class",
+      "corruption",
+      "history"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "atmospheric",
+      "sardonic"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "malombra",
+    "title": "Malombra",
+    "author": "Antonio Fogazzaro",
+    "year": 1881,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "19th_century",
+    "genres": [
+      "gothic",
+      "romance",
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "identity",
+      "madness",
+      "love",
+      "obsession",
+      "death",
+      "supernatural",
+      "memory",
+      "secrets"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "atmospheric",
+      "romantic"
+    ],
+    "style": [
+      "descriptive",
+      "maximalist",
+      "immersive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "le-mie-prigioni",
+    "title": "Le mie prigioni",
+    "author": "Silvio Pellico",
+    "year": 1832,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "19th_century",
+    "genres": [
+      "autobiography",
+      "memoir",
+      "classic"
+    ],
+    "themes": [
+      "freedom",
+      "faith",
+      "oppression",
+      "survival",
+      "courage",
+      "identity"
+    ],
+    "mood": [
+      "contemplative",
+      "hopeful",
+      "melancholic",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "diary_form",
+      "minimalist"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "verga-i-malavoglia",
+    "title": "I Malavoglia",
+    "author": "Giovanni Verga",
+    "year": 1881,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "classic"
+    ],
+    "themes": [
+      "family",
+      "poverty",
+      "fate",
+      "community",
+      "decline",
+      "survival",
+      "class"
+    ],
+    "mood": [
+      "bleak",
+      "melancholic",
+      "atmospheric",
+      "epic"
+    ],
+    "style": [
+      "colloquial",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "middlemarch",
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "year": 1871,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "classic",
+      "romance"
+    ],
+    "themes": [
+      "marriage",
+      "identity",
+      "ambition",
+      "class",
+      "politics",
+      "love",
+      "society",
+      "morality"
+    ],
+    "mood": [
+      "contemplative",
+      "warm",
+      "melancholic",
+      "sardonic"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "jane-eyre",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "year": 1847,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "19th_century",
+    "genres": [
+      "romance",
+      "gothic",
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "identity",
+      "love",
+      "class",
+      "independence",
+      "morality",
+      "feminism",
+      "religion",
+      "freedom"
+    ],
+    "mood": [
+      "intense",
+      "romantic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "psychological",
+      "immersive"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "cime-tempestose",
+    "title": "Cime tempestose",
+    "author": "Emily Brontë",
+    "year": 1847,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "19th_century",
+    "genres": [
+      "gothic",
+      "romance",
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "love",
+      "obsession",
+      "revenge",
+      "class",
+      "nature",
+      "death",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "atmospheric",
+      "romantic",
+      "eerie"
+    ],
+    "style": [
+      "descriptive",
+      "non_linear",
+      "immersive"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "oliver-twist",
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "year": 1838,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "adventure",
+      "classic"
+    ],
+    "themes": [
+      "poverty",
+      "class",
+      "justice",
+      "childhood",
+      "violence",
+      "corruption",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "hopeful",
+      "warm"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "dialogue_driven"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "all_ages",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "david-copperfield",
+    "title": "David Copperfield",
+    "author": "Charles Dickens",
+    "year": 1850,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "classic",
+      "autobiography"
+    ],
+    "themes": [
+      "coming_of_age",
+      "identity",
+      "class",
+      "family",
+      "love",
+      "ambition",
+      "friendship"
+    ],
+    "mood": [
+      "warm",
+      "nostalgic",
+      "bittersweet",
+      "humorous"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "dialogue_driven"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-ritratto-di-dorian-gray",
+    "title": "Il ritratto di Dorian Gray",
+    "author": "Oscar Wilde",
+    "year": 1890,
+    "original_language": "en",
+    "author_nationality": "irish",
+    "historical_period": "19th_century",
+    "genres": [
+      "gothic",
+      "literary_fiction",
+      "classic",
+      "philosophy"
+    ],
+    "themes": [
+      "youth",
+      "beauty",
+      "corruption",
+      "morality",
+      "art",
+      "identity",
+      "evil",
+      "guilt",
+      "deception"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "sardonic",
+      "eerie"
+    ],
+    "style": [
+      "erudite",
+      "descriptive",
+      "ironic",
+      "dialogue_driven"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "grandi-speranze",
+    "title": "Grandi speranze",
+    "author": "Charles Dickens",
+    "year": 1861,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "class",
+      "ambition",
+      "love",
+      "identity",
+      "justice",
+      "wealth",
+      "coming_of_age"
+    ],
+    "mood": [
+      "bittersweet",
+      "nostalgic",
+      "warm",
+      "melancholic"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "dialogue_driven"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-richiamo-della-foresta",
+    "title": "Il richiamo della foresta",
+    "author": "Jack London",
+    "year": 1903,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "adventure",
+      "classic"
+    ],
+    "themes": [
+      "nature",
+      "survival",
+      "instinct",
+      "freedom",
+      "struggle",
+      "identity",
+      "courage"
+    ],
+    "mood": [
+      "intense",
+      "epic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "all_ages",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "gente-di-dublino",
+    "title": "Gente di Dublino",
+    "author": "James Joyce",
+    "year": 1914,
+    "original_language": "en",
+    "author_nationality": "irish",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "identity",
+      "society",
+      "religion",
+      "community",
+      "alienation",
+      "paralysis",
+      "hope",
+      "conformity"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "atmospheric",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "immersive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "al-faro",
+    "title": "Al faro",
+    "author": "Virginia Woolf",
+    "year": 1927,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "time",
+      "memory",
+      "loss",
+      "art",
+      "family",
+      "waiting",
+      "mortality",
+      "identity"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "contemplative",
+      "dreamy"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "poetic",
+      "fragmented"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "mrs-dalloway",
+    "title": "Mrs Dalloway",
+    "author": "Virginia Woolf",
+    "year": 1925,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "time",
+      "memory",
+      "war",
+      "identity",
+      "society",
+      "death",
+      "madness",
+      "class"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "atmospheric",
+      "contemplative"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "poetic",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "stoner",
+    "title": "Stoner",
+    "author": "John Williams",
+    "year": 1965,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "love",
+      "loss",
+      "art",
+      "identity",
+      "marriage",
+      "aging",
+      "duty",
+      "mortality"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "bittersweet",
+      "bleak"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "pastorale-americana",
+    "title": "Pastorale americana",
+    "author": "Philip Roth",
+    "year": 1997,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "identity",
+      "family",
+      "history",
+      "illusion",
+      "politics",
+      "violence",
+      "dreams"
+    ],
+    "mood": [
+      "intense",
+      "melancholic",
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "maximalist",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "il-buio-oltre-la-siepe",
+    "title": "Il buio oltre la siepe",
+    "author": "Harper Lee",
+    "year": 1960,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "classic"
+    ],
+    "themes": [
+      "racism",
+      "justice",
+      "coming_of_age",
+      "morality",
+      "class",
+      "childhood",
+      "courage"
+    ],
+    "mood": [
+      "warm",
+      "intense",
+      "nostalgic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "dialogue_driven"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "ragione-e-sentimento",
+    "title": "Ragione e sentimento",
+    "author": "Jane Austen",
+    "year": 1811,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "19th_century",
+    "genres": [
+      "romance",
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "love",
+      "identity",
+      "marriage",
+      "class",
+      "morality",
+      "family",
+      "deception"
+    ],
+    "mood": [
+      "warm",
+      "humorous",
+      "romantic",
+      "sardonic"
+    ],
+    "style": [
+      "ironic",
+      "dialogue_driven",
+      "accessible"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "lavventura-di-un-povero-cristiano",
+    "title": "L'avventura di un povero cristiano",
+    "author": "Ignazio Silone",
+    "year": 1968,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "drama",
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "faith",
+      "power",
+      "freedom",
+      "justice",
+      "religion",
+      "politics",
+      "morality"
+    ],
+    "mood": [
+      "contemplative",
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "dialogue_driven",
+      "accessible",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "american-psycho",
+    "title": "American Psycho",
+    "author": "Bret Easton Ellis",
+    "year": 1991,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "horror",
+      "satire"
+    ],
+    "themes": [
+      "consumerism",
+      "violence",
+      "identity",
+      "madness",
+      "wealth",
+      "society",
+      "alienation",
+      "power"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "unsettling",
+      "intense"
+    ],
+    "style": [
+      "unreliable_narrator",
+      "visceral",
+      "minimalist"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "white-noise",
+    "title": "White Noise",
+    "author": "Don DeLillo",
+    "year": 1985,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "mortality",
+      "consumerism",
+      "family",
+      "fear",
+      "technology",
+      "identity",
+      "society",
+      "alienation"
+    ],
+    "mood": [
+      "sardonic",
+      "unsettling",
+      "dark",
+      "humorous"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "ironic"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "infinite-jest",
+    "title": "Infinite Jest",
+    "author": "David Foster Wallace",
+    "year": 1996,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire",
+      "dystopia"
+    ],
+    "themes": [
+      "addiction",
+      "entertainment",
+      "family",
+      "depression",
+      "society",
+      "technology",
+      "identity",
+      "alienation"
+    ],
+    "mood": [
+      "dark",
+      "humorous",
+      "intense",
+      "sardonic"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "fragmented",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "il-simposio",
+    "title": "Il simposio",
+    "author": "Platone",
+    "year": -385,
+    "original_language": "el",
+    "author_nationality": "greek",
+    "historical_period": "ancient",
+    "genres": [
+      "philosophy",
+      "classic",
+      "drama"
+    ],
+    "themes": [
+      "love",
+      "beauty",
+      "knowledge",
+      "sexuality",
+      "philosophy",
+      "existence",
+      "truth"
+    ],
+    "mood": [
+      "playful",
+      "contemplative",
+      "lyrical"
+    ],
+    "style": [
+      "dialogue_driven",
+      "accessible",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-fattoria-degli-animali",
+    "title": "La fattoria degli animali",
+    "author": "George Orwell",
+    "year": 1945,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "satire",
+      "dystopia",
+      "classic"
+    ],
+    "themes": [
+      "power",
+      "corruption",
+      "politics",
+      "freedom",
+      "conformity",
+      "betrayal",
+      "inequality"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "unsettling",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "linear"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "all_ages",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-vecchio-e-il-bambino",
+    "title": "Ne parliamo a gennaio",
+    "author": "Brendan Graham",
+    "year": 1997,
+    "original_language": "en",
+    "author_nationality": "irish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "loss",
+      "war",
+      "family",
+      "faith",
+      "survival",
+      "memory"
+    ],
+    "mood": [
+      "melancholic",
+      "romantic",
+      "hopeful",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-giocatore",
+    "title": "Il giocatore",
+    "author": "Fëdor Dostoevskij",
+    "year": 1866,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "obsession",
+      "addiction",
+      "love",
+      "class",
+      "power",
+      "identity",
+      "fate",
+      "wealth"
+    ],
+    "mood": [
+      "intense",
+      "tense",
+      "dark",
+      "unsettling"
+    ],
+    "style": [
+      "psychological",
+      "dialogue_driven",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "padri-e-figli",
+    "title": "Padri e figli",
+    "author": "Ivan Turgenev",
+    "year": 1862,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "politics",
+      "coming_of_age",
+      "class",
+      "love",
+      "family",
+      "rebellion",
+      "identity"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "sardonic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "psychological"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "dottor-zivago",
+    "title": "Il dottor Živago",
+    "author": "Boris Pasternak",
+    "year": 1957,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "war",
+      "history",
+      "identity",
+      "faith",
+      "freedom",
+      "art",
+      "fate"
+    ],
+    "mood": [
+      "epic",
+      "romantic",
+      "melancholic",
+      "intense"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "arcipelago-gulag",
+    "title": "Arcipelago Gulag",
+    "author": "Aleksandr Solženicyn",
+    "year": 1973,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "memoir",
+      "political",
+      "biography",
+      "essay"
+    ],
+    "themes": [
+      "freedom",
+      "oppression",
+      "survival",
+      "justice",
+      "history",
+      "evil",
+      "humanity",
+      "trauma"
+    ],
+    "mood": [
+      "bleak",
+      "intense",
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "dense",
+      "visceral"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "le-anime-morte",
+    "title": "Le anime morte",
+    "author": "Nikolaj Gogol",
+    "year": 1842,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "classic",
+      "satire"
+    ],
+    "themes": [
+      "class",
+      "corruption",
+      "identity",
+      "society",
+      "greed",
+      "morality",
+      "illusion",
+      "wealth"
+    ],
+    "mood": [
+      "sardonic",
+      "humorous",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "ironic",
+      "descriptive",
+      "maximalist"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  }
+]

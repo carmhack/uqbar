@@ -1,0 +1,1347 @@
+[
+  {
+    "id": "sciascia-giorno-civetta",
+    "title": "Il giorno della civetta",
+    "author": "Leonardo Sciascia",
+    "year": 1961,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "crime",
+      "literary_fiction"
+    ],
+    "themes": [
+      "crime",
+      "corruption",
+      "justice",
+      "power",
+      "silence",
+      "history",
+      "truth",
+      "law"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "pratolini-cronache-poveri-amanti",
+    "title": "Cronache di poveri amanti",
+    "author": "Vasco Pratolini",
+    "year": 1947,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "politics",
+      "love",
+      "community",
+      "history",
+      "oppression",
+      "solidarity",
+      "courage"
+    ],
+    "mood": [
+      "atmospheric",
+      "melancholic",
+      "epic"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "linear"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "cassola-ragazza-di-bube",
+    "title": "La ragazza di Bube",
+    "author": "Carlo Cassola",
+    "year": 1960,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "love",
+      "war",
+      "politics",
+      "coming_of_age",
+      "justice",
+      "duty",
+      "freedom",
+      "loyalty"
+    ],
+    "mood": [
+      "melancholic",
+      "bittersweet",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "flaiano-tempo-di-uccidere",
+    "title": "Tempo di uccidere",
+    "author": "Ennio Flaiano",
+    "year": 1947,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "war",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "guilt",
+      "conscience",
+      "identity",
+      "survival",
+      "absurdism",
+      "violence",
+      "fear"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "baricco-seta",
+    "title": "Seta",
+    "author": "Alessandro Baricco",
+    "year": 1996,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "desire",
+      "obsession",
+      "beauty",
+      "journey",
+      "loneliness",
+      "transience"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "dreamy"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "baricco-oceano-mare",
+    "title": "Oceano mare",
+    "author": "Alessandro Baricco",
+    "year": 1993,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "love",
+      "life",
+      "death",
+      "identity",
+      "time",
+      "belonging",
+      "creation"
+    ],
+    "mood": [
+      "lyrical",
+      "atmospheric",
+      "mysterious"
+    ],
+    "style": [
+      "experimental",
+      "poetic",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "starnone-lacci",
+    "title": "Lacci",
+    "author": "Domenico Starnone",
+    "year": 2014,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "marriage",
+      "family",
+      "betrayal",
+      "memory",
+      "regret",
+      "identity",
+      "aging",
+      "guilt"
+    ],
+    "mood": [
+      "intense",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "psychological",
+      "accessible",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "consolo-sorriso-ignoto-marinaio",
+    "title": "Il sorriso dell'ignoto marinaio",
+    "author": "Vincenzo Consolo",
+    "year": 1976,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "rebellion",
+      "history",
+      "identity",
+      "power",
+      "oppression",
+      "legend",
+      "civilization"
+    ],
+    "mood": [
+      "haunting",
+      "atmospheric",
+      "lyrical"
+    ],
+    "style": [
+      "dense",
+      "experimental",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "bufalino-diceria-untore",
+    "title": "Diceria dell'untore",
+    "author": "Gesualdo Bufalino",
+    "year": 1981,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "illness",
+      "death",
+      "love",
+      "memory",
+      "beauty",
+      "time",
+      "literature",
+      "solitude"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "haunting"
+    ],
+    "style": [
+      "dense",
+      "erudite",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "ortese-mare-napoli",
+    "title": "Il mare non bagna Napoli",
+    "author": "Anna Maria Ortese",
+    "year": 1953,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "society",
+      "identity",
+      "melancholy",
+      "community",
+      "darkness",
+      "beauty",
+      "injustice"
+    ],
+    "mood": [
+      "melancholic",
+      "haunting",
+      "atmospheric"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "magris-danubio",
+    "title": "Danubio",
+    "author": "Claudio Magris",
+    "year": 1986,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "travel",
+      "essay",
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "history",
+      "civilization",
+      "journey",
+      "memory",
+      "empire",
+      "time",
+      "literature"
+    ],
+    "mood": [
+      "contemplative",
+      "lyrical",
+      "melancholic"
+    ],
+    "style": [
+      "erudite",
+      "descriptive",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "berto-male-oscuro",
+    "title": "Il male oscuro",
+    "author": "Giuseppe Berto",
+    "year": 1964,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "madness",
+      "illness",
+      "guilt",
+      "parenthood",
+      "consciousness",
+      "identity",
+      "suffering",
+      "repression"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "intense"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "confessional",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "bilenchi-il-gelo",
+    "title": "Il gelo",
+    "author": "Romano Bilenchi",
+    "year": 1972,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "childhood",
+      "poverty",
+      "memory",
+      "coming_of_age",
+      "community",
+      "loss",
+      "tradition"
+    ],
+    "mood": [
+      "melancholic",
+      "nostalgic",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "linear"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "consolo-retablo",
+    "title": "Retablo",
+    "author": "Vincenzo Consolo",
+    "year": 1987,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "art",
+      "journey",
+      "identity",
+      "love",
+      "beauty",
+      "exile",
+      "literature",
+      "history"
+    ],
+    "mood": [
+      "lyrical",
+      "atmospheric",
+      "melancholic"
+    ],
+    "style": [
+      "dense",
+      "erudite",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "cheever-falconer",
+    "title": "Falconer",
+    "author": "John Cheever",
+    "year": 1977,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "survival",
+      "identity",
+      "addiction",
+      "family",
+      "sexuality",
+      "redemption",
+      "guilt",
+      "suffering"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "cheever-le-storie",
+    "title": "Le storie di John Cheever",
+    "author": "John Cheever",
+    "year": 1978,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "marriage",
+      "family",
+      "alcoholism",
+      "society",
+      "identity",
+      "conformity",
+      "loneliness",
+      "desire"
+    ],
+    "mood": [
+      "melancholic",
+      "sardonic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "dry"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "ford-the-sportswriter",
+    "title": "Lo scrittore di sport",
+    "author": "Richard Ford",
+    "year": 1986,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "grief",
+      "identity",
+      "marriage",
+      "depression",
+      "belonging",
+      "life",
+      "hope",
+      "loss"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "doctorow-ragtime",
+    "title": "Ragtime",
+    "author": "E.L. Doctorow",
+    "year": 1975,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "race",
+      "inequality",
+      "history",
+      "ambition",
+      "class",
+      "injustice",
+      "art",
+      "society"
+    ],
+    "mood": [
+      "epic",
+      "atmospheric",
+      "sardonic"
+    ],
+    "style": [
+      "non_linear",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lezioni-di-respiro",
+    "title": "Lezioni di respiro",
+    "author": "Anne Tyler",
+    "year": 1988,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "marriage",
+      "family",
+      "identity",
+      "aging",
+      "love",
+      "conformity",
+      "life",
+      "humor"
+    ],
+    "mood": [
+      "warm",
+      "humorous",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "strout-olive-kitteridge",
+    "title": "Olive Kitteridge",
+    "author": "Elizabeth Strout",
+    "year": 2008,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "marriage",
+      "community",
+      "loneliness",
+      "aging",
+      "family",
+      "life",
+      "despair",
+      "belonging"
+    ],
+    "mood": [
+      "melancholic",
+      "bittersweet",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "moore-birds-of-america",
+    "title": "Uccelli d'America",
+    "author": "Lorrie Moore",
+    "year": 1998,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "loneliness",
+      "marriage",
+      "identity",
+      "humor",
+      "life",
+      "despair",
+      "love",
+      "alienation"
+    ],
+    "mood": [
+      "sardonic",
+      "bittersweet",
+      "humorous"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "proulx-shipping-news",
+    "title": "The Shipping News",
+    "author": "Annie Proulx",
+    "year": 1993,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "identity",
+      "belonging",
+      "community",
+      "loss",
+      "redemption",
+      "journalism",
+      "nature"
+    ],
+    "mood": [
+      "atmospheric",
+      "melancholic",
+      "bittersweet"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "barnes-senso-di-una-fine",
+    "title": "Il senso di una fine",
+    "author": "Julian Barnes",
+    "year": 2011,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "time",
+      "truth",
+      "regret",
+      "aging",
+      "guilt",
+      "identity",
+      "friendship"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "unreliable_narrator"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "barnes-pappagallo-flaubert",
+    "title": "Il pappagallo di Flaubert",
+    "author": "Julian Barnes",
+    "year": 1984,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "essay"
+    ],
+    "themes": [
+      "literature",
+      "art",
+      "truth",
+      "obsession",
+      "memory",
+      "mortality",
+      "storytelling"
+    ],
+    "mood": [
+      "sardonic",
+      "contemplative",
+      "humorous"
+    ],
+    "style": [
+      "fragmented",
+      "ironic",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "burgess-arancia-meccanica",
+    "title": "Arancia meccanica",
+    "author": "Anthony Burgess",
+    "year": 1962,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "dystopia",
+      "literary_fiction"
+    ],
+    "themes": [
+      "violence",
+      "freedom",
+      "evil",
+      "society",
+      "conformity",
+      "youth",
+      "morality",
+      "good_vs_evil"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "visceral"
+    ],
+    "style": [
+      "experimental",
+      "colloquial",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "futuristic",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "greene-fine-avventura",
+    "title": "La fine dell'avventura",
+    "author": "Graham Greene",
+    "year": 1951,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "faith",
+      "jealousy",
+      "god",
+      "despair",
+      "guilt",
+      "sacrifice",
+      "obsession"
+    ],
+    "mood": [
+      "intense",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "spark-jean-brodie",
+    "title": "La signorina Jean Brodie",
+    "author": "Muriel Spark",
+    "year": 1961,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "power",
+      "manipulation",
+      "knowledge",
+      "identity",
+      "betrayal",
+      "youth",
+      "loyalty",
+      "idealism"
+    ],
+    "mood": [
+      "sardonic",
+      "unsettling",
+      "atmospheric"
+    ],
+    "style": [
+      "ironic",
+      "accessible",
+      "unreliable_narrator"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "ernaux-gli-anni",
+    "title": "Gli anni",
+    "author": "Annie Ernaux",
+    "year": 2008,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "contemporary",
+    "genres": [
+      "memoir",
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "history",
+      "society",
+      "feminism",
+      "identity",
+      "time",
+      "aging",
+      "consciousness"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "lyrical"
+    ],
+    "style": [
+      "fragmented",
+      "non_linear",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "yourcenar-memorie-adriano",
+    "title": "Memorie di Adriano",
+    "author": "Marguerite Yourcenar",
+    "year": 1951,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "empire",
+      "power",
+      "aging",
+      "death",
+      "love",
+      "philosophy",
+      "beauty",
+      "wisdom"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "lyrical"
+    ],
+    "style": [
+      "erudite",
+      "epistolary",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "tournier-venerdi",
+    "title": "Venerdì o i Limbi del Pacifico",
+    "author": "Michel Tournier",
+    "year": 1967,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "solitude",
+      "civilization",
+      "nature",
+      "survival",
+      "philosophy",
+      "freedom",
+      "myth"
+    ],
+    "mood": [
+      "contemplative",
+      "atmospheric",
+      "lyrical"
+    ],
+    "style": [
+      "dense",
+      "philosophical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "echenoz-mi-allontano",
+    "title": "Mi allontano",
+    "author": "Jean Echenoz",
+    "year": 1999,
+    "original_language": "fr",
+    "author_nationality": "french",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "love",
+      "loss",
+      "freedom",
+      "identity",
+      "journey",
+      "solitude",
+      "humor"
+    ],
+    "mood": [
+      "sardonic",
+      "playful",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "chirbes-crematorio",
+    "title": "Crematorio",
+    "author": "Rafael Chirbes",
+    "year": 2007,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "corruption",
+      "greed",
+      "society",
+      "class",
+      "decline",
+      "family",
+      "politics",
+      "morality"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "bleak"
+    ],
+    "style": [
+      "dense",
+      "maximalist",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "vila-matas-bartleby",
+    "title": "Bartleby e compagnia",
+    "author": "Enrique Vila-Matas",
+    "year": 2000,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "essay"
+    ],
+    "themes": [
+      "literature",
+      "creativity",
+      "silence",
+      "obsession",
+      "art",
+      "nihilism",
+      "identity",
+      "storytelling"
+    ],
+    "mood": [
+      "sardonic",
+      "humorous",
+      "contemplative"
+    ],
+    "style": [
+      "fragmented",
+      "ironic",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "mendoza-citta-prodigi",
+    "title": "La città dei prodigi",
+    "author": "Eduardo Mendoza",
+    "year": 1986,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "ambition",
+      "power",
+      "society",
+      "history",
+      "crime",
+      "class",
+      "transformation",
+      "corruption"
+    ],
+    "mood": [
+      "epic",
+      "sardonic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  }
+]

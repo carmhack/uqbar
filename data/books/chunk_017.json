@@ -1,0 +1,1978 @@
+[
+  {
+    "id": "tiempo-de-silencio",
+    "title": "Tiempo de silencio",
+    "author": "Luis Martín-Santos",
+    "year": 1962,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "poverty",
+      "society",
+      "power",
+      "identity",
+      "oppression",
+      "science",
+      "class",
+      "ambition"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "claustrophobic"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "el-cuarto-de-atras",
+    "title": "El cuarto de atrás",
+    "author": "Carmen Martín Gaite",
+    "year": 1978,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern",
+      "autobiography"
+    ],
+    "themes": [
+      "memory",
+      "identity",
+      "history",
+      "consciousness",
+      "nostalgia",
+      "creativity",
+      "feminism",
+      "society"
+    ],
+    "mood": [
+      "mysterious",
+      "nostalgic",
+      "contemplative"
+    ],
+    "style": [
+      "fragmented",
+      "accessible",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "si-te-dicen-que-cai",
+    "title": "Si te dicen que caí",
+    "author": "Juan Marsé",
+    "year": 1973,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "memory",
+      "poverty",
+      "childhood",
+      "history",
+      "survival",
+      "trauma",
+      "community"
+    ],
+    "mood": [
+      "dark",
+      "nostalgic",
+      "atmospheric"
+    ],
+    "style": [
+      "non_linear",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "todas-las-almas",
+    "title": "Todas las almas",
+    "author": "Javier Marías",
+    "year": 1989,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "identity",
+      "love",
+      "literature",
+      "time",
+      "nostalgia",
+      "consciousness",
+      "loss"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "erudite",
+      "philosophical",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "las-edades-de-lulu",
+    "title": "Las edades de Lulú",
+    "author": "Almudena Grandes",
+    "year": 1989,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "sexuality",
+      "desire",
+      "freedom",
+      "identity",
+      "love",
+      "society",
+      "coming_of_age",
+      "sin"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "visceral"
+    ],
+    "style": [
+      "confessional",
+      "accessible",
+      "visceral"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-sombra-del-viento",
+    "title": "La sombra del viento",
+    "author": "Carlos Ruiz Zafón",
+    "year": 2001,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "mystery",
+      "literary_fiction"
+    ],
+    "themes": [
+      "literature",
+      "love",
+      "history",
+      "identity",
+      "secrets",
+      "war",
+      "obsession",
+      "conspiracy"
+    ],
+    "mood": [
+      "atmospheric",
+      "mysterious",
+      "nostalgic"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "senas-de-identidad",
+    "title": "Señas de identidad",
+    "author": "Juan Goytisolo",
+    "year": 1966,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "exile",
+      "politics",
+      "history",
+      "rebellion",
+      "society",
+      "oppression",
+      "alienation"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "experimental",
+      "fragmented",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "el-capitan-alatriste",
+    "title": "El capitán Alatriste",
+    "author": "Arturo Pérez-Reverte",
+    "year": 1996,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "adventure"
+    ],
+    "themes": [
+      "honor",
+      "war",
+      "loyalty",
+      "power",
+      "identity",
+      "courage",
+      "history",
+      "fate"
+    ],
+    "mood": [
+      "epic",
+      "atmospheric",
+      "tense"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "el-jarama",
+    "title": "El Jarama",
+    "author": "Rafael Sánchez Ferlosio",
+    "year": 1956,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "youth",
+      "community",
+      "time",
+      "society",
+      "death",
+      "boredom",
+      "life",
+      "transience"
+    ],
+    "mood": [
+      "bleak",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "dialogue_driven",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "o-evangelho-segundo-jesus-cristo",
+    "title": "O Evangelho segundo Jesus Cristo",
+    "author": "José Saramago",
+    "year": 1991,
+    "original_language": "pt",
+    "author_nationality": "portuguese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "religion",
+      "faith",
+      "doubt",
+      "god",
+      "humanity",
+      "fate",
+      "conscience",
+      "evil"
+    ],
+    "mood": [
+      "dark",
+      "contemplative",
+      "epic"
+    ],
+    "style": [
+      "lyrical",
+      "accessible",
+      "philosophical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "as-naus-lobo-antunes",
+    "title": "As Naus",
+    "author": "António Lobo Antunes",
+    "year": 1988,
+    "original_language": "pt",
+    "author_nationality": "portuguese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern",
+      "historical_fiction"
+    ],
+    "themes": [
+      "history",
+      "colonialism",
+      "identity",
+      "decline",
+      "empire",
+      "memory",
+      "alienation",
+      "society"
+    ],
+    "mood": [
+      "dark",
+      "lyrical",
+      "melancholic"
+    ],
+    "style": [
+      "experimental",
+      "lyrical",
+      "fragmented"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "o-manual-dos-inquisidores",
+    "title": "O Manual dos Inquisidores",
+    "author": "António Lobo Antunes",
+    "year": 1996,
+    "original_language": "pt",
+    "author_nationality": "portuguese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "power",
+      "family",
+      "decline",
+      "society",
+      "history",
+      "secrets",
+      "identity",
+      "oppression"
+    ],
+    "mood": [
+      "dark",
+      "claustrophobic",
+      "atmospheric"
+    ],
+    "style": [
+      "fragmented",
+      "lyrical",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "lord-of-the-flies",
+    "title": "Lord of the Flies",
+    "author": "William Golding",
+    "year": 1954,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "dystopia"
+    ],
+    "themes": [
+      "good_vs_evil",
+      "society",
+      "power",
+      "violence",
+      "civilization",
+      "childhood",
+      "morality",
+      "darkness"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-golden-notebook",
+    "title": "The Golden Notebook",
+    "author": "Doris Lessing",
+    "year": 1962,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "feminism",
+      "identity",
+      "politics",
+      "freedom",
+      "creativity",
+      "madness",
+      "society",
+      "love"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "fragmented",
+      "psychological",
+      "experimental"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-quiet-american",
+    "title": "The Quiet American",
+    "author": "Graham Greene",
+    "year": 1955,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political",
+      "spy"
+    ],
+    "themes": [
+      "war",
+      "politics",
+      "innocence",
+      "love",
+      "colonialism",
+      "identity",
+      "truth",
+      "colonialism"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-spy-who-came-in-from-the-cold",
+    "title": "The Spy Who Came in from the Cold",
+    "author": "John le Carré",
+    "year": 1963,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "spy",
+      "thriller",
+      "literary_fiction"
+    ],
+    "themes": [
+      "betrayal",
+      "war",
+      "morality",
+      "power",
+      "truth",
+      "sacrifice",
+      "politics",
+      "surveillance"
+    ],
+    "mood": [
+      "dark",
+      "bleak",
+      "tense"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "immersive"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "midnights-children",
+    "title": "Midnight's Children",
+    "author": "Salman Rushdie",
+    "year": 1981,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism",
+      "historical_fiction"
+    ],
+    "themes": [
+      "history",
+      "identity",
+      "politics",
+      "community",
+      "memory",
+      "fate",
+      "power",
+      "family"
+    ],
+    "mood": [
+      "epic",
+      "lyrical",
+      "humorous"
+    ],
+    "style": [
+      "maximalist",
+      "lyrical",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-remains-of-the-day",
+    "title": "The Remains of the Day",
+    "author": "Kazuo Ishiguro",
+    "year": 1989,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "regret",
+      "duty",
+      "identity",
+      "loss",
+      "dignity",
+      "society",
+      "time"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "nostalgic"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "unreliable_narrator"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "white-teeth",
+    "title": "White Teeth",
+    "author": "Zadie Smith",
+    "year": 2000,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "immigration",
+      "family",
+      "race",
+      "community",
+      "history",
+      "belonging",
+      "society"
+    ],
+    "mood": [
+      "humorous",
+      "warm",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "maximalist"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "money-amis",
+    "title": "Money",
+    "author": "Martin Amis",
+    "year": 1984,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "consumerism",
+      "greed",
+      "identity",
+      "society",
+      "addiction",
+      "power",
+      "corruption",
+      "decline"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "visceral"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "confessional"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-book-of-evidence-banville",
+    "title": "The Book of Evidence",
+    "author": "John Banville",
+    "year": 1989,
+    "original_language": "en",
+    "author_nationality": "irish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "guilt",
+      "identity",
+      "evil",
+      "consciousness",
+      "art",
+      "crime",
+      "self_deception",
+      "truth"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "claustrophobic"
+    ],
+    "style": [
+      "erudite",
+      "confessional",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "amongst-women",
+    "title": "Amongst Women",
+    "author": "John McGahern",
+    "year": 1990,
+    "original_language": "en",
+    "author_nationality": "irish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "family",
+      "power",
+      "tradition",
+      "community",
+      "memory",
+      "land",
+      "masculinity",
+      "oppression"
+    ],
+    "mood": [
+      "dark",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-country-girls",
+    "title": "The Country Girls",
+    "author": "Edna O'Brien",
+    "year": 1960,
+    "original_language": "en",
+    "author_nationality": "irish",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "freedom",
+      "youth",
+      "identity",
+      "feminism",
+      "society",
+      "community",
+      "tradition",
+      "desire"
+    ],
+    "mood": [
+      "bittersweet",
+      "hopeful",
+      "nostalgic"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "colloquial"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "the-blackwater-lightship",
+    "title": "The Blackwater Lightship",
+    "author": "Colm Tóibín",
+    "year": 1999,
+    "original_language": "en",
+    "author_nationality": "irish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "family",
+      "illness",
+      "sexuality",
+      "community",
+      "grief",
+      "belonging",
+      "tradition",
+      "loss"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "hopeful"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "die-asthetik-des-widerstands",
+    "title": "Die Ästhetik des Widerstands",
+    "author": "Peter Weiss",
+    "year": 1975,
+    "original_language": "de",
+    "author_nationality": "german",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "political"
+    ],
+    "themes": [
+      "art",
+      "politics",
+      "history",
+      "struggle",
+      "creativity",
+      "consciousness",
+      "solidarity",
+      "war"
+    ],
+    "mood": [
+      "intense",
+      "epic",
+      "contemplative"
+    ],
+    "style": [
+      "erudite",
+      "dense",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "la-verdad-sobre-el-caso-savolta",
+    "title": "La verdad sobre el caso Savolta",
+    "author": "Eduardo Mendoza",
+    "year": 1975,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "crime",
+      "literary_fiction"
+    ],
+    "themes": [
+      "crime",
+      "injustice",
+      "class",
+      "corruption",
+      "history",
+      "society",
+      "power",
+      "truth"
+    ],
+    "mood": [
+      "atmospheric",
+      "tense",
+      "dark"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "primera-memoria",
+    "title": "Primera memoria",
+    "author": "Ana María Matute",
+    "year": 1960,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "childhood",
+      "war",
+      "innocence",
+      "loss",
+      "identity",
+      "cruelty",
+      "society",
+      "grief"
+    ],
+    "mood": [
+      "melancholic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "el-invierno-en-lisboa",
+    "title": "El invierno en Lisboa",
+    "author": "Antonio Muñoz Molina",
+    "year": 1987,
+    "original_language": "es",
+    "author_nationality": "spanish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "loss",
+      "memory",
+      "nostalgia",
+      "crime",
+      "desire",
+      "art",
+      "legacy"
+    ],
+    "mood": [
+      "atmospheric",
+      "melancholic",
+      "dark"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "poetic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "a-house-for-mr-biswas",
+    "title": "A House for Mr Biswas",
+    "author": "V.S. Naipaul",
+    "year": 1961,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "identity",
+      "belonging",
+      "colonialism",
+      "family",
+      "independence",
+      "ambition",
+      "society",
+      "poverty"
+    ],
+    "mood": [
+      "melancholic",
+      "humorous",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-french-lieutenants-woman",
+    "title": "The French Lieutenant's Woman",
+    "author": "John Fowles",
+    "year": 1969,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "love",
+      "freedom",
+      "society",
+      "class",
+      "identity",
+      "feminism",
+      "sexuality",
+      "time"
+    ],
+    "mood": [
+      "atmospheric",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "erudite",
+      "non_linear",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "nights-at-the-circus",
+    "title": "Nights at the Circus",
+    "author": "Angela Carter",
+    "year": 1984,
+    "original_language": "en",
+    "author_nationality": "british",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism",
+      "postmodern"
+    ],
+    "themes": [
+      "feminism",
+      "freedom",
+      "identity",
+      "myth",
+      "sexuality",
+      "power",
+      "transformation",
+      "illusion"
+    ],
+    "mood": [
+      "playful",
+      "eerie",
+      "absurd"
+    ],
+    "style": [
+      "maximalist",
+      "lyrical",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "sobre-heroes-y-tumbas",
+    "title": "Sobre héroes y tumbas",
+    "author": "Ernesto Sabato",
+    "year": 1961,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "identity",
+      "history",
+      "obsession",
+      "love",
+      "madness",
+      "society",
+      "guilt",
+      "tragedy"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "psychological",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "respiracion-artificial-piglia",
+    "title": "Respiración artificial",
+    "author": "Ricardo Piglia",
+    "year": 1980,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political",
+      "postmodern"
+    ],
+    "themes": [
+      "history",
+      "politics",
+      "literature",
+      "memory",
+      "identity",
+      "power",
+      "exile",
+      "truth"
+    ],
+    "mood": [
+      "intense",
+      "contemplative",
+      "bleak"
+    ],
+    "style": [
+      "erudite",
+      "fragmented",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "el-juguete-rabioso-arlt",
+    "title": "El juguete rabioso",
+    "author": "Roberto Arlt",
+    "year": 1926,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "poverty",
+      "youth",
+      "betrayal",
+      "ambition",
+      "society",
+      "crime",
+      "identity",
+      "rebellion"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "confessional"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "el-libro-de-manuel-cortazar",
+    "title": "El libro de Manuel",
+    "author": "Julio Cortázar",
+    "year": 1973,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political",
+      "postmodern"
+    ],
+    "themes": [
+      "politics",
+      "freedom",
+      "revolution",
+      "identity",
+      "society",
+      "creativity",
+      "solidarity",
+      "oppression"
+    ],
+    "mood": [
+      "intense",
+      "playful",
+      "dark"
+    ],
+    "style": [
+      "experimental",
+      "fragmented",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "bestiario-cortazar",
+    "title": "Bestiario",
+    "author": "Julio Cortázar",
+    "year": 1951,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "short_stories",
+      "magical_realism",
+      "surrealism"
+    ],
+    "themes": [
+      "supernatural",
+      "reality",
+      "fear",
+      "myth",
+      "identity",
+      "duality",
+      "absurdism",
+      "evil"
+    ],
+    "mood": [
+      "eerie",
+      "unsettling",
+      "mysterious"
+    ],
+    "style": [
+      "accessible",
+      "experimental",
+      "poetic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "el-coronel-no-tiene-quien-le-escriba",
+    "title": "El coronel no tiene quien le escriba",
+    "author": "Gabriel García Márquez",
+    "year": 1961,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "waiting",
+      "dignity",
+      "hope",
+      "poverty",
+      "injustice",
+      "aging",
+      "politics",
+      "struggle"
+    ],
+    "mood": [
+      "melancholic",
+      "bleak",
+      "sardonic"
+    ],
+    "style": [
+      "minimalist",
+      "dry",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "la-hojarasca-garcia-marquez",
+    "title": "La hojarasca",
+    "author": "Gabriel García Márquez",
+    "year": 1955,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "death",
+      "family",
+      "community",
+      "decline",
+      "memory",
+      "honor",
+      "solitude",
+      "time"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-region-mas-transparente",
+    "title": "La región más transparente",
+    "author": "Carlos Fuentes",
+    "year": 1958,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "identity",
+      "class",
+      "history",
+      "society",
+      "revolution",
+      "power",
+      "corruption",
+      "myth"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "terranostro-fuentes",
+    "title": "Terra nostra",
+    "author": "Carlos Fuentes",
+    "year": 1975,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "history",
+      "power",
+      "myth",
+      "empire",
+      "identity",
+      "death",
+      "time",
+      "evil"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "eerie"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "el-poder-del-perro",
+    "title": "El poder del perro",
+    "author": "Don Winslow",
+    "year": 2005,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "crime",
+      "thriller",
+      "literary_fiction"
+    ],
+    "themes": [
+      "crime",
+      "power",
+      "corruption",
+      "violence",
+      "loyalty",
+      "war",
+      "greed",
+      "betrayal"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "visceral"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "visceral"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "la-tia-julia-y-el-escribidor",
+    "title": "La tía Julia y el escribidor",
+    "author": "Mario Vargas Llosa",
+    "year": 1977,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire",
+      "postmodern"
+    ],
+    "themes": [
+      "love",
+      "creativity",
+      "society",
+      "humor",
+      "literature",
+      "identity",
+      "youth",
+      "ambition"
+    ],
+    "mood": [
+      "humorous",
+      "bittersweet",
+      "warm"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "non_linear"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-guerra-del-fin-del-mundo",
+    "title": "La guerra del fin del mundo",
+    "author": "Mario Vargas Llosa",
+    "year": 1981,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "religion",
+      "history",
+      "power",
+      "tragedy",
+      "society",
+      "faith",
+      "obsession"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "descriptive",
+      "maximalist",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "el-obsceno-pajaro-de-la-noche",
+    "title": "El obsceno pájaro de la noche",
+    "author": "José Donoso",
+    "year": 1970,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "power",
+      "madness",
+      "class",
+      "illusion",
+      "society",
+      "transformation",
+      "decline"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "claustrophobic"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "paula-allende",
+    "title": "Paula",
+    "author": "Isabel Allende",
+    "year": 1994,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "autobiography",
+      "memoir"
+    ],
+    "themes": [
+      "grief",
+      "love",
+      "family",
+      "memory",
+      "death",
+      "illness",
+      "motherhood",
+      "identity"
+    ],
+    "mood": [
+      "melancholic",
+      "tragic",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "tres-tristes-tigres",
+    "title": "Tres tristes tigres",
+    "author": "Guillermo Cabrera Infante",
+    "year": 1967,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "language",
+      "memory",
+      "youth",
+      "community",
+      "humor",
+      "nostalgia",
+      "identity",
+      "creativity"
+    ],
+    "mood": [
+      "playful",
+      "humorous",
+      "nostalgic"
+    ],
+    "style": [
+      "experimental",
+      "colloquial",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "el-mundo-alucinante-arenas",
+    "title": "El mundo alucinante",
+    "author": "Reinaldo Arenas",
+    "year": 1969,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "magical_realism",
+      "postmodern"
+    ],
+    "themes": [
+      "freedom",
+      "oppression",
+      "identity",
+      "rebellion",
+      "history",
+      "creativity",
+      "courage",
+      "politics"
+    ],
+    "mood": [
+      "dark",
+      "absurd",
+      "visceral"
+    ],
+    "style": [
+      "experimental",
+      "lyrical",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "a-maca-no-escuro",
+    "title": "A Maçã no Escuro",
+    "author": "Clarice Lispector",
+    "year": 1961,
+    "original_language": "pt",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "freedom",
+      "consciousness",
+      "existence",
+      "transformation",
+      "guilt",
+      "solitude",
+      "reality"
+    ],
+    "mood": [
+      "intense",
+      "contemplative",
+      "eerie"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "dense",
+      "experimental"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "tereza-batista-amado",
+    "title": "Teresa Batista, cansada de guerra",
+    "author": "Jorge Amado",
+    "year": 1972,
+    "original_language": "pt",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "freedom",
+      "oppression",
+      "love",
+      "survival",
+      "sexuality",
+      "society",
+      "courage",
+      "poverty"
+    ],
+    "mood": [
+      "lyrical",
+      "visceral",
+      "epic"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "lyrical"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  }
+]

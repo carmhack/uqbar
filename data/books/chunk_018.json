@@ -1,0 +1,1925 @@
+[
+  {
+    "id": "dona-barbara",
+    "title": "Doña Bárbara",
+    "author": "Rómulo Gallegos",
+    "year": 1929,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "civilization",
+      "nature",
+      "power",
+      "land",
+      "freedom",
+      "society",
+      "identity",
+      "struggle"
+    ],
+    "mood": [
+      "epic",
+      "atmospheric",
+      "dark"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-treguatregua-benedetti",
+    "title": "La tregua",
+    "author": "Mario Benedetti",
+    "year": 1960,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "solitude",
+      "aging",
+      "death",
+      "work",
+      "hope",
+      "loss",
+      "life"
+    ],
+    "mood": [
+      "bittersweet",
+      "melancholic",
+      "warm"
+    ],
+    "style": [
+      "accessible",
+      "diary_form",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "gracias-por-el-fuego-benedetti",
+    "title": "Gracias por el fuego",
+    "author": "Mario Benedetti",
+    "year": 1965,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "politics",
+      "family",
+      "corruption",
+      "society",
+      "rebellion",
+      "morality",
+      "guilt",
+      "power"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "el-astillero-onetti",
+    "title": "El astillero",
+    "author": "Juan Carlos Onetti",
+    "year": 1961,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "decline",
+      "illusion",
+      "solitude",
+      "death",
+      "society",
+      "ambition",
+      "despair",
+      "paralysis"
+    ],
+    "mood": [
+      "bleak",
+      "dark",
+      "melancholic"
+    ],
+    "style": [
+      "dense",
+      "minimalist",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "hijo-de-hombre-roa-bastos",
+    "title": "Hijo de hombre",
+    "author": "Augusto Roa Bastos",
+    "year": 1960,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "suffering",
+      "faith",
+      "community",
+      "survival",
+      "history",
+      "sacrifice",
+      "tragedy"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "intense"
+    ],
+    "style": [
+      "descriptive",
+      "lyrical",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "adán-buenosayres-marechal",
+    "title": "Adán Buenosayres",
+    "author": "Leopoldo Marechal",
+    "year": 1948,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "philosophy",
+      "society",
+      "humor",
+      "myth",
+      "creativity",
+      "community",
+      "spirituality"
+    ],
+    "mood": [
+      "epic",
+      "absurd",
+      "humorous"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "ironic"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "el-informe-de-brodie-borges",
+    "title": "El informe de Brodie",
+    "author": "Jorge Luis Borges",
+    "year": 1970,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "violence",
+      "honor",
+      "morality",
+      "myth",
+      "civilization",
+      "duality",
+      "evil",
+      "fate"
+    ],
+    "mood": [
+      "dark",
+      "contemplative",
+      "contemplative"
+    ],
+    "style": [
+      "minimalist",
+      "erudite",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-invención-de-morel",
+    "title": "La invención de Morel",
+    "author": "Adolfo Bioy Casares",
+    "year": 1940,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "science_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "love",
+      "obsession",
+      "illusion",
+      "time",
+      "identity",
+      "reality",
+      "technology",
+      "time"
+    ],
+    "mood": [
+      "mysterious",
+      "eerie",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "philosophical"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "manual-de-pintura-y-calligrafia-saramago",
+    "title": "El Manual de pintura y caligrafía",
+    "author": "Juan José Saer",
+    "year": 1974,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "art",
+      "identity",
+      "creativity",
+      "consciousness",
+      "beauty",
+      "reality",
+      "solitude",
+      "time"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "dense",
+      "philosophical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "la-pesquisa-saer",
+    "title": "La pesquisa",
+    "author": "Juan José Saer",
+    "year": 1994,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "crime",
+      "reality",
+      "consciousness",
+      "memory",
+      "identity",
+      "truth",
+      "violence",
+      "solitude"
+    ],
+    "mood": [
+      "mysterious",
+      "contemplative",
+      "dark"
+    ],
+    "style": [
+      "dense",
+      "philosophical",
+      "immersive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "como-agua-para-chocolate",
+    "title": "Como agua para chocolate",
+    "author": "Laura Esquivel",
+    "year": 1989,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "magical_realism",
+      "romance",
+      "historical_fiction"
+    ],
+    "themes": [
+      "love",
+      "tradition",
+      "family",
+      "freedom",
+      "feminism",
+      "desire",
+      "fate",
+      "tradition"
+    ],
+    "mood": [
+      "warm",
+      "bittersweet",
+      "lyrical"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "aura-fuentes",
+    "title": "Aura",
+    "author": "Carlos Fuentes",
+    "year": 1962,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "gothic",
+      "magical_realism"
+    ],
+    "themes": [
+      "identity",
+      "time",
+      "obsession",
+      "supernatural",
+      "desire",
+      "death",
+      "duality",
+      "reality"
+    ],
+    "mood": [
+      "eerie",
+      "dark",
+      "mysterious"
+    ],
+    "style": [
+      "experimental",
+      "poetic",
+      "philosophical"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "second_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "el-laberinto-de-la-soledad-paz",
+    "title": "El laberinto de la soledad",
+    "author": "Octavio Paz",
+    "year": 1950,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "essay",
+      "philosophy"
+    ],
+    "themes": [
+      "identity",
+      "history",
+      "solitude",
+      "myth",
+      "society",
+      "consciousness",
+      "belonging",
+      "myth"
+    ],
+    "mood": [
+      "contemplative",
+      "intense",
+      "epic"
+    ],
+    "style": [
+      "erudite",
+      "philosophical",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "el-desfile-del-amor-pitol",
+    "title": "El desfile del amor",
+    "author": "Sergio Pitol",
+    "year": 1984,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime",
+      "postmodern"
+    ],
+    "themes": [
+      "memory",
+      "history",
+      "identity",
+      "crime",
+      "society",
+      "truth",
+      "nostalgia",
+      "secrets"
+    ],
+    "mood": [
+      "mysterious",
+      "humorous",
+      "contemplative"
+    ],
+    "style": [
+      "ironic",
+      "erudite",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "juan-rulfo-pedro-paramo",
+    "title": "Balún Canán",
+    "author": "Rosario Castellanos",
+    "year": 1957,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "childhood",
+      "inequality",
+      "class",
+      "race",
+      "feminism",
+      "identity",
+      "oppression",
+      "history"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "contemplative"
+    ],
+    "style": [
+      "lyrical",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "el-otono-del-patriarca",
+    "title": "El otoño del patriarca",
+    "author": "Gabriel García Márquez",
+    "year": 1975,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism",
+      "political"
+    ],
+    "themes": [
+      "power",
+      "solitude",
+      "decline",
+      "mortality",
+      "corruption",
+      "history",
+      "evil",
+      "oppression"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "claustrophobic"
+    ],
+    "style": [
+      "maximalist",
+      "lyrical",
+      "stream_of_consciousness"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "sin-remedio-caballero-calderon",
+    "title": "El buen salvaje",
+    "author": "Eduardo Caballero Calderón",
+    "year": 1966,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "exile",
+      "identity",
+      "creativity",
+      "ambition",
+      "solitude",
+      "literature",
+      "alienation",
+      "society"
+    ],
+    "mood": [
+      "melancholic",
+      "sardonic",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "diary_form",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "grande-sertao-veredas-guimaraes-rosa",
+    "title": "Grande Sertão: Veredas",
+    "author": "João Guimarães Rosa",
+    "year": 1956,
+    "original_language": "pt",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism",
+      "historical_fiction"
+    ],
+    "themes": [
+      "good_vs_evil",
+      "fate",
+      "nature",
+      "violence",
+      "identity",
+      "philosophy",
+      "solitude",
+      "love"
+    ],
+    "mood": [
+      "epic",
+      "lyrical",
+      "atmospheric"
+    ],
+    "style": [
+      "experimental",
+      "lyrical",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "lacos-de-familia-lispector",
+    "title": "Laços de família",
+    "author": "Clarice Lispector",
+    "year": 1960,
+    "original_language": "pt",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "consciousness",
+      "family",
+      "solitude",
+      "feminism",
+      "reality",
+      "time",
+      "consciousness"
+    ],
+    "mood": [
+      "intense",
+      "eerie",
+      "contemplative"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "experimental",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "vidas-secas-graciliano-ramos",
+    "title": "Vidas secas",
+    "author": "Graciliano Ramos",
+    "year": 1938,
+    "original_language": "pt",
+    "author_nationality": "latin_american",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "survival",
+      "land",
+      "suffering",
+      "family",
+      "nature",
+      "injustice",
+      "silence"
+    ],
+    "mood": [
+      "bleak",
+      "atmospheric",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "o-cortico-azevedo",
+    "title": "O Cortiço",
+    "author": "Aluísio de Azevedo",
+    "year": 1890,
+    "original_language": "pt",
+    "author_nationality": "latin_american",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "class",
+      "poverty",
+      "society",
+      "community",
+      "sexuality",
+      "work",
+      "inequality",
+      "race"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "2666-nocturno-donoso",
+    "title": "Nocturno de Chile",
+    "author": "Roberto Bolaño",
+    "year": 2000,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "guilt",
+      "politics",
+      "literature",
+      "oppression",
+      "society",
+      "conscience",
+      "betrayal",
+      "shame"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "unsettling"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "ironic",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "estrella-distante-bolano",
+    "title": "Estrella distante",
+    "author": "Roberto Bolaño",
+    "year": 1996,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "evil",
+      "art",
+      "violence",
+      "identity",
+      "politics",
+      "madness",
+      "memory",
+      "darkness"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "los-cachorros-vargas-llosa",
+    "title": "Los cachorros",
+    "author": "Mario Vargas Llosa",
+    "year": 1967,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "youth",
+      "identity",
+      "trauma",
+      "masculinity",
+      "society",
+      "shame",
+      "community",
+      "loss"
+    ],
+    "mood": [
+      "dark",
+      "melancholic",
+      "visceral"
+    ],
+    "style": [
+      "experimental",
+      "minimalist",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "pantaleón-y-las-visitadoras",
+    "title": "Pantaleón y las visitadoras",
+    "author": "Mario Vargas Llosa",
+    "year": 1973,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "satire",
+      "literary_fiction"
+    ],
+    "themes": [
+      "bureaucracy",
+      "humor",
+      "sexuality",
+      "society",
+      "duty",
+      "absurdism",
+      "politics",
+      "morality"
+    ],
+    "mood": [
+      "humorous",
+      "sardonic",
+      "absurd"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "dialogue_driven"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "el-siglo-de-las-luces-carpentier",
+    "title": "El siglo de las luces",
+    "author": "Alejo Carpentier",
+    "year": 1962,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "revolution",
+      "history",
+      "power",
+      "freedom",
+      "fate",
+      "colonialism",
+      "identity",
+      "time"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "erudite",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "paradiso-lezama-lima",
+    "title": "Paradiso",
+    "author": "José Lezama Lima",
+    "year": 1966,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "sexuality",
+      "poetry",
+      "creation",
+      "family",
+      "consciousness",
+      "myth",
+      "spirituality"
+    ],
+    "mood": [
+      "lyrical",
+      "eerie",
+      "epic"
+    ],
+    "style": [
+      "maximalist",
+      "erudite",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "sobre-la-pampa-lynch",
+    "title": "El inglés de los güesos",
+    "author": "Benito Lynch",
+    "year": 1924,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "solitude",
+      "land",
+      "tragedy",
+      "nature",
+      "identity",
+      "community",
+      "class"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "colloquial"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "el-reino-de-este-mundo-carpentier",
+    "title": "El reino de este mundo",
+    "author": "Alejo Carpentier",
+    "year": 1949,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "revolution",
+      "slavery",
+      "freedom",
+      "myth",
+      "colonialism",
+      "history",
+      "power",
+      "identity"
+    ],
+    "mood": [
+      "epic",
+      "atmospheric",
+      "dark"
+    ],
+    "style": [
+      "lyrical",
+      "erudite",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "juntacadaveres-onetti",
+    "title": "Juntacadáveres",
+    "author": "Juan Carlos Onetti",
+    "year": 1964,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "decline",
+      "sexuality",
+      "society",
+      "solitude",
+      "community",
+      "illusion",
+      "corruption",
+      "despair"
+    ],
+    "mood": [
+      "dark",
+      "bleak",
+      "sardonic"
+    ],
+    "style": [
+      "dense",
+      "psychological",
+      "minimalist"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "los-rios-profundos-arguedas",
+    "title": "Los ríos profundos",
+    "author": "José María Arguedas",
+    "year": 1958,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "race",
+      "childhood",
+      "community",
+      "inequality",
+      "belonging",
+      "nature",
+      "tradition"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-ciudad-y-los-perros-vargas-llosa",
+    "title": "La ciudad y los perros",
+    "author": "Mario Vargas Llosa",
+    "year": 1963,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "violence",
+      "power",
+      "society",
+      "identity",
+      "masculinity",
+      "corruption",
+      "youth",
+      "conformity"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "visceral"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "amado-nervo-la-amada-inmovil",
+    "title": "El túnel",
+    "author": "Ernesto Sabato",
+    "year": 1948,
+    "original_language": "es",
+    "author_nationality": "latin_american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "obsession",
+      "loneliness",
+      "jealousy",
+      "madness",
+      "evil",
+      "love",
+      "solitude",
+      "guilt"
+    ],
+    "mood": [
+      "dark",
+      "claustrophobic",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "psychological"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-wind-up-bird-chronicle",
+    "title": "The Wind-Up Bird Chronicle",
+    "author": "Haruki Murakami",
+    "year": 1994,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "identity",
+      "loss",
+      "war",
+      "solitude",
+      "consciousness",
+      "reality",
+      "dreams",
+      "history"
+    ],
+    "mood": [
+      "mysterious",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "experimental"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "kokoro-no-yaami-kawabata",
+    "title": "Yukiguni / Snow Country",
+    "author": "Yasunari Kawabata",
+    "year": 1937,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "solitude",
+      "transience",
+      "beauty",
+      "nature",
+      "desire",
+      "loss",
+      "melancholy"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "ningen-shikkaku-dazai",
+    "title": "Indigno di essere umano",
+    "author": "Osamu Dazai",
+    "year": 1948,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "autobiography",
+      "literary_fiction"
+    ],
+    "themes": [
+      "alienation",
+      "shame",
+      "depression",
+      "identity",
+      "addiction",
+      "death",
+      "solitude",
+      "consciousness"
+    ],
+    "mood": [
+      "dark",
+      "bleak",
+      "intense"
+    ],
+    "style": [
+      "confessional",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "wagahai-wa-neko-de-aru-soseki",
+    "title": "Sono un gatto",
+    "author": "Natsume Soseki",
+    "year": 1906,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "satire",
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "society",
+      "humor",
+      "identity",
+      "class",
+      "conformity",
+      "humanity",
+      "wisdom",
+      "tradition"
+    ],
+    "mood": [
+      "humorous",
+      "sardonic",
+      "contemplative"
+    ],
+    "style": [
+      "ironic",
+      "accessible",
+      "colloquial"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "botchan-soseki",
+    "title": "Botchan",
+    "author": "Natsume Soseki",
+    "year": 1906,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "morality",
+      "conformity",
+      "society",
+      "tradition",
+      "rebellion",
+      "humor",
+      "morality"
+    ],
+    "mood": [
+      "humorous",
+      "bittersweet",
+      "warm"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "colloquial"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-sailor-who-fell-from-grace-with-the-sea",
+    "title": "Il marinaio che aveva perduto la grazia del mare",
+    "author": "Yukio Mishima",
+    "year": 1963,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "violence",
+      "identity",
+      "society",
+      "youth",
+      "cruelty",
+      "betrayal",
+      "innocence",
+      "despair"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-temple-of-dawn-mishima",
+    "title": "L'angelo in decomposizione",
+    "author": "Yukio Mishima",
+    "year": 1970,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "philosophy"
+    ],
+    "themes": [
+      "beauty",
+      "mortality",
+      "spirituality",
+      "identity",
+      "time",
+      "civilization",
+      "decline",
+      "coexistence"
+    ],
+    "mood": [
+      "lyrical",
+      "contemplative",
+      "dark"
+    ],
+    "style": [
+      "erudite",
+      "philosophical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "cha-guan-lao-she",
+    "title": "Casa da tè",
+    "author": "Lao She",
+    "year": 1957,
+    "original_language": "zh",
+    "author_nationality": "chinese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "drama",
+      "historical_fiction"
+    ],
+    "themes": [
+      "history",
+      "society",
+      "decline",
+      "community",
+      "tradition",
+      "politics",
+      "fate",
+      "history"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "epic"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "hong-gao-liang-jia-zu-mo-yan",
+    "title": "Il clan del sorgo rosso",
+    "author": "Mo Yan",
+    "year": 1987,
+    "original_language": "zh",
+    "author_nationality": "chinese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "family",
+      "history",
+      "survival",
+      "violence",
+      "land",
+      "courage",
+      "memory"
+    ],
+    "mood": [
+      "epic",
+      "visceral",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "alive-yu-hua",
+    "title": "Vivere",
+    "author": "Yu Hua",
+    "year": 1993,
+    "original_language": "zh",
+    "author_nationality": "chinese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "survival",
+      "loss",
+      "history",
+      "family",
+      "suffering",
+      "fate",
+      "poverty",
+      "tragedy"
+    ],
+    "mood": [
+      "tragic",
+      "melancholic",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "brothers-yu-hua",
+    "title": "Fratelli",
+    "author": "Yu Hua",
+    "year": 2005,
+    "original_language": "zh",
+    "author_nationality": "chinese",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "history",
+      "family",
+      "society",
+      "greed",
+      "politics",
+      "tragedy",
+      "violence",
+      "transformation"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "epic"
+    ],
+    "style": [
+      "accessible",
+      "maximalist",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-white-tiger-adiga",
+    "title": "La tigre bianca",
+    "author": "Aravind Adiga",
+    "year": 2008,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "class",
+      "poverty",
+      "corruption",
+      "ambition",
+      "society",
+      "crime",
+      "inequality",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "visceral"
+    ],
+    "style": [
+      "colloquial",
+      "ironic",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-inheritance-of-loss-desai",
+    "title": "L'eredità della perdita",
+    "author": "Kiran Desai",
+    "year": 2006,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "immigration",
+      "identity",
+      "colonialism",
+      "belonging",
+      "loss",
+      "class",
+      "exile",
+      "family"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "bleak"
+    ],
+    "style": [
+      "lyrical",
+      "erudite",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "please-look-after-mom",
+    "title": "Prenditi cura di mia madre",
+    "author": "Shin Kyung-sook",
+    "year": 2008,
+    "original_language": "ko",
+    "author_nationality": "korean",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "family",
+      "motherhood",
+      "grief",
+      "memory",
+      "guilt",
+      "identity",
+      "society",
+      "loss"
+    ],
+    "mood": [
+      "melancholic",
+      "haunting",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "your-republic-is-calling-you-kim-young-ha",
+    "title": "La tua repubblica ti chiama",
+    "author": "Kim Young-ha",
+    "year": 2006,
+    "original_language": "ko",
+    "author_nationality": "korean",
+    "historical_period": "contemporary",
+    "genres": [
+      "thriller",
+      "literary_fiction",
+      "spy"
+    ],
+    "themes": [
+      "identity",
+      "loyalty",
+      "politics",
+      "betrayal",
+      "secrets",
+      "society",
+      "surveillance",
+      "freedom"
+    ],
+    "mood": [
+      "tense",
+      "dark",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  }
+]

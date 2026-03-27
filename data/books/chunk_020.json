@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "half-of-a-yellow-sun-adichie",
+    "title": "Metà di un sole giallo",
+    "author": "Chimamanda Ngozi Adichie",
+    "year": 2006,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "love",
+      "identity",
+      "colonialism",
+      "history",
+      "society",
+      "tragedy",
+      "survival"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "epic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "a-long-way-gone-beah",
+    "title": "Un lungo cammino",
+    "author": "Ishmael Beah",
+    "year": 2007,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "contemporary",
+    "genres": [
+      "autobiography",
+      "memoir",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "childhood",
+      "violence",
+      "survival",
+      "trauma",
+      "hope",
+      "community",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "haunting",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "so-long-a-letter-ba",
+    "title": "Una lettera così lunga",
+    "author": "Mariama Bâ",
+    "year": 1979,
+    "original_language": "fr",
+    "author_nationality": "african",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "feminism",
+      "marriage",
+      "betrayal",
+      "friendship",
+      "society",
+      "tradition",
+      "identity",
+      "loss"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "epistolary",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "anthills-of-the-savannah-achebe",
+    "title": "I formicai della savana",
+    "author": "Chinua Achebe",
+    "year": 1987,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "power",
+      "corruption",
+      "society",
+      "politics",
+      "friendship",
+      "justice",
+      "identity",
+      "community"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "midaq-alley-mahfouz",
+    "title": "Il vicolo dei miracoli",
+    "author": "Naguib Mahfouz",
+    "year": 1947,
+    "original_language": "ar",
+    "author_nationality": "arabic",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "desire",
+      "community",
+      "fate",
+      "society",
+      "survival",
+      "class",
+      "war"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-map-of-love-soueif",
+    "title": "La mappa dell'amore",
+    "author": "Ahdaf Soueif",
+    "year": 1999,
+    "original_language": "en",
+    "author_nationality": "arabic",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "history",
+      "colonialism",
+      "identity",
+      "memory",
+      "politics",
+      "belonging",
+      "coexistence"
+    ],
+    "mood": [
+      "atmospheric",
+      "romantic",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-blood-of-flowers-amirrezvani",
+    "title": "La sposa del vento",
+    "author": "Anita Amirrezvani",
+    "year": 2007,
+    "original_language": "en",
+    "author_nationality": "middle_eastern",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "art",
+      "feminism",
+      "freedom",
+      "identity",
+      "society",
+      "creativity",
+      "tradition",
+      "survival"
+    ],
+    "mood": [
+      "atmospheric",
+      "lyrical",
+      "dark"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "beirut-blues-hanan-al-shaykh",
+    "title": "Beirut Blues",
+    "author": "Hanan al-Shaykh",
+    "year": 1992,
+    "original_language": "ar",
+    "author_nationality": "arabic",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "exile",
+      "identity",
+      "love",
+      "belonging",
+      "loss",
+      "society",
+      "feminism"
+    ],
+    "mood": [
+      "dark",
+      "melancholic",
+      "lyrical"
+    ],
+    "style": [
+      "accessible",
+      "epistolary",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-piano-lesson-campion",
+    "title": "Tirra Lirra by the River",
+    "author": "Jessica Anderson",
+    "year": 1978,
+    "original_language": "en",
+    "author_nationality": "australian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "freedom",
+      "memory",
+      "feminism",
+      "aging",
+      "society",
+      "nostalgia",
+      "truth"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "voss-patrick-white",
+    "title": "L'occhio della tempesta",
+    "author": "Patrick White",
+    "year": 1973,
+    "original_language": "en",
+    "author_nationality": "australian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "aging",
+      "death",
+      "family",
+      "morality",
+      "life",
+      "consciousness",
+      "power",
+      "wisdom"
+    ],
+    "mood": [
+      "dark",
+      "lyrical",
+      "contemplative"
+    ],
+    "style": [
+      "erudite",
+      "stream_of_consciousness",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-book-thief-zusak",
+    "title": "La ladra di libri",
+    "author": "Markus Zusak",
+    "year": 2005,
+    "original_language": "en",
+    "author_nationality": "australian",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "young_adult"
+    ],
+    "themes": [
+      "war",
+      "death",
+      "literature",
+      "friendship",
+      "survival",
+      "hope",
+      "tragedy",
+      "humanity"
+    ],
+    "mood": [
+      "dark",
+      "bittersweet",
+      "haunting"
+    ],
+    "style": [
+      "accessible",
+      "non_linear",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-tiger-by-the-tail-rumiz",
+    "title": "Il processo di Kafka",
+    "author": "Péter Nádas",
+    "year": 1986,
+    "original_language": "hu",
+    "author_nationality": "hungarian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "history",
+      "identity",
+      "politics",
+      "memory",
+      "family",
+      "consciousness",
+      "society",
+      "oppression"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "dense",
+      "erudite",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "herta-muller-the-land-of-green-plums",
+    "title": "In viaggio su una gamba sola",
+    "author": "Herta Müller",
+    "year": 1992,
+    "original_language": "de",
+    "author_nationality": "eastern_european",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "exile",
+      "identity",
+      "alienation",
+      "belonging",
+      "loneliness",
+      "freedom",
+      "surveillance",
+      "migration"
+    ],
+    "mood": [
+      "melancholic",
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "minimalist",
+      "lyrical",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-tin-drum-grassroots",
+    "title": "La risata del diavolo",
+    "author": "Mircea Cărtărescu",
+    "year": 1996,
+    "original_language": "fr",
+    "author_nationality": "eastern_european",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism",
+      "postmodern"
+    ],
+    "themes": [
+      "memory",
+      "identity",
+      "history",
+      "consciousness",
+      "dreams",
+      "myth",
+      "reality",
+      "childhood"
+    ],
+    "mood": [
+      "lyrical",
+      "eerie",
+      "epic"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "the-last-unicorn-miklosh",
+    "title": "Il libro dei ricordi",
+    "author": "Péter Nádas",
+    "year": 1986,
+    "original_language": "hu",
+    "author_nationality": "hungarian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "identity",
+      "sexuality",
+      "history",
+      "consciousness",
+      "time",
+      "society",
+      "body"
+    ],
+    "mood": [
+      "contemplative",
+      "intense",
+      "lyrical"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "philosophical",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-sorrows-of-belgium-claus",
+    "title": "Le pene del Belgio",
+    "author": "Hugo Claus",
+    "year": 1983,
+    "original_language": "nl",
+    "author_nationality": "belgian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "war",
+      "childhood",
+      "identity",
+      "society",
+      "history",
+      "memory",
+      "guilt",
+      "betrayal"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "death-ceremony-kazantzakis",
+    "title": "Cristo di nuovo in croce",
+    "author": "Nikos Kazantzakis",
+    "year": 1954,
+    "original_language": "el",
+    "author_nationality": "greek",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "religion",
+      "injustice",
+      "community",
+      "sacrifice",
+      "oppression",
+      "faith",
+      "morality",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-appointed-hour-andric",
+    "title": "La cronaca di Travnik",
+    "author": "Ivo Andrić",
+    "year": 1945,
+    "original_language": "hr",
+    "author_nationality": "eastern_european",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "history",
+      "politics",
+      "colonialism",
+      "identity",
+      "society",
+      "coexistence",
+      "empire",
+      "struggle"
+    ],
+    "mood": [
+      "atmospheric",
+      "dark",
+      "epic"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "season-of-migration-extra",
+    "title": "Allah n'est pas obligé",
+    "author": "Ahmadou Kourouma",
+    "year": 2000,
+    "original_language": "fr",
+    "author_nationality": "african",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "war",
+      "political"
+    ],
+    "themes": [
+      "war",
+      "childhood",
+      "violence",
+      "survival",
+      "society",
+      "poverty",
+      "history",
+      "despair"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "sardonic"
+    ],
+    "style": [
+      "colloquial",
+      "accessible",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-no-1-ladies-detective-mccall-smith",
+    "title": "La prima detective del Botswana",
+    "author": "Alexander McCall Smith",
+    "year": 1998,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "crime",
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "community",
+      "justice",
+      "identity",
+      "tradition",
+      "society",
+      "wisdom",
+      "life",
+      "belonging"
+    ],
+    "mood": [
+      "warm",
+      "humorous",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "colloquial"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "the-story-of-zahra-al-shaykh",
+    "title": "La storia di Zahra",
+    "author": "Hanan al-Shaykh",
+    "year": 1980,
+    "original_language": "ar",
+    "author_nationality": "arabic",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "feminism",
+      "sexuality",
+      "identity",
+      "society",
+      "trauma",
+      "oppression",
+      "freedom"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "haunting"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-patience-stone-rahimi",
+    "title": "La pietra della pazienza",
+    "author": "Atiq Rahimi",
+    "year": 2008,
+    "original_language": "fr",
+    "author_nationality": "middle_eastern",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "marriage",
+      "silence",
+      "feminism",
+      "suffering",
+      "identity",
+      "faith",
+      "courage"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "lyrical"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "mr-gwyn-baricco",
+    "title": "Orfani con gli stivali",
+    "author": "Georgi Gospodinov",
+    "year": 2011,
+    "original_language": "de",
+    "author_nationality": "eastern_european",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "history",
+      "nostalgia",
+      "identity",
+      "society",
+      "time",
+      "consciousness",
+      "childhood"
+    ],
+    "mood": [
+      "nostalgic",
+      "lyrical",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "fragmented"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "your-face-tomorrow-marias",
+    "title": "Ferit",
+    "author": "Ismail Kadare",
+    "year": 1978,
+    "original_language": "fr",
+    "author_nationality": "eastern_european",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "oppression",
+      "history",
+      "identity",
+      "power",
+      "politics",
+      "myth",
+      "society",
+      "fate"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "epic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-general-of-the-dead-army-kadare",
+    "title": "Il generale dell'armata morta",
+    "author": "Ismail Kadare",
+    "year": 1963,
+    "original_language": "fr",
+    "author_nationality": "eastern_european",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "death",
+      "memory",
+      "identity",
+      "history",
+      "guilt",
+      "humanity",
+      "loss"
+    ],
+    "mood": [
+      "dark",
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "dry"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "solzhenitsyn-one-day",
+    "title": "Una giornata di Ivan Denisovič",
+    "author": "Aleksandr Solzhenitsyn",
+    "year": 1962,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "survival",
+      "oppression",
+      "dignity",
+      "politics",
+      "poverty",
+      "power",
+      "solidarity",
+      "humanity"
+    ],
+    "mood": [
+      "bleak",
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "venedikt-erofeev-moskva",
+    "title": "Mosca-Petuški",
+    "author": "Venedikt Erofeev",
+    "year": 1973,
+    "original_language": "ru",
+    "author_nationality": "russian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "alcoholism",
+      "society",
+      "alienation",
+      "absurdism",
+      "freedom",
+      "solitude",
+      "consciousness",
+      "despair"
+    ],
+    "mood": [
+      "absurd",
+      "dark",
+      "humorous"
+    ],
+    "style": [
+      "experimental",
+      "ironic",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  }
+]

@@ -1,0 +1,2013 @@
+[
+  {
+    "id": "gomorra",
+    "title": "Gomorra",
+    "author": "Roberto Saviano",
+    "year": 2006,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "essay",
+      "sociology",
+      "political"
+    ],
+    "themes": [
+      "crime",
+      "power",
+      "corruption",
+      "violence",
+      "poverty",
+      "society",
+      "injustice",
+      "inequality"
+    ],
+    "mood": [
+      "dark",
+      "visceral",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "visceral",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "romanzo-criminale",
+    "title": "Romanzo criminale",
+    "author": "Giancarlo De Cataldo",
+    "year": 2002,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "crime",
+      "historical_fiction",
+      "political"
+    ],
+    "themes": [
+      "crime",
+      "power",
+      "corruption",
+      "violence",
+      "society",
+      "politics",
+      "history",
+      "friendship"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "epic"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "descriptive"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "accabadora",
+    "title": "Accabadora",
+    "author": "Michela Murgia",
+    "year": 2009,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "death",
+      "family",
+      "tradition",
+      "community",
+      "silence",
+      "guilt",
+      "belonging",
+      "motherhood"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "larminuta",
+    "title": "L'arminuta",
+    "author": "Donatella Di Pietrantonio",
+    "year": 2017,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "family",
+      "identity",
+      "belonging",
+      "poverty",
+      "childhood",
+      "loss",
+      "shame",
+      "community"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "acciaio",
+    "title": "Acciaio",
+    "author": "Silvia Avallone",
+    "year": 2010,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "friendship",
+      "identity",
+      "class",
+      "youth",
+      "work",
+      "desire",
+      "violence",
+      "freedom"
+    ],
+    "mood": [
+      "intense",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-solitudine-dei-numeri-primi",
+    "title": "La solitudine dei numeri primi",
+    "author": "Paolo Giordano",
+    "year": 2008,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age",
+      "romance"
+    ],
+    "themes": [
+      "loneliness",
+      "identity",
+      "trauma",
+      "love",
+      "loss",
+      "family",
+      "illness",
+      "friendship"
+    ],
+    "mood": [
+      "melancholic",
+      "intense",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "due-vite-trevi",
+    "title": "Due vite",
+    "author": "Emanuele Trevi",
+    "year": 2021,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "autobiography",
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "friendship",
+      "death",
+      "memory",
+      "art",
+      "loss",
+      "literature",
+      "identity",
+      "grief"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "lyrical"
+    ],
+    "style": [
+      "confessional",
+      "accessible",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "spatriati",
+    "title": "Spatriati",
+    "author": "Mario Desiati",
+    "year": 2021,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "sexuality",
+      "belonging",
+      "freedom",
+      "migration",
+      "youth",
+      "friendship",
+      "solitude"
+    ],
+    "mood": [
+      "melancholic",
+      "bittersweet",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lacqua-del-lago-non-e-mai-dolce",
+    "title": "L'acqua del lago non è mai dolce",
+    "author": "Giulia Caminito",
+    "year": 2021,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "family",
+      "poverty",
+      "identity",
+      "feminism",
+      "violence",
+      "class",
+      "freedom",
+      "anger"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "visceral",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "resto-qui",
+    "title": "Resto qui",
+    "author": "Marco Balzano",
+    "year": 2018,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "family",
+      "survival",
+      "loss",
+      "community",
+      "motherhood",
+      "history",
+      "silence"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "intense"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "prima-di-noi-fontana",
+    "title": "Prima di noi",
+    "author": "Giorgio Fontana",
+    "year": 2016,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "history",
+      "memory",
+      "war",
+      "identity",
+      "legacy",
+      "community",
+      "time"
+    ],
+    "mood": [
+      "melancholic",
+      "epic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "jack-frusciante-e-uscito-dal-gruppo",
+    "title": "Jack Frusciante è uscito dal gruppo",
+    "author": "Enrico Brizzi",
+    "year": 1994,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age",
+      "romance"
+    ],
+    "themes": [
+      "youth",
+      "love",
+      "friendship",
+      "art",
+      "identity",
+      "rebellion",
+      "nostalgia",
+      "freedom"
+    ],
+    "mood": [
+      "nostalgic",
+      "hopeful",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "epistolary"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "contemporary",
+    "target_audience": "young_adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "stabat-mater-scarpa",
+    "title": "Stabat Mater",
+    "author": "Tiziano Scarpa",
+    "year": 2008,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "creativity",
+      "art",
+      "religion",
+      "faith",
+      "identity",
+      "solitude",
+      "silence",
+      "freedom"
+    ],
+    "mood": [
+      "lyrical",
+      "contemplative",
+      "haunting"
+    ],
+    "style": [
+      "poetic",
+      "immersive",
+      "epistolary"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "addio-fantasmi",
+    "title": "Addio fantasmi",
+    "author": "Nadia Terranova",
+    "year": 2018,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "family",
+      "trauma",
+      "identity",
+      "memory",
+      "loss",
+      "silence",
+      "grief",
+      "motherhood"
+    ],
+    "mood": [
+      "melancholic",
+      "haunting",
+      "contemplative"
+    ],
+    "style": [
+      "psychological",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-desiderio-di-essere-come-tutti",
+    "title": "Il desiderio di essere come tutti",
+    "author": "Francesco Piccolo",
+    "year": 2013,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "autobiography",
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "identity",
+      "politics",
+      "history",
+      "society",
+      "conscience",
+      "family",
+      "belonging",
+      "nostalgia"
+    ],
+    "mood": [
+      "contemplative",
+      "nostalgic",
+      "sardonic"
+    ],
+    "style": [
+      "confessional",
+      "ironic",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "con-le-peggiori-intenzioni",
+    "title": "Con le peggiori intenzioni",
+    "author": "Alessandro Piperno",
+    "year": 2005,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "family",
+      "class",
+      "desire",
+      "pride",
+      "youth",
+      "self_deception",
+      "belonging"
+    ],
+    "mood": [
+      "sardonic",
+      "bittersweet",
+      "intense"
+    ],
+    "style": [
+      "ironic",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "testimone-inconsapevole",
+    "title": "Testimone inconsapevole",
+    "author": "Gianrico Carofiglio",
+    "year": 2002,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "crime",
+      "thriller",
+      "literary_fiction"
+    ],
+    "themes": [
+      "justice",
+      "truth",
+      "corruption",
+      "duty",
+      "society",
+      "law",
+      "dignity",
+      "race"
+    ],
+    "mood": [
+      "tense",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "psychological"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "troppi-paradisi",
+    "title": "Troppi paradisi",
+    "author": "Walter Siti",
+    "year": 2006,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "desire",
+      "consumerism",
+      "identity",
+      "sexuality",
+      "society",
+      "self_deception",
+      "addiction",
+      "reality"
+    ],
+    "mood": [
+      "sardonic",
+      "dark",
+      "unsettling"
+    ],
+    "style": [
+      "confessional",
+      "ironic",
+      "experimental"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "non-ora-non-qui",
+    "title": "Non ora, non qui",
+    "author": "Erri De Luca",
+    "year": 1989,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "childhood",
+      "nostalgia",
+      "family",
+      "identity",
+      "memory",
+      "community",
+      "tradition",
+      "belonging"
+    ],
+    "mood": [
+      "melancholic",
+      "nostalgic",
+      "lyrical"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "in-nome-della-madre",
+    "title": "In nome della madre",
+    "author": "Erri De Luca",
+    "year": 2006,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "faith",
+      "religion",
+      "motherhood",
+      "sacrifice",
+      "love",
+      "god",
+      "identity",
+      "innocence"
+    ],
+    "mood": [
+      "lyrical",
+      "contemplative",
+      "intense"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "via-gemito",
+    "title": "Via Gemito",
+    "author": "Domenico Starnone",
+    "year": 2000,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "autobiography"
+    ],
+    "themes": [
+      "family",
+      "art",
+      "identity",
+      "creativity",
+      "parenthood",
+      "ambition",
+      "memory",
+      "class"
+    ],
+    "mood": [
+      "intense",
+      "bittersweet",
+      "sardonic"
+    ],
+    "style": [
+      "confessional",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "confidenza-starnone",
+    "title": "Confidenza",
+    "author": "Domenico Starnone",
+    "year": 2019,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "secrets",
+      "betrayal",
+      "love",
+      "marriage",
+      "fear",
+      "manipulation",
+      "trust",
+      "identity"
+    ],
+    "mood": [
+      "tense",
+      "unsettling",
+      "dark"
+    ],
+    "style": [
+      "minimalist",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lamore-molesto",
+    "title": "L'amore molesto",
+    "author": "Elena Ferrante",
+    "year": 1992,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "mystery"
+    ],
+    "themes": [
+      "motherhood",
+      "identity",
+      "family",
+      "secrets",
+      "feminism",
+      "memory",
+      "body",
+      "death"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "visceral"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-figlia-oscura",
+    "title": "La figlia oscura",
+    "author": "Elena Ferrante",
+    "year": 2006,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "motherhood",
+      "guilt",
+      "identity",
+      "feminism",
+      "obsession",
+      "family",
+      "freedom",
+      "aging"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "i-giorni-dellabbandono",
+    "title": "I giorni dell'abbandono",
+    "author": "Elena Ferrante",
+    "year": 2002,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "marriage",
+      "loss",
+      "identity",
+      "madness",
+      "feminism",
+      "anger",
+      "self_discovery",
+      "survival"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "visceral"
+    ],
+    "style": [
+      "accessible",
+      "visceral",
+      "psychological"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "due-di-due",
+    "title": "Due di due",
+    "author": "Andrea De Carlo",
+    "year": 1989,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "friendship",
+      "identity",
+      "freedom",
+      "youth",
+      "time",
+      "nostalgia",
+      "society",
+      "loss"
+    ],
+    "mood": [
+      "melancholic",
+      "nostalgic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "colloquial"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "castelli-di-rabbia",
+    "title": "Castelli di rabbia",
+    "author": "Alessandro Baricco",
+    "year": 1991,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "ambition",
+      "dreams",
+      "society",
+      "art",
+      "identity",
+      "decline",
+      "desire",
+      "obsession"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive",
+      "poetic"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "city-baricco",
+    "title": "City",
+    "author": "Alessandro Baricco",
+    "year": 1999,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "storytelling",
+      "identity",
+      "loneliness",
+      "childhood",
+      "dreams",
+      "art",
+      "literature",
+      "consciousness"
+    ],
+    "mood": [
+      "lyrical",
+      "playful",
+      "melancholic"
+    ],
+    "style": [
+      "experimental",
+      "non_linear",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-scuola-cattolica",
+    "title": "La scuola cattolica",
+    "author": "Edoardo Albinati",
+    "year": 2016,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "autobiography",
+      "memoir"
+    ],
+    "themes": [
+      "violence",
+      "identity",
+      "class",
+      "masculinity",
+      "society",
+      "evil",
+      "youth",
+      "shame"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "maximalist",
+      "confessional",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "un-giorno-perfetto-mazzucco",
+    "title": "Un giorno perfetto",
+    "author": "Melania Mazzucco",
+    "year": 2005,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "family",
+      "violence",
+      "society",
+      "mortality",
+      "class",
+      "community",
+      "fate",
+      "loss"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "tragic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "non_linear"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-citta-dei-vivi",
+    "title": "La città dei vivi",
+    "author": "Nicola Lagioia",
+    "year": 2020,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "evil",
+      "violence",
+      "society",
+      "identity",
+      "youth",
+      "power",
+      "reality",
+      "consciousness"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "invernale-voltolini",
+    "title": "Invernale",
+    "author": "Dario Voltolini",
+    "year": 2024,
+    "original_language": "it",
+    "author_nationality": "italian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "aging",
+      "family",
+      "memory",
+      "loss",
+      "time",
+      "love",
+      "grief",
+      "identity"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "bittersweet"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "on-the-road",
+    "title": "On the Road",
+    "author": "Jack Kerouac",
+    "year": 1957,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age",
+      "adventure"
+    ],
+    "themes": [
+      "freedom",
+      "identity",
+      "friendship",
+      "youth",
+      "rebellion",
+      "journey",
+      "alienation"
+    ],
+    "mood": [
+      "nostalgic",
+      "intense",
+      "epic"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "colloquial",
+      "visceral"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "naked-lunch",
+    "title": "Naked Lunch",
+    "author": "William S. Burroughs",
+    "year": 1959,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "postmodern",
+      "surrealism",
+      "science_fiction"
+    ],
+    "themes": [
+      "addiction",
+      "freedom",
+      "power",
+      "society",
+      "corruption",
+      "identity",
+      "consumerism"
+    ],
+    "mood": [
+      "dark",
+      "absurd",
+      "unsettling"
+    ],
+    "style": [
+      "fragmented",
+      "experimental",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "catch-22",
+    "title": "Catch-22",
+    "author": "Joseph Heller",
+    "year": 1961,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "satire",
+      "war",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "bureaucracy",
+      "survival",
+      "power",
+      "freedom",
+      "society",
+      "absurdism",
+      "death"
+    ],
+    "mood": [
+      "dark",
+      "absurd",
+      "sardonic"
+    ],
+    "style": [
+      "non_linear",
+      "ironic",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "slaughterhouse-five",
+    "title": "Slaughterhouse-Five",
+    "author": "Kurt Vonnegut",
+    "year": 1969,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "science_fiction",
+      "satire",
+      "war",
+      "postmodern"
+    ],
+    "themes": [
+      "war",
+      "fate",
+      "trauma",
+      "time",
+      "death",
+      "humanity",
+      "alienation"
+    ],
+    "mood": [
+      "dark",
+      "absurd",
+      "sardonic"
+    ],
+    "style": [
+      "non_linear",
+      "ironic",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "cats-cradle",
+    "title": "Cat's Cradle",
+    "author": "Kurt Vonnegut",
+    "year": 1963,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "science_fiction",
+      "satire"
+    ],
+    "themes": [
+      "technology",
+      "power",
+      "religion",
+      "apocalypse",
+      "humanity",
+      "truth",
+      "science"
+    ],
+    "mood": [
+      "dark",
+      "absurd",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "dry"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-bell-jar",
+    "title": "The Bell Jar",
+    "author": "Sylvia Plath",
+    "year": 1963,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "autobiography",
+      "coming_of_age"
+    ],
+    "themes": [
+      "depression",
+      "identity",
+      "feminism",
+      "society",
+      "madness",
+      "coming_of_age",
+      "illness"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "claustrophobic"
+    ],
+    "style": [
+      "confessional",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "invisible-man",
+    "title": "Invisible Man",
+    "author": "Ralph Ellison",
+    "year": 1952,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "race",
+      "identity",
+      "racism",
+      "freedom",
+      "society",
+      "power",
+      "alienation",
+      "self_discovery"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "unsettling"
+    ],
+    "style": [
+      "lyrical",
+      "dense",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "go-tell-it-on-the-mountain",
+    "title": "Go Tell It on the Mountain",
+    "author": "James Baldwin",
+    "year": 1953,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "religion",
+      "faith",
+      "race",
+      "family",
+      "identity",
+      "guilt",
+      "sin",
+      "community"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "lyrical",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "another-country",
+    "title": "Another Country",
+    "author": "James Baldwin",
+    "year": 1962,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "race",
+      "sexuality",
+      "love",
+      "desire",
+      "identity",
+      "class",
+      "grief",
+      "friendship"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "unsettling"
+    ],
+    "style": [
+      "descriptive",
+      "psychological",
+      "accessible"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "to-kill-a-mockingbird",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "year": 1960,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "justice",
+      "racism",
+      "innocence",
+      "class",
+      "community",
+      "courage",
+      "family",
+      "childhood"
+    ],
+    "mood": [
+      "warm",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "colloquial"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-crying-of-lot-49",
+    "title": "The Crying of Lot 49",
+    "author": "Thomas Pynchon",
+    "year": 1966,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "postmodern",
+      "literary_fiction",
+      "mystery"
+    ],
+    "themes": [
+      "conspiracy",
+      "reality",
+      "society",
+      "truth",
+      "technology",
+      "alienation",
+      "deception",
+      "existence"
+    ],
+    "mood": [
+      "unsettling",
+      "mysterious",
+      "absurd"
+    ],
+    "style": [
+      "experimental",
+      "ironic",
+      "erudite"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "gravitys-rainbow",
+    "title": "Gravity's Rainbow",
+    "author": "Thomas Pynchon",
+    "year": 1973,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "postmodern",
+      "literary_fiction",
+      "science_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "technology",
+      "power",
+      "fate",
+      "death",
+      "history",
+      "humanity",
+      "conspiracy"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "absurd"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "rabbit-run",
+    "title": "Rabbit, Run",
+    "author": "John Updike",
+    "year": 1960,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "freedom",
+      "conformity",
+      "marriage",
+      "identity",
+      "society",
+      "alienation",
+      "guilt",
+      "solitude"
+    ],
+    "mood": [
+      "melancholic",
+      "bleak",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "rabbit-redux",
+    "title": "Rabbit Redux",
+    "author": "John Updike",
+    "year": 1971,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "society",
+      "politics",
+      "race",
+      "conformity",
+      "marriage",
+      "community",
+      "transformation"
+    ],
+    "mood": [
+      "melancholic",
+      "bleak",
+      "contemplative"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "dialogue_driven"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "the-left-hand-of-darkness",
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "year": 1969,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "science_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "gender",
+      "identity",
+      "freedom",
+      "politics",
+      "society",
+      "humanity",
+      "belonging",
+      "loyalty"
+    ],
+    "mood": [
+      "contemplative",
+      "atmospheric",
+      "mysterious"
+    ],
+    "style": [
+      "descriptive",
+      "erudite",
+      "immersive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "futuristic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "the-dispossessed",
+    "title": "The Dispossessed",
+    "author": "Ursula K. Le Guin",
+    "year": 1974,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "science_fiction",
+      "utopia",
+      "literary_fiction"
+    ],
+    "themes": [
+      "freedom",
+      "society",
+      "politics",
+      "inequality",
+      "power",
+      "community",
+      "humanity",
+      "work"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic",
+      "epic"
+    ],
+    "style": [
+      "descriptive",
+      "erudite",
+      "immersive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "futuristic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "song-of-solomon",
+    "title": "Song of Solomon",
+    "author": "Toni Morrison",
+    "year": 1977,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "identity",
+      "race",
+      "family",
+      "myth",
+      "freedom",
+      "community",
+      "history",
+      "self_discovery"
+    ],
+    "mood": [
+      "lyrical",
+      "atmospheric",
+      "epic"
+    ],
+    "style": [
+      "lyrical",
+      "erudite",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-bluest-eye",
+    "title": "The Bluest Eye",
+    "author": "Toni Morrison",
+    "year": 1970,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "race",
+      "identity",
+      "beauty",
+      "childhood",
+      "violence",
+      "poverty",
+      "community",
+      "self_deception"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "lyrical",
+      "non_linear",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  }
+]

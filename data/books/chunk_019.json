@@ -1,0 +1,1890 @@
+[
+  {
+    "id": "after-dark-murakami",
+    "title": "After Dark",
+    "author": "Haruki Murakami",
+    "year": 2004,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "solitude",
+      "identity",
+      "consciousness",
+      "belonging",
+      "alienation",
+      "time",
+      "loneliness",
+      "community"
+    ],
+    "mood": [
+      "atmospheric",
+      "mysterious",
+      "dark"
+    ],
+    "style": [
+      "minimalist",
+      "immersive",
+      "accessible"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "ogon-fumi-mishima",
+    "title": "Mare di fertilità (vol. 1): Neve di primavera",
+    "author": "Yukio Mishima",
+    "year": 1969,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "fate",
+      "beauty",
+      "mortality",
+      "identity",
+      "tradition",
+      "class",
+      "spirituality"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "epic"
+    ],
+    "style": [
+      "erudite",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "series"
+  },
+  {
+    "id": "silence-shusaku-endo",
+    "title": "Silenzio",
+    "author": "Shusaku Endo",
+    "year": 1966,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "faith",
+      "doubt",
+      "religion",
+      "identity",
+      "god",
+      "silence",
+      "suffering",
+      "oppression"
+    ],
+    "mood": [
+      "dark",
+      "contemplative",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "to-live-yu-hua",
+    "title": "Boy in the Twilight",
+    "author": "Su Tong",
+    "year": 1991,
+    "original_language": "zh",
+    "author_nationality": "chinese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "history",
+      "society",
+      "violence",
+      "fate",
+      "childhood",
+      "family",
+      "tradition",
+      "suffering"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "raise-the-red-lantern-su-tong",
+    "title": "Mogli e Concubine",
+    "author": "Su Tong",
+    "year": 1990,
+    "original_language": "zh",
+    "author_nationality": "chinese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "power",
+      "gender",
+      "oppression",
+      "sexuality",
+      "tradition",
+      "madness",
+      "class",
+      "jealousy"
+    ],
+    "mood": [
+      "dark",
+      "claustrophobic",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "wild-swans-jung-chang",
+    "title": "Cigni selvatici",
+    "author": "Jung Chang",
+    "year": 1991,
+    "original_language": "en",
+    "author_nationality": "chinese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "autobiography",
+      "historical_fiction",
+      "memoir"
+    ],
+    "themes": [
+      "history",
+      "family",
+      "oppression",
+      "politics",
+      "survival",
+      "war",
+      "identity",
+      "feminism"
+    ],
+    "mood": [
+      "epic",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-guide-rk-narayan",
+    "title": "La guida",
+    "author": "R.K. Narayan",
+    "year": 1958,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "redemption",
+      "spirituality",
+      "freedom",
+      "society",
+      "fate",
+      "transformation",
+      "legacy"
+    ],
+    "mood": [
+      "warm",
+      "bittersweet",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "english-august-upamanyu-chatterjee",
+    "title": "English, August",
+    "author": "Upamanyu Chatterjee",
+    "year": 1988,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "society",
+      "alienation",
+      "bureaucracy",
+      "boredom",
+      "addiction",
+      "conformity",
+      "identity"
+    ],
+    "mood": [
+      "sardonic",
+      "melancholic",
+      "humorous"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "a-fine-balance-rohinton-mistry",
+    "title": "Un perfetto equilibrio",
+    "author": "Rohinton Mistry",
+    "year": 1995,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "survival",
+      "politics",
+      "friendship",
+      "society",
+      "injustice",
+      "dignity",
+      "tragedy"
+    ],
+    "mood": [
+      "tragic",
+      "dark",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-space-between-us-thrity-umrigar",
+    "title": "Lo spazio che ci separa",
+    "author": "Thrity Umrigar",
+    "year": 2006,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "class",
+      "inequality",
+      "friendship",
+      "society",
+      "belonging",
+      "identity",
+      "gender",
+      "power"
+    ],
+    "mood": [
+      "dark",
+      "contemplative",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-hen-who-dreamed-she-could-fly",
+    "title": "La gallina che sognava di volare",
+    "author": "Sun-mi Hwang",
+    "year": 2000,
+    "original_language": "ko",
+    "author_nationality": "korean",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "freedom",
+      "motherhood",
+      "death",
+      "hope",
+      "courage",
+      "nature",
+      "sacrifice",
+      "life"
+    ],
+    "mood": [
+      "bittersweet",
+      "lyrical",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "poetic"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "i-am-a-cat-soseki-ko",
+    "title": "La biblioteca di mezzanotte",
+    "author": "Bae Suah",
+    "year": 2013,
+    "original_language": "ko",
+    "author_nationality": "korean",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "consciousness",
+      "dreams",
+      "time",
+      "identity",
+      "solitude",
+      "reality",
+      "language",
+      "alienation"
+    ],
+    "mood": [
+      "dreamy",
+      "eerie",
+      "contemplative"
+    ],
+    "style": [
+      "experimental",
+      "lyrical",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "ince-memed-2-yashar-kemal",
+    "title": "Memed il falco, vol. 2",
+    "author": "Yaşar Kemal",
+    "year": 1969,
+    "original_language": "tr",
+    "author_nationality": "turkish",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "adventure"
+    ],
+    "themes": [
+      "justice",
+      "oppression",
+      "land",
+      "community",
+      "courage",
+      "poverty",
+      "identity",
+      "rebellion"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "the-bastard-of-istanbul-elif-shafak",
+    "title": "Il bastardo di Istanbul",
+    "author": "Elif Shafak",
+    "year": 2006,
+    "original_language": "en",
+    "author_nationality": "turkish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "family",
+      "history",
+      "identity",
+      "secrets",
+      "memory",
+      "feminism",
+      "tradition",
+      "belonging"
+    ],
+    "mood": [
+      "atmospheric",
+      "warm",
+      "dark"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "kitchen-yoshimoto",
+    "title": "Kitchen",
+    "author": "Banana Yoshimoto",
+    "year": 1988,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "grief",
+      "identity",
+      "friendship",
+      "death",
+      "solitude",
+      "belonging",
+      "hope",
+      "transformation"
+    ],
+    "mood": [
+      "bittersweet",
+      "warm",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "woman-in-the-dunes-kobo-abe",
+    "title": "La donna di sabbia",
+    "author": "Kobo Abe",
+    "year": 1962,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "surrealism",
+      "dystopia"
+    ],
+    "themes": [
+      "freedom",
+      "identity",
+      "absurdism",
+      "survival",
+      "society",
+      "alienation",
+      "body",
+      "existence"
+    ],
+    "mood": [
+      "eerie",
+      "claustrophobic",
+      "dark"
+    ],
+    "style": [
+      "minimalist",
+      "philosophical",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "stranger-kobo-abe",
+    "title": "Il volto dell'altro",
+    "author": "Kobo Abe",
+    "year": 1964,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "science_fiction"
+    ],
+    "themes": [
+      "identity",
+      "alienation",
+      "body",
+      "consciousness",
+      "society",
+      "deception",
+      "self_discovery",
+      "loneliness"
+    ],
+    "mood": [
+      "eerie",
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "experimental",
+      "philosophical",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "season-of-migration-to-the-north-salih",
+    "title": "Stagione di migrazione verso il nord",
+    "author": "Tayeb Salih",
+    "year": 1966,
+    "original_language": "ar",
+    "author_nationality": "african",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "colonialism",
+      "identity",
+      "sexuality",
+      "violence",
+      "exile",
+      "power",
+      "memory",
+      "migration"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "intense"
+    ],
+    "style": [
+      "lyrical",
+      "accessible",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "my-name-is-red-pamuk",
+    "title": "Il museum dell'innocenza",
+    "author": "Elif Shafak",
+    "year": 2010,
+    "original_language": "en",
+    "author_nationality": "turkish",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "identity",
+      "sexuality",
+      "feminism",
+      "society",
+      "tradition",
+      "freedom",
+      "religion"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "confessional"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-arab-of-the-future-riad-sattouf",
+    "title": "L'Arabo del futuro",
+    "author": "Riad Sattouf",
+    "year": 2014,
+    "original_language": "fr",
+    "author_nationality": "middle_eastern",
+    "historical_period": "contemporary",
+    "genres": [
+      "graphic_novel",
+      "autobiography",
+      "memoir"
+    ],
+    "themes": [
+      "identity",
+      "childhood",
+      "colonialism",
+      "racism",
+      "society",
+      "belonging",
+      "history",
+      "family"
+    ],
+    "mood": [
+      "bittersweet",
+      "dark",
+      "humorous"
+    ],
+    "style": [
+      "accessible",
+      "colloquial",
+      "confessional"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "see-under-love-grossman",
+    "title": "Vedi alla voce: amore",
+    "author": "David Grossman",
+    "year": 1986,
+    "original_language": "ar",
+    "author_nationality": "middle_eastern",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "memory",
+      "trauma",
+      "war",
+      "creativity",
+      "family",
+      "history",
+      "myth",
+      "storytelling"
+    ],
+    "mood": [
+      "intense",
+      "lyrical",
+      "dark"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-yacoubian-building-al-aswany",
+    "title": "Il palazzo dello yacoubian",
+    "author": "Naguib Mahfouz",
+    "year": 1994,
+    "original_language": "ar",
+    "author_nationality": "arabic",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "society",
+      "power",
+      "religion",
+      "sexuality",
+      "corruption",
+      "identity",
+      "poverty",
+      "politics"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "rice-mother-rani-manicka",
+    "title": "La figlia del riso",
+    "author": "Rani Manicka",
+    "year": 2002,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "history",
+      "war",
+      "survival",
+      "tradition",
+      "identity",
+      "colonialism",
+      "motherhood"
+    ],
+    "mood": [
+      "epic",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "lyrical"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "to-the-lighthouse-kyoto-nishida",
+    "title": "Storia di una geisha",
+    "author": "Arthur Golden",
+    "year": 1997,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "society",
+      "tradition",
+      "power",
+      "freedom",
+      "art",
+      "class",
+      "beauty"
+    ],
+    "mood": [
+      "atmospheric",
+      "lyrical",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "thousand-cranes-kawabata",
+    "title": "Mille gru",
+    "author": "Yasunari Kawabata",
+    "year": 1952,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "beauty",
+      "transience",
+      "love",
+      "tradition",
+      "guilt",
+      "memory",
+      "death",
+      "desire"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic",
+      "eerie"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "sound-waves-kawabata",
+    "title": "Il lago",
+    "author": "Yasunari Kawabata",
+    "year": 1954,
+    "original_language": "ja",
+    "author_nationality": "japanese",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "crime"
+    ],
+    "themes": [
+      "obsession",
+      "desire",
+      "identity",
+      "consciousness",
+      "solitude",
+      "shame",
+      "beauty",
+      "evil"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "mysterious"
+    ],
+    "style": [
+      "psychological",
+      "dense",
+      "minimalist"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-god-of-small-things-roy",
+    "title": "Il dio delle piccole cose",
+    "author": "Kiran Desai",
+    "year": 1993,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "class",
+      "love",
+      "injustice",
+      "family",
+      "society",
+      "poverty",
+      "colonialism",
+      "memory"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "haunting"
+    ],
+    "style": [
+      "lyrical",
+      "non_linear",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "interpreter-of-maladies-lahiri",
+    "title": "L'interprete dei malanni",
+    "author": "Jhumpa Lahiri",
+    "year": 1999,
+    "original_language": "en",
+    "author_nationality": "indian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "short_stories",
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "immigration",
+      "identity",
+      "loneliness",
+      "marriage",
+      "belonging",
+      "love",
+      "family",
+      "alienation"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-story-of-the-stone-cao-xueqin",
+    "title": "La sognatrice del padiglione rosso",
+    "author": "Zhang Ailing",
+    "year": 1943,
+    "original_language": "zh",
+    "author_nationality": "chinese",
+    "historical_period": "early_20th_century",
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "identity",
+      "society",
+      "feminism",
+      "tradition",
+      "tragedy",
+      "class",
+      "freedom"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "to-the-end-of-the-land-grossman",
+    "title": "Una donna che fugge dall'annuncio",
+    "author": "David Grossman",
+    "year": 2008,
+    "original_language": "ar",
+    "author_nationality": "middle_eastern",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "motherhood",
+      "love",
+      "fear",
+      "memory",
+      "identity",
+      "sacrifice",
+      "survival"
+    ],
+    "mood": [
+      "intense",
+      "melancholic",
+      "haunting"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-swallows-of-kabul-khadra",
+    "title": "Le rondini di Kabul",
+    "author": "Yasmina Khadra",
+    "year": 2002,
+    "original_language": "fr",
+    "author_nationality": "african",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "political",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "oppression",
+      "love",
+      "society",
+      "religion",
+      "fate",
+      "trauma",
+      "hope"
+    ],
+    "mood": [
+      "dark",
+      "lyrical",
+      "tragic"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "moderate",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "petals-of-blood-ngugi",
+    "title": "Petali di sangue",
+    "author": "Ngũgĩ wa Thiong'o",
+    "year": 1977,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political",
+      "crime"
+    ],
+    "themes": [
+      "colonialism",
+      "politics",
+      "society",
+      "poverty",
+      "inequality",
+      "rebellion",
+      "history",
+      "corruption"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "intense"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "non_linear"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "weep-not-child-ngugi",
+    "title": "Non piangere, bambino",
+    "author": "Ngũgĩ wa Thiong'o",
+    "year": 1964,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "war"
+    ],
+    "themes": [
+      "colonialism",
+      "childhood",
+      "war",
+      "family",
+      "hope",
+      "oppression",
+      "identity",
+      "land"
+    ],
+    "mood": [
+      "dark",
+      "melancholic",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "linear"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "age-of-iron-coetzee",
+    "title": "L'età del ferro",
+    "author": "J.M. Coetzee",
+    "year": 1990,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "racism",
+      "illness",
+      "death",
+      "politics",
+      "apartheid",
+      "society",
+      "decline",
+      "guilt"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "purple-hibiscus-adichie",
+    "title": "L'ibisco viola",
+    "author": "Chimamanda Ngozi Adichie",
+    "year": 2003,
+    "original_language": "en",
+    "author_nationality": "african",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "family",
+      "violence",
+      "oppression",
+      "identity",
+      "religion",
+      "freedom",
+      "courage",
+      "society"
+    ],
+    "mood": [
+      "dark",
+      "hopeful",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-arabian-nights-mahfouz",
+    "title": "Figlie del quartiere",
+    "author": "Naguib Mahfouz",
+    "year": 1959,
+    "original_language": "ar",
+    "author_nationality": "arabic",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "religion",
+      "power",
+      "society",
+      "corruption",
+      "morality",
+      "history",
+      "oppression",
+      "god"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "erudite",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-yacoubian-building",
+    "title": "Il palazzo dello Yacoubian",
+    "author": "Alaa Al Aswany",
+    "year": 2002,
+    "original_language": "ar",
+    "author_nationality": "arabic",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "society",
+      "corruption",
+      "sexuality",
+      "politics",
+      "class",
+      "religion",
+      "power",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "sardonic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "stone-of-laughter-barakat",
+    "title": "La pietra del riso",
+    "author": "Hoda Barakat",
+    "year": 1990,
+    "original_language": "ar",
+    "author_nationality": "arabic",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "identity",
+      "sexuality",
+      "society",
+      "violence",
+      "alienation",
+      "gender",
+      "trauma"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "haunting"
+    ],
+    "style": [
+      "lyrical",
+      "experimental",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "reading-lolita-in-tehran",
+    "title": "Leggere Lolita a Teheran",
+    "author": "Azar Nafisi",
+    "year": 2003,
+    "original_language": "en",
+    "author_nationality": "middle_eastern",
+    "historical_period": "contemporary",
+    "genres": [
+      "autobiography",
+      "memoir",
+      "essay"
+    ],
+    "themes": [
+      "freedom",
+      "literature",
+      "oppression",
+      "feminism",
+      "identity",
+      "courage",
+      "society",
+      "knowledge"
+    ],
+    "mood": [
+      "intense",
+      "contemplative",
+      "hopeful"
+    ],
+    "style": [
+      "accessible",
+      "confessional",
+      "erudite"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-colonel-mahmoud-dowlatabadi",
+    "title": "Il colonnello",
+    "author": "Mahmoud Dowlatabadi",
+    "year": 2009,
+    "original_language": "fa",
+    "author_nationality": "middle_eastern",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "history",
+      "oppression",
+      "family",
+      "death",
+      "politics",
+      "guilt",
+      "tragedy",
+      "violence"
+    ],
+    "mood": [
+      "dark",
+      "bleak",
+      "haunting"
+    ],
+    "style": [
+      "dense",
+      "lyrical",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "the-bone-people-hulme",
+    "title": "La gente ossuta",
+    "author": "Keri Hulme",
+    "year": 1984,
+    "original_language": "en",
+    "author_nationality": "australian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "identity",
+      "violence",
+      "community",
+      "love",
+      "spirituality",
+      "belonging",
+      "solitude",
+      "transformation"
+    ],
+    "mood": [
+      "dark",
+      "lyrical",
+      "atmospheric"
+    ],
+    "style": [
+      "experimental",
+      "lyrical",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "carpentaria-alexis-wright",
+    "title": "Carpentaria",
+    "author": "Alexis Wright",
+    "year": 2006,
+    "original_language": "en",
+    "author_nationality": "australian",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "identity",
+      "land",
+      "community",
+      "colonialism",
+      "nature",
+      "history",
+      "survival",
+      "myth"
+    ],
+    "mood": [
+      "epic",
+      "atmospheric",
+      "lyrical"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "potiki-grace-patricia",
+    "title": "Potiki",
+    "author": "Patricia Grace",
+    "year": 1986,
+    "original_language": "en",
+    "author_nationality": "australian",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "community",
+      "land",
+      "tradition",
+      "colonialism",
+      "storytelling",
+      "family",
+      "survival"
+    ],
+    "mood": [
+      "lyrical",
+      "atmospheric",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "true-history-ned-kelly-carey",
+    "title": "La vera storia di Ned Kelly",
+    "author": "Peter Carey",
+    "year": 2000,
+    "original_language": "en",
+    "author_nationality": "australian",
+    "historical_period": "contemporary",
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "adventure"
+    ],
+    "themes": [
+      "identity",
+      "justice",
+      "rebellion",
+      "legend",
+      "society",
+      "violence",
+      "freedom",
+      "courage"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "immersive",
+      "confessional"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "the-book-of-laughter-and-forgetting-kundera",
+    "title": "La vita è altrove",
+    "author": "Milan Kundera",
+    "year": 1973,
+    "original_language": "cs",
+    "author_nationality": "czech",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "youth",
+      "poetry",
+      "politics",
+      "identity",
+      "conformity",
+      "history",
+      "repression",
+      "innocence"
+    ],
+    "mood": [
+      "sardonic",
+      "dark",
+      "humorous"
+    ],
+    "style": [
+      "accessible",
+      "ironic",
+      "philosophical"
+    ],
+    "pacing": "moderate",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-doll-prus",
+    "title": "La bambola",
+    "author": "Bolesław Prus",
+    "year": 1890,
+    "original_language": "pl",
+    "author_nationality": "polish",
+    "historical_period": "19th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "satire"
+    ],
+    "themes": [
+      "love",
+      "society",
+      "class",
+      "ambition",
+      "decline",
+      "politics",
+      "tragedy",
+      "wealth"
+    ],
+    "mood": [
+      "melancholic",
+      "sardonic",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "ironic"
+    ],
+    "pacing": "moderate",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "the-tin-drum-grass",
+    "title": "Anno Domini",
+    "author": "Herta Müller",
+    "year": 2009,
+    "original_language": "de",
+    "author_nationality": "eastern_european",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "oppression",
+      "identity",
+      "war",
+      "survival",
+      "trauma",
+      "politics",
+      "memory",
+      "exile"
+    ],
+    "mood": [
+      "dark",
+      "haunting",
+      "lyrical"
+    ],
+    "style": [
+      "lyrical",
+      "poetic",
+      "minimalist"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  }
+]
