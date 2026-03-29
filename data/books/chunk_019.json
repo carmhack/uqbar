@@ -1,6 +1,6 @@
 [
   {
-    "id": "after-dark-murakami",
+    "id": "after-dark",
     "title": "After Dark",
     "author": "Haruki Murakami",
     "year": 2004,
@@ -39,7 +39,7 @@
     "series": "standalone"
   },
   {
-    "id": "ogon-fumi-mishima",
+    "id": "mare-di-fertilita-vol-1-neve-di-primavera",
     "title": "Mare di fertilità (vol. 1): Neve di primavera",
     "author": "Yukio Mishima",
     "year": 1969,
@@ -80,7 +80,7 @@
     "series": "series"
   },
   {
-    "id": "silence-shusaku-endo",
+    "id": "silenzio",
     "title": "Silenzio",
     "author": "Shusaku Endo",
     "year": 1966,
@@ -120,7 +120,7 @@
     "series": "standalone"
   },
   {
-    "id": "to-live-yu-hua",
+    "id": "boy-in-the-twilight",
     "title": "Boy in the Twilight",
     "author": "Su Tong",
     "year": 1991,
@@ -160,7 +160,7 @@
     "series": "standalone"
   },
   {
-    "id": "raise-the-red-lantern-su-tong",
+    "id": "mogli-e-concubine",
     "title": "Mogli e Concubine",
     "author": "Su Tong",
     "year": 1990,
@@ -200,7 +200,7 @@
     "series": "standalone"
   },
   {
-    "id": "wild-swans-jung-chang",
+    "id": "cigni-selvatici",
     "title": "Cigni selvatici",
     "author": "Jung Chang",
     "year": 1991,
@@ -241,7 +241,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-guide-rk-narayan",
+    "id": "la-guida",
     "title": "La guida",
     "author": "R.K. Narayan",
     "year": 1958,
@@ -280,7 +280,7 @@
     "series": "standalone"
   },
   {
-    "id": "english-august-upamanyu-chatterjee",
+    "id": "english-august",
     "title": "English, August",
     "author": "Upamanyu Chatterjee",
     "year": 1988,
@@ -321,7 +321,7 @@
     "series": "standalone"
   },
   {
-    "id": "a-fine-balance-rohinton-mistry",
+    "id": "un-perfetto-equilibrio",
     "title": "Un perfetto equilibrio",
     "author": "Rohinton Mistry",
     "year": 1995,
@@ -361,7 +361,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-space-between-us-thrity-umrigar",
+    "id": "lo-spazio-che-ci-separa",
     "title": "Lo spazio che ci separa",
     "author": "Thrity Umrigar",
     "year": 2006,
@@ -401,7 +401,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-hen-who-dreamed-she-could-fly",
+    "id": "la-gallina-che-sognava-di-volare",
     "title": "La gallina che sognava di volare",
     "author": "Sun-mi Hwang",
     "year": 2000,
@@ -441,7 +441,7 @@
     "series": "standalone"
   },
   {
-    "id": "i-am-a-cat-soseki-ko",
+    "id": "la-biblioteca-di-mezzanotte",
     "title": "La biblioteca di mezzanotte",
     "author": "Bae Suah",
     "year": 2013,
@@ -480,7 +480,7 @@
     "series": "standalone"
   },
   {
-    "id": "ince-memed-2-yashar-kemal",
+    "id": "memed-il-falco-vol-2",
     "title": "Memed il falco, vol. 2",
     "author": "Yaşar Kemal",
     "year": 1969,
@@ -521,7 +521,7 @@
     "series": "series"
   },
   {
-    "id": "the-bastard-of-istanbul-elif-shafak",
+    "id": "il-bastardo-di-istanbul",
     "title": "Il bastardo di Istanbul",
     "author": "Elif Shafak",
     "year": 2006,
@@ -561,7 +561,7 @@
     "series": "standalone"
   },
   {
-    "id": "kitchen-yoshimoto",
+    "id": "kitchen",
     "title": "Kitchen",
     "author": "Banana Yoshimoto",
     "year": 1988,
@@ -601,7 +601,7 @@
     "series": "standalone"
   },
   {
-    "id": "woman-in-the-dunes-kobo-abe",
+    "id": "la-donna-di-sabbia",
     "title": "La donna di sabbia",
     "author": "Kobo Abe",
     "year": 1962,
@@ -642,7 +642,7 @@
     "series": "standalone"
   },
   {
-    "id": "stranger-kobo-abe",
+    "id": "il-volto-dellaltro",
     "title": "Il volto dell'altro",
     "author": "Kobo Abe",
     "year": 1964,
@@ -682,7 +682,7 @@
     "series": "standalone"
   },
   {
-    "id": "season-of-migration-to-the-north-salih",
+    "id": "stagione-di-migrazione-verso-il-nord",
     "title": "Stagione di migrazione verso il nord",
     "author": "Tayeb Salih",
     "year": 1966,
@@ -722,7 +722,7 @@
     "series": "standalone"
   },
   {
-    "id": "my-name-is-red-pamuk",
+    "id": "il-museum-dellinnocenza",
     "title": "Il museum dell'innocenza",
     "author": "Elif Shafak",
     "year": 2010,
@@ -762,7 +762,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-arab-of-the-future-riad-sattouf",
+    "id": "larabo-del-futuro",
     "title": "L'Arabo del futuro",
     "author": "Riad Sattouf",
     "year": 2014,
@@ -803,7 +803,7 @@
     "series": "series"
   },
   {
-    "id": "see-under-love-grossman",
+    "id": "vedi-alla-voce-amore",
     "title": "Vedi alla voce: amore",
     "author": "David Grossman",
     "year": 1986,
@@ -844,7 +844,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-yacoubian-building-al-aswany",
+    "id": "il-palazzo-dello-yacoubian",
     "title": "Il palazzo dello yacoubian",
     "author": "Naguib Mahfouz",
     "year": 1994,
@@ -883,7 +883,7 @@
     "series": "standalone"
   },
   {
-    "id": "rice-mother-rani-manicka",
+    "id": "la-figlia-del-riso",
     "title": "La figlia del riso",
     "author": "Rani Manicka",
     "year": 2002,
@@ -923,7 +923,7 @@
     "series": "standalone"
   },
   {
-    "id": "to-the-lighthouse-kyoto-nishida",
+    "id": "storia-di-una-geisha",
     "title": "Storia di una geisha",
     "author": "Arthur Golden",
     "year": 1997,
@@ -963,7 +963,7 @@
     "series": "standalone"
   },
   {
-    "id": "thousand-cranes-kawabata",
+    "id": "mille-gru",
     "title": "Mille gru",
     "author": "Yasunari Kawabata",
     "year": 1952,
@@ -1002,7 +1002,7 @@
     "series": "standalone"
   },
   {
-    "id": "sound-waves-kawabata",
+    "id": "il-lago",
     "title": "Il lago",
     "author": "Yasunari Kawabata",
     "year": 1954,
@@ -1042,7 +1042,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-god-of-small-things-roy",
+    "id": "il-dio-delle-piccole-cose-desai",
     "title": "Il dio delle piccole cose",
     "author": "Kiran Desai",
     "year": 1993,
@@ -1082,7 +1082,7 @@
     "series": "standalone"
   },
   {
-    "id": "interpreter-of-maladies-lahiri",
+    "id": "linterprete-dei-malanni",
     "title": "L'interprete dei malanni",
     "author": "Jhumpa Lahiri",
     "year": 1999,
@@ -1123,7 +1123,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-story-of-the-stone-cao-xueqin",
+    "id": "la-sognatrice-del-padiglione-rosso",
     "title": "La sognatrice del padiglione rosso",
     "author": "Zhang Ailing",
     "year": 1943,
@@ -1163,7 +1163,7 @@
     "series": "standalone"
   },
   {
-    "id": "to-the-end-of-the-land-grossman",
+    "id": "una-donna-che-fugge-dallannuncio",
     "title": "Una donna che fugge dall'annuncio",
     "author": "David Grossman",
     "year": 2008,
@@ -1202,7 +1202,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-swallows-of-kabul-khadra",
+    "id": "le-rondini-di-kabul",
     "title": "Le rondini di Kabul",
     "author": "Yasmina Khadra",
     "year": 2002,
@@ -1243,7 +1243,7 @@
     "series": "standalone"
   },
   {
-    "id": "petals-of-blood-ngugi",
+    "id": "petali-di-sangue",
     "title": "Petali di sangue",
     "author": "Ngũgĩ wa Thiong'o",
     "year": 1977,
@@ -1284,7 +1284,7 @@
     "series": "standalone"
   },
   {
-    "id": "weep-not-child-ngugi",
+    "id": "non-piangere-bambino",
     "title": "Non piangere, bambino",
     "author": "Ngũgĩ wa Thiong'o",
     "year": 1964,
@@ -1325,7 +1325,7 @@
     "series": "standalone"
   },
   {
-    "id": "age-of-iron-coetzee",
+    "id": "leta-del-ferro",
     "title": "L'età del ferro",
     "author": "J.M. Coetzee",
     "year": 1990,
@@ -1365,7 +1365,7 @@
     "series": "standalone"
   },
   {
-    "id": "purple-hibiscus-adichie",
+    "id": "libisco-viola",
     "title": "L'ibisco viola",
     "author": "Chimamanda Ngozi Adichie",
     "year": 2003,
@@ -1405,7 +1405,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-arabian-nights-mahfouz",
+    "id": "figlie-del-quartiere",
     "title": "Figlie del quartiere",
     "author": "Naguib Mahfouz",
     "year": 1959,
@@ -1446,47 +1446,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-yacoubian-building",
-    "title": "Il palazzo dello Yacoubian",
-    "author": "Alaa Al Aswany",
-    "year": 2002,
-    "original_language": "ar",
-    "author_nationality": "arabic",
-    "historical_period": "contemporary",
-    "genres": [
-      "literary_fiction",
-      "satire"
-    ],
-    "themes": [
-      "society",
-      "corruption",
-      "sexuality",
-      "politics",
-      "class",
-      "religion",
-      "power",
-      "identity"
-    ],
-    "mood": [
-      "dark",
-      "sardonic",
-      "atmospheric"
-    ],
-    "style": [
-      "accessible",
-      "descriptive",
-      "ironic"
-    ],
-    "pacing": "moderate",
-    "length": "long",
-    "narrative_perspective": "multiple_pov",
-    "setting_type": "urban",
-    "target_audience": "adult",
-    "complexity": "accessible",
-    "series": "standalone"
-  },
-  {
-    "id": "stone-of-laughter-barakat",
+    "id": "la-pietra-del-riso",
     "title": "La pietra del riso",
     "author": "Hoda Barakat",
     "year": 1990,
@@ -1526,7 +1486,7 @@
     "series": "standalone"
   },
   {
-    "id": "reading-lolita-in-tehran",
+    "id": "leggere-lolita-a-teheran",
     "title": "Leggere Lolita a Teheran",
     "author": "Azar Nafisi",
     "year": 2003,
@@ -1567,7 +1527,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-colonel-mahmoud-dowlatabadi",
+    "id": "il-colonnello",
     "title": "Il colonnello",
     "author": "Mahmoud Dowlatabadi",
     "year": 2009,
@@ -1607,7 +1567,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-bone-people-hulme",
+    "id": "la-gente-ossuta",
     "title": "La gente ossuta",
     "author": "Keri Hulme",
     "year": 1984,
@@ -1647,7 +1607,7 @@
     "series": "standalone"
   },
   {
-    "id": "carpentaria-alexis-wright",
+    "id": "carpentaria",
     "title": "Carpentaria",
     "author": "Alexis Wright",
     "year": 2006,
@@ -1687,7 +1647,7 @@
     "series": "standalone"
   },
   {
-    "id": "potiki-grace-patricia",
+    "id": "potiki",
     "title": "Potiki",
     "author": "Patricia Grace",
     "year": 1986,
@@ -1726,7 +1686,7 @@
     "series": "standalone"
   },
   {
-    "id": "true-history-ned-kelly-carey",
+    "id": "la-vera-storia-di-ned-kelly",
     "title": "La vera storia di Ned Kelly",
     "author": "Peter Carey",
     "year": 2000,
@@ -1767,7 +1727,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-book-of-laughter-and-forgetting-kundera",
+    "id": "la-vita-e-altrove",
     "title": "La vita è altrove",
     "author": "Milan Kundera",
     "year": 1973,
@@ -1807,7 +1767,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-doll-prus",
+    "id": "la-bambola",
     "title": "La bambola",
     "author": "Bolesław Prus",
     "year": 1890,
@@ -1848,7 +1808,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-tin-drum-grass",
+    "id": "anno-domini",
     "title": "Anno Domini",
     "author": "Herta Müller",
     "year": 2009,

@@ -217,8 +217,20 @@ function validate(): void {
   }
 
   // ─── Rigenera index.json ──────────────────────────────────────────────────
+  // Formato arricchito: oltre agli ID include title+author per deduplicazione
+  // rapida senza dover leggere i chunk (basta index.json).
 
-  const index = { total: allIds.length, ids: allIds };
+  const allBooksFlat = chunks.flatMap((c) => c.books);
+  const seenIds = new Set<string>();
+  const booksIndex = allBooksFlat
+    .filter((b) => {
+      if (seenIds.has(b.id)) return false;
+      seenIds.add(b.id);
+      return true;
+    })
+    .map((b) => ({ id: b.id, title: b.title, author: b.author }));
+
+  const index = { total: allIds.length, ids: allIds, books: booksIndex };
   fs.writeFileSync(INDEX_FILE, JSON.stringify(index, null, 2));
   console.log(`📝 index.json aggiornato con ${allIds.length} id unici.\n`);
 }

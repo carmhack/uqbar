@@ -24,6 +24,10 @@ for (const f of files) {
     const titleWords = normTitle.split(/\s+/).filter(w => w.length > 3);
     const idParts = b.id.split('-');
 
+    // Se il titolo ha solo parole ≤ 3 caratteri (es. "Q", "Pan", "Foe", "Le ore"),
+    // l'ID è corretto per costruzione: skip.
+    if (titleWords.length === 0) continue;
+
     const overlap = titleWords.filter(w =>
       idParts.some(p => p.includes(w) || w.includes(p))
     );

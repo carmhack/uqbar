@@ -38,7 +38,7 @@
     "series": "standalone"
   },
   {
-    "id": "acque-della-memoria-de-luca",
+    "id": "acque-in-bocca",
     "title": "Acque in bocca",
     "author": "Erri De Luca",
     "year": 2010,
@@ -114,7 +114,7 @@
     "series": "standalone"
   },
   {
-    "id": "otto-montagne",
+    "id": "le-otto-montagne",
     "title": "Le otto montagne",
     "author": "Paolo Cognetti",
     "year": 2016,
@@ -191,7 +191,7 @@
     "series": "standalone"
   },
   {
-    "id": "io-non-ho-paura-ammaniti",
+    "id": "io-non-ho-paura",
     "title": "Io non ho paura",
     "author": "Niccolò Ammaniti",
     "year": 2001,
@@ -233,7 +233,7 @@
     "series": "standalone"
   },
   {
-    "id": "come-dio-comanda-ammaniti",
+    "id": "come-dio-comanda",
     "title": "Come Dio comanda",
     "author": "Niccolò Ammaniti",
     "year": 2006,
@@ -273,7 +273,7 @@
     "series": "standalone"
   },
   {
-    "id": "caos-calmo-veronesi",
+    "id": "caos-calmo",
     "title": "Caos calmo",
     "author": "Sandro Veronesi",
     "year": 2005,
@@ -351,7 +351,7 @@
     "series": "standalone"
   },
   {
-    "id": "tondelli-rimini",
+    "id": "rimini",
     "title": "Rimini",
     "author": "Pier Vittorio Tondelli",
     "year": 1985,
@@ -389,7 +389,7 @@
     "series": "standalone"
   },
   {
-    "id": "tondelli-altri-libertini",
+    "id": "altri-libertini",
     "title": "Altri libertini",
     "author": "Pier Vittorio Tondelli",
     "year": 1980,
@@ -428,7 +428,7 @@
     "series": "standalone"
   },
   {
-    "id": "parise-il-padrone",
+    "id": "il-padrone",
     "title": "Il padrone",
     "author": "Goffredo Parise",
     "year": 1964,
@@ -467,7 +467,7 @@
     "series": "standalone"
   },
   {
-    "id": "parise-sillabari",
+    "id": "sillabari",
     "title": "Sillabari",
     "author": "Goffredo Parise",
     "year": 1982,
@@ -506,7 +506,7 @@
     "series": "standalone"
   },
   {
-    "id": "volponi-memoriale",
+    "id": "memoriale",
     "title": "Memoriale",
     "author": "Paolo Volponi",
     "year": 1962,
@@ -544,7 +544,7 @@
     "series": "standalone"
   },
   {
-    "id": "malerba-il-serpente",
+    "id": "il-serpente",
     "title": "Il serpente",
     "author": "Luigi Malerba",
     "year": 1966,
@@ -583,7 +583,7 @@
     "series": "standalone"
   },
   {
-    "id": "mazzucco-vita",
+    "id": "vita",
     "title": "Vita",
     "author": "Melania Mazzucco",
     "year": 2003,
@@ -621,7 +621,7 @@
     "series": "standalone"
   },
   {
-    "id": "arpino-un-delitto-donore",
+    "id": "un-delitto-donore",
     "title": "Un delitto d'onore",
     "author": "Giovanni Arpino",
     "year": 1961,
@@ -697,7 +697,7 @@
     "series": "standalone"
   },
   {
-    "id": "carver-di-cosa-parliamo",
+    "id": "di-cosa-parliamo-quando-parliamo-damore",
     "title": "Di cosa parliamo quando parliamo d'amore",
     "author": "Raymond Carver",
     "year": 1981,
@@ -736,8 +736,8 @@
     "series": "standalone"
   },
   {
-    "id": "carver-cathedral",
-    "title": "Cathedral",
+    "id": "cattedrale",
+    "title": "Cattedrale",
     "author": "Raymond Carver",
     "year": 1983,
     "original_language": "en",
@@ -774,7 +774,7 @@
     "series": "standalone"
   },
   {
-    "id": "yates-revolutionary-road",
+    "id": "revolutionary-road",
     "title": "Revolutionary Road",
     "author": "Richard Yates",
     "year": 1961,
@@ -813,7 +813,7 @@
     "series": "standalone"
   },
   {
-    "id": "bukowski-post-office",
+    "id": "post-office",
     "title": "Post Office",
     "author": "Charles Bukowski",
     "year": 1971,
@@ -852,7 +852,7 @@
     "series": "standalone"
   },
   {
-    "id": "bukowski-factotum",
+    "id": "factotum",
     "title": "Factotum",
     "author": "Charles Bukowski",
     "year": 1975,
@@ -892,8 +892,8 @@
     "series": "standalone"
   },
   {
-    "id": "tim-obrien-things-they-carried",
-    "title": "The Things They Carried",
+    "id": "le-cose-che-portavano",
+    "title": "Le cose che portavano",
     "author": "Tim O'Brien",
     "year": 1990,
     "original_language": "en",
@@ -933,8 +933,8 @@
     "series": "standalone"
   },
   {
-    "id": "flannery-oconnor-a-good-man",
-    "title": "A Good Man Is Hard to Find",
+    "id": "un-bravuomo-e-difficile-da-trovare",
+    "title": "Un brav'uomo è difficile da trovare",
     "author": "Flannery O'Connor",
     "year": 1955,
     "original_language": "en",
@@ -973,8 +973,8 @@
     "series": "standalone"
   },
   {
-    "id": "oconnor-wise-blood",
-    "title": "Wise Blood",
+    "id": "la-saggezza-nel-sangue",
+    "title": "La saggezza nel sangue",
     "author": "Flannery O'Connor",
     "year": 1952,
     "original_language": "en",
@@ -1013,8 +1013,8 @@
     "series": "standalone"
   },
   {
-    "id": "paul-auster-new-york-trilogy",
-    "title": "The New York Trilogy",
+    "id": "la-trilogia-di-new-york",
+    "title": "La trilogia di New York",
     "author": "Paul Auster",
     "year": 1987,
     "original_language": "en",
@@ -1054,7 +1054,7 @@
     "series": "standalone"
   },
   {
-    "id": "javier-marias-un-cuore-cosi-bianco",
+    "id": "un-cuore-cosi-bianco",
     "title": "Un cuore così bianco",
     "author": "Javier Marías",
     "year": 1992,
@@ -1132,7 +1132,7 @@
     "series": "standalone"
   },
   {
-    "id": "vertigini-sebald",
+    "id": "vertigini",
     "title": "Vertigini",
     "author": "W.G. Sebald",
     "year": 1990,
@@ -1211,7 +1211,7 @@
     "series": "standalone"
   },
   {
-    "id": "modiano-rue-des-boutiques-obscures",
+    "id": "rue-des-boutiques-obscures",
     "title": "Rue des boutiques obscures",
     "author": "Patrick Modiano",
     "year": 1978,
@@ -1249,7 +1249,7 @@
     "series": "standalone"
   },
   {
-    "id": "peter-handke-sventura-indifferente",
+    "id": "sventura-indifferente",
     "title": "Sventura indifferente",
     "author": "Peter Handke",
     "year": 1972,
@@ -1289,7 +1289,7 @@
     "series": "standalone"
   },
   {
-    "id": "christa-wolf-cassandra",
+    "id": "cassandra",
     "title": "Cassandra",
     "author": "Christa Wolf",
     "year": 1983,
@@ -1329,8 +1329,8 @@
     "series": "standalone"
   },
   {
-    "id": "denis-johnson-jesus-son",
-    "title": "Jesus' Son",
+    "id": "figlio-di-gesu",
+    "title": "Figlio di Gesù",
     "author": "Denis Johnson",
     "year": 1992,
     "original_language": "en",
@@ -1368,7 +1368,7 @@
     "series": "standalone"
   },
   {
-    "id": "jeffrey-eugenides-vergini-suicide",
+    "id": "le-vergini-suicide",
     "title": "Le vergini suicide",
     "author": "Jeffrey Eugenides",
     "year": 1993,
@@ -1407,8 +1407,8 @@
     "series": "standalone"
   },
   {
-    "id": "joyce-carol-oates-them",
-    "title": "Them",
+    "id": "loro",
+    "title": "Loro",
     "author": "Joyce Carol Oates",
     "year": 1969,
     "original_language": "en",
@@ -1446,7 +1446,7 @@
     "series": "standalone"
   },
   {
-    "id": "siti-resistere-non-serve-a-niente",
+    "id": "resistere-non-serve-a-niente",
     "title": "Resistere non serve a niente",
     "author": "Walter Siti",
     "year": 2012,
@@ -1485,7 +1485,7 @@
     "series": "standalone"
   },
   {
-    "id": "prisco-la-provincia-addormentata",
+    "id": "la-provincia-addormentata",
     "title": "La provincia addormentata",
     "author": "Michele Prisco",
     "year": 1949,

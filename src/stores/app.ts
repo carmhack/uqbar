@@ -38,9 +38,22 @@ export const useAppStore = defineStore('app', () => {
 
   // Il listener aggiorna user ad ogni cambio sessione (login, logout, refresh token)
   supabase.auth.onAuthStateChange((event, session) => {
+    if (event === 'SIGNED_OUT') {
+      user.value = null
+      authReady.value = true
+      resetState()
+      return
+    }
+    const incomingId = session?.user?.id
+    if (incomingId) {
+      // Se il localStorage appartiene a un utente diverso, azzera prima di caricare
+      const stored = loadFromStorage()
+      if (stored.userId && stored.userId !== incomingId) {
+        resetState()
+      }
+    }
     user.value = session?.user ?? null
     authReady.value = true
-    if (event === 'SIGNED_OUT') resetState()
   })
 
   async function logout() {
@@ -319,6 +332,7 @@ export const useAppStore = defineStore('app', () => {
   function persist() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        userId:             user.value?.id,
         onboardingComplete: onboardingComplete.value,
         onboardingProfile:  onboardingProfile.value,
         mode:               mode.value,

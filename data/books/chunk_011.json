@@ -1,6 +1,6 @@
 [
   {
-    "id": "sciascia-giorno-civetta",
+    "id": "il-giorno-della-civetta",
     "title": "Il giorno della civetta",
     "author": "Leonardo Sciascia",
     "year": 1961,
@@ -40,7 +40,7 @@
     "series": "standalone"
   },
   {
-    "id": "pratolini-cronache-poveri-amanti",
+    "id": "cronache-di-poveri-amanti",
     "title": "Cronache di poveri amanti",
     "author": "Vasco Pratolini",
     "year": 1947,
@@ -80,7 +80,7 @@
     "series": "standalone"
   },
   {
-    "id": "cassola-ragazza-di-bube",
+    "id": "la-ragazza-di-bube",
     "title": "La ragazza di Bube",
     "author": "Carlo Cassola",
     "year": 1960,
@@ -120,7 +120,7 @@
     "series": "standalone"
   },
   {
-    "id": "flaiano-tempo-di-uccidere",
+    "id": "tempo-di-uccidere",
     "title": "Tempo di uccidere",
     "author": "Ennio Flaiano",
     "year": 1947,
@@ -160,7 +160,7 @@
     "series": "standalone"
   },
   {
-    "id": "baricco-seta",
+    "id": "seta",
     "title": "Seta",
     "author": "Alessandro Baricco",
     "year": 1996,
@@ -199,7 +199,7 @@
     "series": "standalone"
   },
   {
-    "id": "baricco-oceano-mare",
+    "id": "oceano-mare",
     "title": "Oceano mare",
     "author": "Alessandro Baricco",
     "year": 1993,
@@ -238,7 +238,7 @@
     "series": "standalone"
   },
   {
-    "id": "starnone-lacci",
+    "id": "lacci",
     "title": "Lacci",
     "author": "Domenico Starnone",
     "year": 2014,
@@ -277,7 +277,7 @@
     "series": "standalone"
   },
   {
-    "id": "consolo-sorriso-ignoto-marinaio",
+    "id": "il-sorriso-dellignoto-marinaio",
     "title": "Il sorriso dell'ignoto marinaio",
     "author": "Vincenzo Consolo",
     "year": 1976,
@@ -316,7 +316,7 @@
     "series": "standalone"
   },
   {
-    "id": "bufalino-diceria-untore",
+    "id": "diceria-delluntore",
     "title": "Diceria dell'untore",
     "author": "Gesualdo Bufalino",
     "year": 1981,
@@ -355,7 +355,7 @@
     "series": "standalone"
   },
   {
-    "id": "ortese-mare-napoli",
+    "id": "il-mare-non-bagna-napoli",
     "title": "Il mare non bagna Napoli",
     "author": "Anna Maria Ortese",
     "year": 1953,
@@ -395,7 +395,7 @@
     "series": "standalone"
   },
   {
-    "id": "magris-danubio",
+    "id": "danubio",
     "title": "Danubio",
     "author": "Claudio Magris",
     "year": 1986,
@@ -436,7 +436,7 @@
     "series": "standalone"
   },
   {
-    "id": "berto-male-oscuro",
+    "id": "il-male-oscuro",
     "title": "Il male oscuro",
     "author": "Giuseppe Berto",
     "year": 1964,
@@ -475,7 +475,7 @@
     "series": "standalone"
   },
   {
-    "id": "bilenchi-il-gelo",
+    "id": "il-gelo",
     "title": "Il gelo",
     "author": "Romano Bilenchi",
     "year": 1972,
@@ -514,7 +514,7 @@
     "series": "standalone"
   },
   {
-    "id": "consolo-retablo",
+    "id": "retablo",
     "title": "Retablo",
     "author": "Vincenzo Consolo",
     "year": 1987,
@@ -554,7 +554,7 @@
     "series": "standalone"
   },
   {
-    "id": "cheever-falconer",
+    "id": "falconer",
     "title": "Falconer",
     "author": "John Cheever",
     "year": 1977,
@@ -593,7 +593,7 @@
     "series": "standalone"
   },
   {
-    "id": "cheever-le-storie",
+    "id": "le-storie-di-john-cheever",
     "title": "Le storie di John Cheever",
     "author": "John Cheever",
     "year": 1978,
@@ -633,7 +633,7 @@
     "series": "standalone"
   },
   {
-    "id": "ford-the-sportswriter",
+    "id": "lo-scrittore-di-sport",
     "title": "Lo scrittore di sport",
     "author": "Richard Ford",
     "year": 1986,
@@ -672,7 +672,7 @@
     "series": "standalone"
   },
   {
-    "id": "doctorow-ragtime",
+    "id": "ragtime",
     "title": "Ragtime",
     "author": "E.L. Doctorow",
     "year": 1975,
@@ -751,7 +751,7 @@
     "series": "standalone"
   },
   {
-    "id": "strout-olive-kitteridge",
+    "id": "olive-kitteridge",
     "title": "Olive Kitteridge",
     "author": "Elizabeth Strout",
     "year": 2008,
@@ -791,7 +791,7 @@
     "series": "standalone"
   },
   {
-    "id": "moore-birds-of-america",
+    "id": "uccelli-damerica",
     "title": "Uccelli d'America",
     "author": "Lorrie Moore",
     "year": 1998,
@@ -831,8 +831,8 @@
     "series": "standalone"
   },
   {
-    "id": "proulx-shipping-news",
-    "title": "The Shipping News",
+    "id": "avvisi-ai-naviganti",
+    "title": "Avvisi ai naviganti",
     "author": "Annie Proulx",
     "year": 1993,
     "original_language": "en",
@@ -870,7 +870,7 @@
     "series": "standalone"
   },
   {
-    "id": "barnes-senso-di-una-fine",
+    "id": "il-senso-di-una-fine",
     "title": "Il senso di una fine",
     "author": "Julian Barnes",
     "year": 2011,
@@ -909,7 +909,7 @@
     "series": "standalone"
   },
   {
-    "id": "barnes-pappagallo-flaubert",
+    "id": "il-pappagallo-di-flaubert",
     "title": "Il pappagallo di Flaubert",
     "author": "Julian Barnes",
     "year": 1984,
@@ -948,7 +948,7 @@
     "series": "standalone"
   },
   {
-    "id": "burgess-arancia-meccanica",
+    "id": "arancia-meccanica",
     "title": "Arancia meccanica",
     "author": "Anthony Burgess",
     "year": 1962,
@@ -988,7 +988,7 @@
     "series": "standalone"
   },
   {
-    "id": "greene-fine-avventura",
+    "id": "la-fine-dellavventura",
     "title": "La fine dell'avventura",
     "author": "Graham Greene",
     "year": 1951,
@@ -1028,7 +1028,7 @@
     "series": "standalone"
   },
   {
-    "id": "spark-jean-brodie",
+    "id": "la-signorina-jean-brodie",
     "title": "La signorina Jean Brodie",
     "author": "Muriel Spark",
     "year": 1961,
@@ -1067,7 +1067,7 @@
     "series": "standalone"
   },
   {
-    "id": "ernaux-gli-anni",
+    "id": "gli-anni",
     "title": "Gli anni",
     "author": "Annie Ernaux",
     "year": 2008,
@@ -1107,7 +1107,7 @@
     "series": "standalone"
   },
   {
-    "id": "yourcenar-memorie-adriano",
+    "id": "memorie-di-adriano",
     "title": "Memorie di Adriano",
     "author": "Marguerite Yourcenar",
     "year": 1951,
@@ -1147,7 +1147,7 @@
     "series": "standalone"
   },
   {
-    "id": "tournier-venerdi",
+    "id": "venerdi-o-i-limbi-del-pacifico",
     "title": "Venerdì o i Limbi del Pacifico",
     "author": "Michel Tournier",
     "year": 1967,
@@ -1186,7 +1186,7 @@
     "series": "standalone"
   },
   {
-    "id": "echenoz-mi-allontano",
+    "id": "mi-allontano",
     "title": "Mi allontano",
     "author": "Jean Echenoz",
     "year": 1999,
@@ -1225,7 +1225,7 @@
     "series": "standalone"
   },
   {
-    "id": "chirbes-crematorio",
+    "id": "crematorio",
     "title": "Crematorio",
     "author": "Rafael Chirbes",
     "year": 2007,
@@ -1265,7 +1265,7 @@
     "series": "standalone"
   },
   {
-    "id": "vila-matas-bartleby",
+    "id": "bartleby-e-compagnia",
     "title": "Bartleby e compagnia",
     "author": "Enrique Vila-Matas",
     "year": 2000,
@@ -1305,7 +1305,7 @@
     "series": "standalone"
   },
   {
-    "id": "mendoza-citta-prodigi",
+    "id": "la-citta-dei-prodigi",
     "title": "La città dei prodigi",
     "author": "Eduardo Mendoza",
     "year": 1986,

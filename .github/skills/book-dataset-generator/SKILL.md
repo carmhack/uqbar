@@ -23,15 +23,20 @@ Ogni esecuzione deve:
 
 Prima di generare qualsiasi libro, leggi obbligatoriamente:
 
-- `data/books/index.json` → per avere la lista completa di tutti gli ID già presenti
+- `data/books/index.json` → contiene `ids` (lista ID), ma anche il campo `books` con `id`, `title`, `author` per ogni libro. **Usalo per la deduplicazione**: non devi leggere i chunk, basta confrontare title+author con `index.json["books"]`.
 - L'ultimo chunk - trovalo con:
   ```bash
   ls data/books/chunk_*.json | sort | tail -1
   ```
   Leggilo per capire quanti libri contiene e se c'è spazio.
-- Se ti serve capire lo spazio disponibile in tutti i chunk, li leggi tutti
 
-**Opzionale ma consigliato** - se l'utente non ha specificato nazionalità/periodo, esegui:
+**Se esiste `data/books/wishlist.json`**, leggila: contiene una lista di titoli pronti da generare, con una direttiva e un campo `hint` (nazionalità + periodo). Poi esegui:
+```bash
+node scripts/wishlist_status.mjs
+```
+per vedere quanti titoli della wishlist sono già nel dataset e quali rimangono da generare. Lavora sui titoli della wishlist in ordine, a gruppi di 20-25 per sessione.
+
+**Se non c'è wishlist o l'utente non ha specificato nazionalità/periodo**, esegui:
 ```bash
 node scripts/stats.mjs
 ```
@@ -58,8 +63,8 @@ La verifica duplicati avviene interamente nello STEP 3.
 
 **Prima di scrivere qualsiasi file**, controlla che:
 
-- Nessun `id` generato esista già in `data/books/index.json`
-- Nessun `title` + `author` combinarti esistano già nel dataset (leggi i chunk se necessario)
+- Nessun `id` generato esista già in `data/books/index.json["ids"]`
+- Nessun `title` + `author` combined esistano già in `data/books/index.json["books"]` — **non serve leggere i chunk**, il campo `books` dell'index contiene tutti i titoli e autori
 - Nessun ID sia duplicato **tra i nuovi libri stessi** che stai generando in questa sessione
 
 Se trovi un duplicato → scarta il libro e segnalalo all'utente.
@@ -89,10 +94,17 @@ node scripts/audit_ids.mjs
 - `audit_ids.mjs` verifica che ogni ID contenga almeno una parola significativa del titolo
 
 **Interpretazione dei risultati di `audit_ids.mjs`:**  
-Le incongruenze per libri con ID nella **lingua originale** (es. `de-aanslag` per "L'attentato", `holzfallen-bernhard` per "Taglio del bosco") sono **accettabili** - è il pattern deliberato del dataset per opere straniere. Sono problematici solo gli ID che non hanno nessun legame né col titolo originale né con quello tradotto.  
-Esempi di incongruenze legittime già presenti: `in-cold-blood`, `le-rouge-et-le-noir`, `hunger-hamsun`.
+Ogni ID deve contenere almeno una parola significativa del titolo italiano. Qualsiasi incongruenza segnalata va corretta, **ad eccezione** dei titoli interamente composti da parole di ≤ 3 caratteri (es. `q`, `pan`, `foe`, `le-ore`, `due-di-due`, `r-u-r`): in questi casi l'ID è corretto per costruzione e la segnalazione è un falso positivo.
 
-Correggi solo gli errori di `validate.ts` prima di completare.
+Correggi tutti gli errori di `validate.ts` e le incongruenze reali di `audit_ids.mjs` prima di completare.
+
+---
+
+### STEP 6 - Aggiorna la wishlist
+
+Se i libri generati provenivano da `data/books/wishlist.json`, rimuovi dalla wishlist tutti i titoli che sono stati aggiunti con successo al dataset (non quelli scartati come duplicati). Aggiorna il file `wishlist.json` mantenendo la struttura `{directive, generated_at, items}` invariata, semplicemente filtrando l'array `items`.
+
+> Questo mantiene la wishlist sincronizzata: rappresenta sempre e solo i libri ancora da generare.
 
 ---
 
@@ -145,22 +157,24 @@ L'`id` è uno **slug kebab-case** derivato dal titolo. Algoritmo:
 6. Elimina articoli iniziali **solo se rendono l'ID ambiguo** (non è obbligatorio - usa il titolo completo se è univoco)
 
 **Lingua dell'ID - regola fondamentale:**  
-Usa il **titolo nella lingua originale** dell'opera, non la traduzione italiana. Questo è il pattern consolidato del dataset:
+Usa **sempre il titolo italiano** dell'opera come base per lo slug, indipendentemente dalla lingua originale.
 
-| Titolo (tradotto) | ID (lingua originale) |
+| Titolo italiano | ID |
 |---|---|
-| L'attentato (Mulisch) | `de-aanslag` |
-| Taglio del bosco (Bernhard) | `holzfallen-bernhard` |
-| I vagabondi (Tokarczuk) | `bieguni-tokarczuk` |
-| A sangue freddo (Capote) | `in-cold-blood` |
-| Il rosso e il nero (Stendhal) | `le-rouge-et-le-noir` |
-| Fame (Hamsun) | `hunger-hamsun` |
+| L'attentato (Mulisch) | `lattentato` |
+| Taglio del bosco (Bernhard) | `taglio-del-bosco` |
+| I vagabondi (Tokarczuk) | `i-vagabondi` |
+| A sangue freddo (Capote) | `a-sangue-freddo` |
+| Il rosso e il nero (Stendhal) | `il-rosso-e-il-nero` |
+| Fame (Hamsun) | `fame` |
 
-Eccezione: per opere originariamente in italiano, l'ID è ovviamente in italiano.
+Se il titolo italiano coincide con quello originale o con una forma universalmente nota (es. `1984`, `ulisse`, `rayuela`, `lolita`), si usa direttamente.
 
-Se l'opera è universalmente nota con un titolo diverso dall'originale (es. `1984`, `ulisse`), usa la forma più riconoscibile.
+**Disambiguazione**: se due libri diversi generano lo stesso slug (es. stesso titolo italiano per autori diversi), aggiungi il cognome dell'autore come suffisso: `vergogna-coetzee`.
 
-**Regola di audit**: almeno una parola significativa del titolo originale (lunghezza > 3 caratteri, dopo normalizzazione) deve comparire come sottostringa in qualche parte dell'ID. Non inventare slug arbitrari.
+**Algoritmo slug**: minuscolo → rimuovi diacritici → rimuovi apostrofi senza spazio (L'amica → `lamica`) → sostituisci non-alfanumerici con spazio → collassa in trattino. Gli articoli iniziali (il, la, lo, le, gli, i, un, una) si **mantengono** nell'ID.
+
+**Regola di audit**: almeno una parola significativa del **titolo italiano** (lunghezza > 3 caratteri, dopo normalizzazione) deve comparire come sottostringa nell'ID. Per titoli interamente composti da parole ≤ 3 caratteri (es. `Q`, `Pan`, `Foe`, `Le ore`), l'ID è corretto per costruzione - `audit_ids.mjs` li segnalerà come falsi positivi accettabili. Non inventare slug arbitrari.
 
 ---
 

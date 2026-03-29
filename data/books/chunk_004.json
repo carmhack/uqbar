@@ -7,10 +7,31 @@
     "original_language": "ko",
     "author_nationality": "korean",
     "historical_period": "contemporary",
-    "genres": ["literary_fiction", "contemporary_fiction"],
-    "themes": ["identity", "freedom", "violence", "trauma", "feminism", "madness", "body", "family"],
-    "mood": ["dark", "unsettling", "intense", "lyrical"],
-    "style": ["fragmented", "psychological", "visceral"],
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "freedom",
+      "violence",
+      "trauma",
+      "feminism",
+      "madness",
+      "body",
+      "family"
+    ],
+    "mood": [
+      "dark",
+      "unsettling",
+      "intense",
+      "lyrical"
+    ],
+    "style": [
+      "fragmented",
+      "psychological",
+      "visceral"
+    ],
     "pacing": "medium",
     "length": "short",
     "narrative_perspective": "multiple_pov",
@@ -27,10 +48,31 @@
     "original_language": "ko",
     "author_nationality": "korean",
     "historical_period": "contemporary",
-    "genres": ["literary_fiction", "historical_fiction"],
-    "themes": ["violence", "trauma", "survival", "humanity", "politics", "death", "grief", "oppression"],
-    "mood": ["bleak", "dark", "intense", "haunting"],
-    "style": ["fragmented", "psychological", "visceral"],
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "violence",
+      "trauma",
+      "survival",
+      "humanity",
+      "politics",
+      "death",
+      "grief",
+      "oppression"
+    ],
+    "mood": [
+      "bleak",
+      "dark",
+      "intense",
+      "haunting"
+    ],
+    "style": [
+      "fragmented",
+      "psychological",
+      "visceral"
+    ],
     "pacing": "slow",
     "length": "medium",
     "narrative_perspective": "multiple_pov",
@@ -40,17 +82,37 @@
     "series": "standalone"
   },
   {
-    "id": "lezione-di-piano",
+    "id": "la-lezione-di-piano",
     "title": "La lezione di piano",
     "author": "Jane Campion",
     "year": 1993,
     "original_language": "en",
     "author_nationality": "australian",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "romance"],
-    "themes": ["freedom", "desire", "identity", "silence", "art", "colonialism", "oppression"],
-    "mood": ["intense", "dark", "atmospheric", "romantic"],
-    "style": ["descriptive", "poetic", "accessible"],
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "freedom",
+      "desire",
+      "identity",
+      "silence",
+      "art",
+      "colonialism",
+      "oppression"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "atmospheric",
+      "romantic"
+    ],
+    "style": [
+      "descriptive",
+      "poetic",
+      "accessible"
+    ],
     "pacing": "slow",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -67,10 +129,32 @@
     "original_language": "ru",
     "author_nationality": "russian",
     "historical_period": "mid_20th_century",
-    "genres": ["historical_fiction", "war", "literary_fiction"],
-    "themes": ["war", "freedom", "evil", "humanity", "family", "politics", "survival", "evil"],
-    "mood": ["epic", "dark", "intense", "bleak"],
-    "style": ["maximalist", "descriptive", "psychological"],
+    "genres": [
+      "historical_fiction",
+      "war",
+      "literary_fiction"
+    ],
+    "themes": [
+      "war",
+      "freedom",
+      "evil",
+      "humanity",
+      "family",
+      "politics",
+      "survival",
+      "evil"
+    ],
+    "mood": [
+      "epic",
+      "dark",
+      "intense",
+      "bleak"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "psychological"
+    ],
     "pacing": "slow",
     "length": "long",
     "narrative_perspective": "multiple_pov",
@@ -87,10 +171,30 @@
     "original_language": "it",
     "author_nationality": "italian",
     "historical_period": "mid_20th_century",
-    "genres": ["memoir", "literary_fiction"],
-    "themes": ["survival", "freedom", "identity", "memory", "war", "humanity", "hope"],
-    "mood": ["bittersweet", "hopeful", "contemplative", "melancholic"],
-    "style": ["accessible", "minimalist", "dry"],
+    "genres": [
+      "memoir",
+      "literary_fiction"
+    ],
+    "themes": [
+      "survival",
+      "freedom",
+      "identity",
+      "memory",
+      "war",
+      "humanity",
+      "hope"
+    ],
+    "mood": [
+      "bittersweet",
+      "hopeful",
+      "contemplative",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "dry"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -107,10 +211,31 @@
     "original_language": "it",
     "author_nationality": "italian",
     "historical_period": "late_20th_century",
-    "genres": ["memoir", "short_stories", "essay"],
-    "themes": ["identity", "science", "memory", "survival", "creativity", "war", "knowledge"],
-    "mood": ["contemplative", "warm", "bittersweet", "melancholic"],
-    "style": ["accessible", "dry", "erudite"],
+    "genres": [
+      "memoir",
+      "short_stories",
+      "essay"
+    ],
+    "themes": [
+      "identity",
+      "science",
+      "memory",
+      "survival",
+      "creativity",
+      "war",
+      "knowledge"
+    ],
+    "mood": [
+      "contemplative",
+      "warm",
+      "bittersweet",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "erudite"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -127,10 +252,31 @@
     "original_language": "it",
     "author_nationality": "italian",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "historical_fiction", "political"],
-    "themes": ["politics", "courage", "identity", "freedom", "oppression", "redemption", "conscience"],
-    "mood": ["contemplative", "tense", "melancholic", "bittersweet"],
-    "style": ["accessible", "dry", "minimalist"],
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "political"
+    ],
+    "themes": [
+      "politics",
+      "courage",
+      "identity",
+      "freedom",
+      "oppression",
+      "redemption",
+      "conscience"
+    ],
+    "mood": [
+      "contemplative",
+      "tense",
+      "melancholic",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "minimalist"
+    ],
     "pacing": "medium",
     "length": "short",
     "narrative_perspective": "third_person_omniscient",
@@ -147,10 +293,31 @@
     "original_language": "it",
     "author_nationality": "italian",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "mystery", "travel"],
-    "themes": ["identity", "solitude", "loss", "dreams", "reality", "belonging", "self_discovery"],
-    "mood": ["mysterious", "dreamy", "melancholic", "atmospheric"],
-    "style": ["accessible", "minimalist", "lyrical"],
+    "genres": [
+      "literary_fiction",
+      "mystery",
+      "travel"
+    ],
+    "themes": [
+      "identity",
+      "solitude",
+      "loss",
+      "dreams",
+      "reality",
+      "belonging",
+      "self_discovery"
+    ],
+    "mood": [
+      "mysterious",
+      "dreamy",
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "lyrical"
+    ],
     "pacing": "medium",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -167,10 +334,32 @@
     "original_language": "de",
     "author_nationality": "german",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "travel", "essay"],
-    "themes": ["memory", "history", "time", "loss", "melancholy", "nature", "decline", "war"],
-    "mood": ["melancholic", "contemplative", "atmospheric", "dreamy"],
-    "style": ["erudite", "non_linear", "descriptive"],
+    "genres": [
+      "literary_fiction",
+      "travel",
+      "essay"
+    ],
+    "themes": [
+      "memory",
+      "history",
+      "time",
+      "loss",
+      "melancholy",
+      "nature",
+      "decline",
+      "war"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative",
+      "atmospheric",
+      "dreamy"
+    ],
+    "style": [
+      "erudite",
+      "non_linear",
+      "descriptive"
+    ],
     "pacing": "slow",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -187,10 +376,31 @@
     "original_language": "de",
     "author_nationality": "german",
     "historical_period": "contemporary",
-    "genres": ["literary_fiction", "historical_fiction"],
-    "themes": ["memory", "identity", "trauma", "history", "loss", "war", "belonging"],
-    "mood": ["melancholic", "atmospheric", "contemplative", "dark"],
-    "style": ["erudite", "non_linear", "immersive", "fragmented"],
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "memory",
+      "identity",
+      "trauma",
+      "history",
+      "loss",
+      "war",
+      "belonging"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "contemplative",
+      "dark"
+    ],
+    "style": [
+      "erudite",
+      "non_linear",
+      "immersive",
+      "fragmented"
+    ],
     "pacing": "slow",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -200,17 +410,35 @@
     "series": "standalone"
   },
   {
-    "id": "i-diari-di-adamo-ed-eva",
+    "id": "gita-al-faro",
     "title": "Gita al faro",
     "author": "Penelope Fitzgerald",
     "year": 1995,
     "original_language": "en",
     "author_nationality": "british",
     "historical_period": "late_20th_century",
-    "genres": ["historical_fiction", "literary_fiction"],
-    "themes": ["identity", "faith", "community", "history", "art", "survival"],
-    "mood": ["warm", "atmospheric", "bittersweet", "melancholic"],
-    "style": ["minimalist", "accessible"],
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "faith",
+      "community",
+      "history",
+      "art",
+      "survival"
+    ],
+    "mood": [
+      "warm",
+      "atmospheric",
+      "bittersweet",
+      "melancholic"
+    ],
+    "style": [
+      "minimalist",
+      "accessible"
+    ],
     "pacing": "slow",
     "length": "short",
     "narrative_perspective": "third_person_omniscient",
@@ -227,10 +455,31 @@
     "original_language": "fr",
     "author_nationality": "french",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "adventure", "political"],
-    "themes": ["ecology", "freedom", "idealism", "war", "humanity", "courage", "nature"],
-    "mood": ["epic", "intense", "contemplative", "hopeful"],
-    "style": ["descriptive", "accessible", "immersive"],
+    "genres": [
+      "literary_fiction",
+      "adventure",
+      "political"
+    ],
+    "themes": [
+      "ecology",
+      "freedom",
+      "idealism",
+      "war",
+      "humanity",
+      "courage",
+      "nature"
+    ],
+    "mood": [
+      "epic",
+      "intense",
+      "contemplative",
+      "hopeful"
+    ],
+    "style": [
+      "descriptive",
+      "accessible",
+      "immersive"
+    ],
     "pacing": "medium",
     "length": "long",
     "narrative_perspective": "multiple_pov",
@@ -240,17 +489,37 @@
     "series": "standalone"
   },
   {
-    "id": "la-promessa-durrenmatt",
+    "id": "la-promessa",
     "title": "La promessa",
     "author": "Friedrich Dürrenmatt",
     "year": 1958,
     "original_language": "de",
     "author_nationality": "swiss",
     "historical_period": "mid_20th_century",
-    "genres": ["crime", "literary_fiction", "thriller"],
-    "themes": ["justice", "obsession", "fate", "guilt", "truth", "morality"],
-    "mood": ["dark", "tense", "bleak", "contemplative"],
-    "style": ["accessible", "minimalist", "psychological"],
+    "genres": [
+      "crime",
+      "literary_fiction",
+      "thriller"
+    ],
+    "themes": [
+      "justice",
+      "obsession",
+      "fate",
+      "guilt",
+      "truth",
+      "morality"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "bleak",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "psychological"
+    ],
     "pacing": "fast",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -260,17 +529,36 @@
     "series": "standalone"
   },
   {
-    "id": "i-giudici-e-i-loro-boia",
+    "id": "il-giudice-e-il-suo-boia",
     "title": "Il giudice e il suo boia",
     "author": "Friedrich Dürrenmatt",
     "year": 1950,
     "original_language": "de",
     "author_nationality": "swiss",
     "historical_period": "mid_20th_century",
-    "genres": ["crime", "thriller", "literary_fiction"],
-    "themes": ["justice", "morality", "crime", "aging", "fate", "power"],
-    "mood": ["dark", "tense", "sardonic"],
-    "style": ["accessible", "minimalist", "dialogue_driven"],
+    "genres": [
+      "crime",
+      "thriller",
+      "literary_fiction"
+    ],
+    "themes": [
+      "justice",
+      "morality",
+      "crime",
+      "aging",
+      "fate",
+      "power"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "dialogue_driven"
+    ],
     "pacing": "fast",
     "length": "short",
     "narrative_perspective": "third_person_omniscient",
@@ -280,17 +568,37 @@
     "series": "series"
   },
   {
-    "id": "il-tamburo-nel-buio",
+    "id": "il-buio-fuori",
     "title": "Il buio fuori",
     "author": "Cormac McCarthy",
     "year": 1968,
     "original_language": "en",
     "author_nationality": "american",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "gothic"],
-    "themes": ["evil", "fate", "poverty", "sin", "violence", "survival", "guilt"],
-    "mood": ["dark", "bleak", "eerie", "intense"],
-    "style": ["minimalist", "visceral", "accessible"],
+    "genres": [
+      "literary_fiction",
+      "gothic"
+    ],
+    "themes": [
+      "evil",
+      "fate",
+      "poverty",
+      "sin",
+      "violence",
+      "survival",
+      "guilt"
+    ],
+    "mood": [
+      "dark",
+      "bleak",
+      "eerie",
+      "intense"
+    ],
+    "style": [
+      "minimalist",
+      "visceral",
+      "accessible"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "third_person_omniscient",
@@ -307,10 +615,33 @@
     "original_language": "en",
     "author_nationality": "american",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "western", "historical_fiction"],
-    "themes": ["violence", "evil", "war", "fate", "survival", "power", "nature", "morality"],
-    "mood": ["dark", "epic", "bleak", "intense"],
-    "style": ["maximalist", "descriptive", "erudite", "visceral"],
+    "genres": [
+      "literary_fiction",
+      "western",
+      "historical_fiction"
+    ],
+    "themes": [
+      "violence",
+      "evil",
+      "war",
+      "fate",
+      "survival",
+      "power",
+      "nature",
+      "morality"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "bleak",
+      "intense"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "erudite",
+      "visceral"
+    ],
     "pacing": "slow",
     "length": "long",
     "narrative_perspective": "third_person_omniscient",
@@ -327,10 +658,32 @@
     "original_language": "en",
     "author_nationality": "american",
     "historical_period": "contemporary",
-    "genres": ["crime", "thriller", "literary_fiction", "western"],
-    "themes": ["violence", "evil", "fate", "morality", "aging", "greed", "crime"],
-    "mood": ["dark", "tense", "bleak", "unsettling"],
-    "style": ["accessible", "dialogue_driven", "minimalist"],
+    "genres": [
+      "crime",
+      "thriller",
+      "literary_fiction",
+      "western"
+    ],
+    "themes": [
+      "violence",
+      "evil",
+      "fate",
+      "morality",
+      "aging",
+      "greed",
+      "crime"
+    ],
+    "mood": [
+      "dark",
+      "tense",
+      "bleak",
+      "unsettling"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "minimalist"
+    ],
     "pacing": "fast",
     "length": "medium",
     "narrative_perspective": "multiple_pov",
@@ -340,17 +693,38 @@
     "series": "standalone"
   },
   {
-    "id": "il-buio-e-il-miele",
+    "id": "il-colore-viola",
     "title": "Il colore viola",
     "author": "Alice Walker",
     "year": 1982,
     "original_language": "en",
     "author_nationality": "american",
     "historical_period": "early_20th_century",
-    "genres": ["literary_fiction", "historical_fiction"],
-    "themes": ["racism", "feminism", "trauma", "love", "identity", "family", "faith", "freedom"],
-    "mood": ["intense", "hopeful", "dark", "warm"],
-    "style": ["epistolary", "accessible", "colloquial"],
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "racism",
+      "feminism",
+      "trauma",
+      "love",
+      "identity",
+      "family",
+      "faith",
+      "freedom"
+    ],
+    "mood": [
+      "intense",
+      "hopeful",
+      "dark",
+      "warm"
+    ],
+    "style": [
+      "epistolary",
+      "accessible",
+      "colloquial"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -360,17 +734,37 @@
     "series": "standalone"
   },
   {
-    "id": "their-eyes-were-watching-god",
+    "id": "i-loro-occhi-guardavano-dio",
     "title": "I loro occhi guardavano Dio",
     "author": "Zora Neale Hurston",
     "year": 1937,
     "original_language": "en",
     "author_nationality": "american",
     "historical_period": "early_20th_century",
-    "genres": ["literary_fiction", "classic"],
-    "themes": ["identity", "love", "freedom", "racism", "feminism", "community", "self_discovery"],
-    "mood": ["lyrical", "warm", "intense", "hopeful"],
-    "style": ["colloquial", "poetic", "accessible"],
+    "genres": [
+      "literary_fiction",
+      "classic"
+    ],
+    "themes": [
+      "identity",
+      "love",
+      "freedom",
+      "racism",
+      "feminism",
+      "community",
+      "self_discovery"
+    ],
+    "mood": [
+      "lyrical",
+      "warm",
+      "intense",
+      "hopeful"
+    ],
+    "style": [
+      "colloquial",
+      "poetic",
+      "accessible"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "third_person_omniscient",
@@ -387,10 +781,30 @@
     "original_language": "en",
     "author_nationality": "american",
     "historical_period": "mid_20th_century",
-    "genres": ["autobiography", "memoir", "literary_fiction"],
-    "themes": ["racism", "identity", "coming_of_age", "poverty", "oppression", "freedom", "anger"],
-    "mood": ["intense", "dark", "bleak"],
-    "style": ["accessible", "visceral", "linear"],
+    "genres": [
+      "autobiography",
+      "memoir",
+      "literary_fiction"
+    ],
+    "themes": [
+      "racism",
+      "identity",
+      "coming_of_age",
+      "poverty",
+      "oppression",
+      "freedom",
+      "anger"
+    ],
+    "mood": [
+      "intense",
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "visceral",
+      "linear"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -407,10 +821,30 @@
     "original_language": "en",
     "author_nationality": "british",
     "historical_period": "early_20th_century",
-    "genres": ["essay", "memoir", "political"],
-    "themes": ["class", "poverty", "politics", "work", "society", "inequality", "solidarity"],
-    "mood": ["dark", "contemplative", "sardonic"],
-    "style": ["accessible", "dry", "minimalist"],
+    "genres": [
+      "essay",
+      "memoir",
+      "political"
+    ],
+    "themes": [
+      "class",
+      "poverty",
+      "politics",
+      "work",
+      "society",
+      "inequality",
+      "solidarity"
+    ],
+    "mood": [
+      "dark",
+      "contemplative",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "dry",
+      "minimalist"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -427,10 +861,33 @@
     "original_language": "hu",
     "author_nationality": "hungarian",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "memoir", "historical_fiction"],
-    "themes": ["survival", "war", "identity", "freedom", "humanity", "evil", "innocence", "absurdism"],
-    "mood": ["dark", "bleak", "contemplative", "unsettling"],
-    "style": ["minimalist", "accessible", "dry", "unreliable_narrator"],
+    "genres": [
+      "literary_fiction",
+      "memoir",
+      "historical_fiction"
+    ],
+    "themes": [
+      "survival",
+      "war",
+      "identity",
+      "freedom",
+      "humanity",
+      "evil",
+      "innocence",
+      "absurdism"
+    ],
+    "mood": [
+      "dark",
+      "bleak",
+      "contemplative",
+      "unsettling"
+    ],
+    "style": [
+      "minimalist",
+      "accessible",
+      "dry",
+      "unreliable_narrator"
+    ],
     "pacing": "slow",
     "length": "medium",
     "narrative_perspective": "first_person",
@@ -440,17 +897,38 @@
     "series": "standalone"
   },
   {
-    "id": "il-pianista-szpilman",
+    "id": "il-pianista",
     "title": "Il pianista",
     "author": "Władysław Szpilman",
     "year": 1946,
     "original_language": "pl",
     "author_nationality": "polish",
     "historical_period": "mid_20th_century",
-    "genres": ["memoir", "biography", "historical_fiction"],
-    "themes": ["war", "survival", "art", "humanity", "identity", "hope", "courage"],
-    "mood": ["dark", "intense", "hopeful", "bleak"],
-    "style": ["accessible", "minimalist", "linear"],
+    "genres": [
+      "memoir",
+      "biography",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "survival",
+      "art",
+      "humanity",
+      "identity",
+      "hope",
+      "courage"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "hopeful",
+      "bleak"
+    ],
+    "style": [
+      "accessible",
+      "minimalist",
+      "linear"
+    ],
     "pacing": "fast",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -467,10 +945,31 @@
     "original_language": "en",
     "author_nationality": "irish",
     "historical_period": "mid_20th_century",
-    "genres": ["historical_fiction", "literary_fiction", "young_adult"],
-    "themes": ["war", "innocence", "friendship", "evil", "childhood", "death", "humanity"],
-    "mood": ["dark", "bittersweet", "intense", "melancholic"],
-    "style": ["accessible", "linear", "dialogue_driven"],
+    "genres": [
+      "historical_fiction",
+      "literary_fiction",
+      "young_adult"
+    ],
+    "themes": [
+      "war",
+      "innocence",
+      "friendship",
+      "evil",
+      "childhood",
+      "death",
+      "humanity"
+    ],
+    "mood": [
+      "dark",
+      "bittersweet",
+      "intense",
+      "melancholic"
+    ],
+    "style": [
+      "accessible",
+      "linear",
+      "dialogue_driven"
+    ],
     "pacing": "fast",
     "length": "short",
     "narrative_perspective": "third_person_limited",
@@ -487,10 +986,30 @@
     "original_language": "fr",
     "author_nationality": "french",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "mystery"],
-    "themes": ["memory", "identity", "history", "loss", "nostalgia", "belonging", "secrets"],
-    "mood": ["melancholic", "mysterious", "dreamy", "atmospheric"],
-    "style": ["minimalist", "non_linear", "poetic"],
+    "genres": [
+      "literary_fiction",
+      "mystery"
+    ],
+    "themes": [
+      "memory",
+      "identity",
+      "history",
+      "loss",
+      "nostalgia",
+      "belonging",
+      "secrets"
+    ],
+    "mood": [
+      "melancholic",
+      "mysterious",
+      "dreamy",
+      "atmospheric"
+    ],
+    "style": [
+      "minimalist",
+      "non_linear",
+      "poetic"
+    ],
     "pacing": "slow",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -507,10 +1026,31 @@
     "original_language": "fr",
     "author_nationality": "french",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "memoir", "historical_fiction"],
-    "themes": ["memory", "history", "identity", "loss", "war", "silence", "belonging"],
-    "mood": ["melancholic", "atmospheric", "contemplative", "haunting"],
-    "style": ["minimalist", "lyrical", "accessible"],
+    "genres": [
+      "literary_fiction",
+      "memoir",
+      "historical_fiction"
+    ],
+    "themes": [
+      "memory",
+      "history",
+      "identity",
+      "loss",
+      "war",
+      "silence",
+      "belonging"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric",
+      "contemplative",
+      "haunting"
+    ],
+    "style": [
+      "minimalist",
+      "lyrical",
+      "accessible"
+    ],
     "pacing": "slow",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -520,17 +1060,37 @@
     "series": "standalone"
   },
   {
-    "id": "i-beati-anni-del-castigo",
+    "id": "leleganza-del-riccio",
     "title": "L'eleganza del riccio",
     "author": "Muriel Barbery",
     "year": 2006,
     "original_language": "fr",
     "author_nationality": "french",
     "historical_period": "contemporary",
-    "genres": ["literary_fiction", "contemporary_fiction"],
-    "themes": ["class", "beauty", "art", "loneliness", "identity", "philosophy", "friendship"],
-    "mood": ["warm", "sardonic", "contemplative", "bittersweet"],
-    "style": ["accessible", "dialogue_driven", "ironic"],
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "class",
+      "beauty",
+      "art",
+      "loneliness",
+      "identity",
+      "philosophy",
+      "friendship"
+    ],
+    "mood": [
+      "warm",
+      "sardonic",
+      "contemplative",
+      "bittersweet"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "ironic"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "multiple_pov",
@@ -547,10 +1107,30 @@
     "original_language": "no",
     "author_nationality": "scandinavian",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "philosophy", "young_adult"],
-    "themes": ["philosophy", "identity", "knowledge", "existence", "wisdom", "coming_of_age"],
-    "mood": ["playful", "contemplative", "mysterious", "warm"],
-    "style": ["accessible", "dialogue_driven", "non_linear"],
+    "genres": [
+      "literary_fiction",
+      "philosophy",
+      "young_adult"
+    ],
+    "themes": [
+      "philosophy",
+      "identity",
+      "knowledge",
+      "existence",
+      "wisdom",
+      "coming_of_age"
+    ],
+    "mood": [
+      "playful",
+      "contemplative",
+      "mysterious",
+      "warm"
+    ],
+    "style": [
+      "accessible",
+      "dialogue_driven",
+      "non_linear"
+    ],
     "pacing": "medium",
     "length": "long",
     "narrative_perspective": "third_person_limited",
@@ -567,10 +1147,31 @@
     "original_language": "pt",
     "author_nationality": "latin_american",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "adventure", "philosophy"],
-    "themes": ["dreams", "fate", "wisdom", "faith", "self_discovery", "journey", "courage"],
-    "mood": ["hopeful", "lyrical", "warm", "dreamy"],
-    "style": ["accessible", "poetic", "linear"],
+    "genres": [
+      "literary_fiction",
+      "adventure",
+      "philosophy"
+    ],
+    "themes": [
+      "dreams",
+      "fate",
+      "wisdom",
+      "faith",
+      "self_discovery",
+      "journey",
+      "courage"
+    ],
+    "mood": [
+      "hopeful",
+      "lyrical",
+      "warm",
+      "dreamy"
+    ],
+    "style": [
+      "accessible",
+      "poetic",
+      "linear"
+    ],
     "pacing": "medium",
     "length": "short",
     "narrative_perspective": "third_person_omniscient",
@@ -587,10 +1188,31 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "political"],
-    "themes": ["power", "corruption", "identity", "politics", "class", "betrayal", "oppression"],
-    "mood": ["dark", "intense", "atmospheric", "claustrophobic"],
-    "style": ["non_linear", "fragmented", "dialogue_driven", "maximalist"],
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "power",
+      "corruption",
+      "identity",
+      "politics",
+      "class",
+      "betrayal",
+      "oppression"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "atmospheric",
+      "claustrophobic"
+    ],
+    "style": [
+      "non_linear",
+      "fragmented",
+      "dialogue_driven",
+      "maximalist"
+    ],
     "pacing": "slow",
     "length": "long",
     "narrative_perspective": "multiple_pov",
@@ -607,10 +1229,29 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "historical_fiction"],
-    "themes": ["violence", "power", "coming_of_age", "identity", "class", "corruption", "honor"],
-    "mood": ["dark", "intense", "atmospheric"],
-    "style": ["non_linear", "fragmented", "accessible"],
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "violence",
+      "power",
+      "coming_of_age",
+      "identity",
+      "class",
+      "corruption",
+      "honor"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "atmospheric"
+    ],
+    "style": [
+      "non_linear",
+      "fragmented",
+      "accessible"
+    ],
     "pacing": "medium",
     "length": "long",
     "narrative_perspective": "multiple_pov",
@@ -627,10 +1268,31 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "political", "magical_realism"],
-    "themes": ["power", "oppression", "fear", "corruption", "identity", "violence", "politics"],
-    "mood": ["dark", "eerie", "intense", "claustrophobic"],
-    "style": ["experimental", "descriptive", "poetic"],
+    "genres": [
+      "literary_fiction",
+      "political",
+      "magical_realism"
+    ],
+    "themes": [
+      "power",
+      "oppression",
+      "fear",
+      "corruption",
+      "identity",
+      "violence",
+      "politics"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "intense",
+      "claustrophobic"
+    ],
+    "style": [
+      "experimental",
+      "descriptive",
+      "poetic"
+    ],
     "pacing": "slow",
     "length": "medium",
     "narrative_perspective": "third_person_omniscient",
@@ -640,17 +1302,39 @@
     "series": "standalone"
   },
   {
-    "id": "el-llano-en-llamas",
+    "id": "il-llano-in-fiamme",
     "title": "Il llano in fiamme",
     "author": "Juan Rulfo",
     "year": 1953,
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["short_stories", "literary_fiction", "magical_realism"],
-    "themes": ["poverty", "violence", "death", "fate", "community", "war", "loneliness", "identity"],
-    "mood": ["bleak", "dark", "atmospheric", "lyrical"],
-    "style": ["minimalist", "poetic", "accessible"],
+    "genres": [
+      "short_stories",
+      "literary_fiction",
+      "magical_realism"
+    ],
+    "themes": [
+      "poverty",
+      "violence",
+      "death",
+      "fate",
+      "community",
+      "war",
+      "loneliness",
+      "identity"
+    ],
+    "mood": [
+      "bleak",
+      "dark",
+      "atmospheric",
+      "lyrical"
+    ],
+    "style": [
+      "minimalist",
+      "poetic",
+      "accessible"
+    ],
     "pacing": "slow",
     "length": "short",
     "narrative_perspective": "multiple_pov",
@@ -667,10 +1351,32 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "magical_realism", "classic"],
-    "themes": ["death", "power", "memory", "family", "fate", "loneliness", "myth"],
-    "mood": ["dark", "eerie", "atmospheric", "lyrical"],
-    "style": ["fragmented", "non_linear", "minimalist", "poetic"],
+    "genres": [
+      "literary_fiction",
+      "magical_realism",
+      "classic"
+    ],
+    "themes": [
+      "death",
+      "power",
+      "memory",
+      "family",
+      "fate",
+      "loneliness",
+      "myth"
+    ],
+    "mood": [
+      "dark",
+      "eerie",
+      "atmospheric",
+      "lyrical"
+    ],
+    "style": [
+      "fragmented",
+      "non_linear",
+      "minimalist",
+      "poetic"
+    ],
     "pacing": "slow",
     "length": "short",
     "narrative_perspective": "multiple_pov",
@@ -687,10 +1393,31 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "late_20th_century",
-    "genres": ["magical_realism", "romance", "literary_fiction"],
-    "themes": ["love", "family", "tradition", "desire", "freedom", "identity", "feminism"],
-    "mood": ["romantic", "warm", "lyrical", "whimsical"],
-    "style": ["accessible", "poetic", "non_linear"],
+    "genres": [
+      "magical_realism",
+      "romance",
+      "literary_fiction"
+    ],
+    "themes": [
+      "love",
+      "family",
+      "tradition",
+      "desire",
+      "freedom",
+      "identity",
+      "feminism"
+    ],
+    "mood": [
+      "romantic",
+      "warm",
+      "lyrical",
+      "whimsical"
+    ],
+    "style": [
+      "accessible",
+      "poetic",
+      "non_linear"
+    ],
     "pacing": "medium",
     "length": "medium",
     "narrative_perspective": "third_person_omniscient",
@@ -707,10 +1434,31 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "late_20th_century",
-    "genres": ["magical_realism", "historical_fiction", "literary_fiction"],
-    "themes": ["family", "politics", "feminism", "history", "love", "memory", "power"],
-    "mood": ["epic", "lyrical", "intense", "atmospheric"],
-    "style": ["maximalist", "descriptive", "non_linear"],
+    "genres": [
+      "magical_realism",
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "politics",
+      "feminism",
+      "history",
+      "love",
+      "memory",
+      "power"
+    ],
+    "mood": [
+      "epic",
+      "lyrical",
+      "intense",
+      "atmospheric"
+    ],
+    "style": [
+      "maximalist",
+      "descriptive",
+      "non_linear"
+    ],
     "pacing": "medium",
     "length": "long",
     "narrative_perspective": "multiple_pov",
@@ -720,17 +1468,37 @@
     "series": "standalone"
   },
   {
-    "id": "il-general-nel-suo-labirinto",
+    "id": "il-generale-nel-suo-labirinto",
     "title": "Il generale nel suo labirinto",
     "author": "Gabriel García Márquez",
     "year": 1989,
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "late_20th_century",
-    "genres": ["historical_fiction", "literary_fiction"],
-    "themes": ["power", "decline", "aging", "history", "death", "solitude", "legacy"],
-    "mood": ["melancholic", "epic", "contemplative", "atmospheric"],
-    "style": ["descriptive", "lyrical", "accessible"],
+    "genres": [
+      "historical_fiction",
+      "literary_fiction"
+    ],
+    "themes": [
+      "power",
+      "decline",
+      "aging",
+      "history",
+      "death",
+      "solitude",
+      "legacy"
+    ],
+    "mood": [
+      "melancholic",
+      "epic",
+      "contemplative",
+      "atmospheric"
+    ],
+    "style": [
+      "descriptive",
+      "lyrical",
+      "accessible"
+    ],
     "pacing": "slow",
     "length": "medium",
     "narrative_perspective": "third_person_omniscient",
@@ -747,10 +1515,30 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "romance"],
-    "themes": ["love", "time", "aging", "obsession", "memory", "desire", "mortality"],
-    "mood": ["romantic", "lyrical", "bittersweet", "melancholic"],
-    "style": ["descriptive", "poetic", "accessible"],
+    "genres": [
+      "literary_fiction",
+      "romance"
+    ],
+    "themes": [
+      "love",
+      "time",
+      "aging",
+      "obsession",
+      "memory",
+      "desire",
+      "mortality"
+    ],
+    "mood": [
+      "romantic",
+      "lyrical",
+      "bittersweet",
+      "melancholic"
+    ],
+    "style": [
+      "descriptive",
+      "poetic",
+      "accessible"
+    ],
     "pacing": "slow",
     "length": "medium",
     "narrative_perspective": "third_person_omniscient",
@@ -760,17 +1548,36 @@
     "series": "standalone"
   },
   {
-    "id": "il-tunnel-sabato",
+    "id": "il-tunnel",
     "title": "Il tunnel",
     "author": "Ernesto Sabato",
     "year": 1948,
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["literary_fiction", "mystery"],
-    "themes": ["obsession", "loneliness", "love", "madness", "identity", "solitude"],
-    "mood": ["dark", "intense", "claustrophobic", "unsettling"],
-    "style": ["psychological", "accessible", "minimalist"],
+    "genres": [
+      "literary_fiction",
+      "mystery"
+    ],
+    "themes": [
+      "obsession",
+      "loneliness",
+      "love",
+      "madness",
+      "identity",
+      "solitude"
+    ],
+    "mood": [
+      "dark",
+      "intense",
+      "claustrophobic",
+      "unsettling"
+    ],
+    "style": [
+      "psychological",
+      "accessible",
+      "minimalist"
+    ],
     "pacing": "fast",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -780,17 +1587,40 @@
     "series": "standalone"
   },
   {
-    "id": "ficciones",
+    "id": "finzioni",
     "title": "Finzioni",
     "author": "Jorge Luis Borges",
     "year": 1944,
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["short_stories", "literary_fiction", "fantasy", "classic"],
-    "themes": ["reality", "knowledge", "time", "identity", "language", "infinity", "fate", "dreams"],
-    "mood": ["mysterious", "playful", "contemplative", "dreamy"],
-    "style": ["erudite", "experimental", "ironic"],
+    "genres": [
+      "short_stories",
+      "literary_fiction",
+      "fantasy",
+      "classic"
+    ],
+    "themes": [
+      "reality",
+      "knowledge",
+      "time",
+      "identity",
+      "language",
+      "infinity",
+      "fate",
+      "dreams"
+    ],
+    "mood": [
+      "mysterious",
+      "playful",
+      "contemplative",
+      "dreamy"
+    ],
+    "style": [
+      "erudite",
+      "experimental",
+      "ironic"
+    ],
     "pacing": "medium",
     "length": "short",
     "narrative_perspective": "multiple_pov",
@@ -807,10 +1637,32 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "mid_20th_century",
-    "genres": ["short_stories", "literary_fiction", "fantasy", "classic"],
-    "themes": ["infinity", "memory", "love", "knowledge", "reality", "time", "identity"],
-    "mood": ["mysterious", "contemplative", "lyrical", "dreamy"],
-    "style": ["erudite", "accessible", "ironic"],
+    "genres": [
+      "short_stories",
+      "literary_fiction",
+      "fantasy",
+      "classic"
+    ],
+    "themes": [
+      "infinity",
+      "memory",
+      "love",
+      "knowledge",
+      "reality",
+      "time",
+      "identity"
+    ],
+    "mood": [
+      "mysterious",
+      "contemplative",
+      "lyrical",
+      "dreamy"
+    ],
+    "style": [
+      "erudite",
+      "accessible",
+      "ironic"
+    ],
     "pacing": "medium",
     "length": "short",
     "narrative_perspective": "first_person",
@@ -827,10 +1679,31 @@
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "late_20th_century",
-    "genres": ["literary_fiction", "adventure"],
-    "themes": ["art", "youth", "identity", "poetry", "freedom", "loss", "friendship", "self_discovery"],
-    "mood": ["intense", "nostalgic", "lyrical", "sardonic"],
-    "style": ["fragmented", "non_linear", "dialogue_driven"],
+    "genres": [
+      "literary_fiction",
+      "adventure"
+    ],
+    "themes": [
+      "art",
+      "youth",
+      "identity",
+      "poetry",
+      "freedom",
+      "loss",
+      "friendship",
+      "self_discovery"
+    ],
+    "mood": [
+      "intense",
+      "nostalgic",
+      "lyrical",
+      "sardonic"
+    ],
+    "style": [
+      "fragmented",
+      "non_linear",
+      "dialogue_driven"
+    ],
     "pacing": "medium",
     "length": "long",
     "narrative_perspective": "multiple_pov",
@@ -840,17 +1713,40 @@
     "series": "standalone"
   },
   {
-    "id": "2666-bolano",
+    "id": "2666",
     "title": "2666",
     "author": "Roberto Bolaño",
     "year": 2004,
     "original_language": "es",
     "author_nationality": "latin_american",
     "historical_period": "contemporary",
-    "genres": ["literary_fiction", "crime", "mystery"],
-    "themes": ["evil", "violence", "justice", "art", "identity", "history", "war", "crime"],
-    "mood": ["dark", "epic", "bleak", "mysterious"],
-    "style": ["maximalist", "fragmented", "non_linear", "experimental"],
+    "genres": [
+      "literary_fiction",
+      "crime",
+      "mystery"
+    ],
+    "themes": [
+      "evil",
+      "violence",
+      "justice",
+      "art",
+      "identity",
+      "history",
+      "war",
+      "crime"
+    ],
+    "mood": [
+      "dark",
+      "epic",
+      "bleak",
+      "mysterious"
+    ],
+    "style": [
+      "maximalist",
+      "fragmented",
+      "non_linear",
+      "experimental"
+    ],
     "pacing": "slow",
     "length": "long",
     "narrative_perspective": "multiple_pov",

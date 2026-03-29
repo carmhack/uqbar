@@ -1,6 +1,6 @@
 [
   {
-    "id": "ince-memed",
+    "id": "memed-il-falco",
     "title": "Memed il falco",
     "author": "Yaşar Kemal",
     "year": 1955,
@@ -41,7 +41,7 @@
     "series": "series"
   },
   {
-    "id": "il-castello-bianco-pamuk",
+    "id": "il-castello-bianco",
     "title": "Il castello bianco",
     "author": "Orhan Pamuk",
     "year": 1985,
@@ -81,7 +81,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-vita-nuova-pamuk",
+    "id": "la-vita-nuova",
     "title": "La vita nuova",
     "author": "Orhan Pamuk",
     "year": 1994,
@@ -121,7 +121,7 @@
     "series": "standalone"
   },
   {
-    "id": "az-atya",
+    "id": "i-padri",
     "title": "I padri",
     "author": "Sándor Márai",
     "year": 1927,
@@ -161,7 +161,7 @@
     "series": "standalone"
   },
   {
-    "id": "embers-marai",
+    "id": "le-braci",
     "title": "Le braci",
     "author": "Sándor Márai",
     "year": 1942,
@@ -239,7 +239,7 @@
     "series": "standalone"
   },
   {
-    "id": "kultura-bol-ugresic",
+    "id": "il-museo-della-resa-incondizionata",
     "title": "Il museo della resa incondizionata",
     "author": "Dubravka Ugrešić",
     "year": 1996,
@@ -279,7 +279,7 @@
     "series": "standalone"
   },
   {
-    "id": "holzfallen-bernhard",
+    "id": "taglio-del-bosco",
     "title": "Taglio del bosco",
     "author": "Thomas Bernhard",
     "year": 1984,
@@ -319,7 +319,7 @@
     "series": "standalone"
   },
   {
-    "id": "beton-bernhard",
+    "id": "cemento",
     "title": "Cemento",
     "author": "Thomas Bernhard",
     "year": 1982,
@@ -358,7 +358,7 @@
     "series": "standalone"
   },
   {
-    "id": "der-geher-bernhard",
+    "id": "il-camminatore",
     "title": "Il camminatore",
     "author": "Thomas Bernhard",
     "year": 1971,
@@ -397,7 +397,7 @@
     "series": "standalone"
   },
   {
-    "id": "levantado-do-chao",
+    "id": "alzati-dalla-terra",
     "title": "Alzati dalla terra",
     "author": "José Saramago",
     "year": 1980,
@@ -438,7 +438,7 @@
     "series": "standalone"
   },
   {
-    "id": "o-ano-da-morte-de-ricardo",
+    "id": "lanno-della-morte-di-ricardo-reis",
     "title": "L'anno della morte di Ricardo Reis",
     "author": "José Saramago",
     "year": 1984,
@@ -478,7 +478,7 @@
     "series": "standalone"
   },
   {
-    "id": "baltazar-e-blimunda",
+    "id": "baldassarre-e-blimunda",
     "title": "Baldassarre e Blimunda",
     "author": "José Saramago",
     "year": 1982,
@@ -519,7 +519,7 @@
     "series": "standalone"
   },
   {
-    "id": "jo-nesbo-il-pipistrello",
+    "id": "il-pipistrello",
     "title": "Il pipistrello",
     "author": "Jo Nesbø",
     "year": 1997,
@@ -560,7 +560,7 @@
     "series": "series"
   },
   {
-    "id": "larsson-uomini-che-odiano",
+    "id": "uomini-che-odiano-le-donne",
     "title": "Uomini che odiano le donne",
     "author": "Stieg Larsson",
     "year": 2005,
@@ -601,7 +601,7 @@
     "series": "series"
   },
   {
-    "id": "per-olov-enquist-il-medico",
+    "id": "il-medico-di-corte",
     "title": "Il medico di corte",
     "author": "Per Olov Enquist",
     "year": 1999,
@@ -641,7 +641,7 @@
     "series": "standalone"
   },
   {
-    "id": "tove-jansson-oneri-e-onori",
+    "id": "oneri-e-onori",
     "title": "Oneri e onori",
     "author": "Tove Jansson",
     "year": 1968,
@@ -681,7 +681,7 @@
     "series": "standalone"
   },
   {
-    "id": "kertesz-kaddish",
+    "id": "kaddish-per-il-bambino-non-nato",
     "title": "Kaddish per il bambino non nato",
     "author": "Imre Kertész",
     "year": 1990,
@@ -721,7 +721,7 @@
     "series": "standalone"
   },
   {
-    "id": "transit-anna-seghers",
+    "id": "transit",
     "title": "Transit",
     "author": "Anna Seghers",
     "year": 1944,
@@ -762,7 +762,7 @@
     "series": "standalone"
   },
   {
-    "id": "butor-emploi-du-temps",
+    "id": "limpiego-del-tempo",
     "title": "L'impiego del tempo",
     "author": "Michel Butor",
     "year": 1956,
@@ -803,7 +803,7 @@
     "series": "standalone"
   },
   {
-    "id": "delibes-el-camino",
+    "id": "il-sentiero",
     "title": "Il sentiero",
     "author": "Miguel Delibes",
     "year": 1950,
@@ -843,7 +843,7 @@
     "series": "standalone"
   },
   {
-    "id": "landolfi-la-pietra-lunare",
+    "id": "la-pietra-lunare",
     "title": "La pietra lunare",
     "author": "Tommaso Landolfi",
     "year": 1939,
@@ -883,7 +883,7 @@
     "series": "standalone"
   },
   {
-    "id": "blixen-sette-storie-gotiche",
+    "id": "sette-storie-gotiche",
     "title": "Sette storie gotiche",
     "author": "Karen Blixen",
     "year": 1934,
@@ -1125,7 +1125,7 @@
     "series": "standalone"
   },
   {
-    "id": "terra-benni",
+    "id": "terra",
     "title": "Terra!",
     "author": "Stefano Benni",
     "year": 1983,
@@ -1245,7 +1245,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-chimera-vassalli",
+    "id": "la-chimera",
     "title": "La chimera",
     "author": "Sebastiano Vassalli",
     "year": 1990,
@@ -1569,7 +1569,7 @@
     "series": "standalone"
   },
   {
-    "id": "requiem-tabucchi",
+    "id": "requiem",
     "title": "Requiem",
     "author": "Antonio Tabucchi",
     "year": 1991,

@@ -1,8 +1,8 @@
 {
-  "total": 867,
+  "total": 928,
   "ids": [
     "il-nome-della-rosa",
-    "cent-anni-di-solitudine",
+    "centanni-di-solitudine",
     "1984",
     "delitto-e-castigo",
     "orgoglio-e-pregiudizio",
@@ -13,7 +13,7 @@
     "il-grande-gatsby",
     "lolita",
     "le-correzioni",
-    "beloved",
+    "amata",
     "la-strada",
     "i-fratelli-karamazov",
     "se-questo-e-un-uomo",
@@ -34,11 +34,11 @@
     "frankenstein",
     "il-giovane-holden",
     "il-signore-delle-mosche",
-    "in-cold-blood",
+    "a-sangue-freddo",
     "i-buddenbrook",
     "il-gattopardo",
-    "nausea",
-    "cento-anni-vedova",
+    "la-nausea",
+    "la-vedova-inconsolabile",
     "lamica-geniale",
     "guerra-e-pace",
     "il-vecchio-e-il-mare",
@@ -50,7 +50,7 @@
     "donna-in-guerra",
     "il-mondo-nuovo",
     "il-fu-mattia-pascal",
-    "uno-nessuno-centomila",
+    "uno-nessuno-e-centomila",
     "fontamara",
     "il-visconte-dimezzato",
     "il-cavaliere-inesistente",
@@ -67,7 +67,7 @@
     "i-vicere",
     "malombra",
     "le-mie-prigioni",
-    "verga-i-malavoglia",
+    "i-malavoglia",
     "middlemarch",
     "jane-eyre",
     "cime-tempestose",
@@ -78,39 +78,39 @@
     "il-richiamo-della-foresta",
     "gente-di-dublino",
     "al-faro",
-    "mrs-dalloway",
+    "la-signora-dalloway",
     "stoner",
     "pastorale-americana",
     "il-buio-oltre-la-siepe",
     "ragione-e-sentimento",
     "lavventura-di-un-povero-cristiano",
     "american-psycho",
-    "white-noise",
+    "rumore-bianco",
     "infinite-jest",
     "il-simposio",
     "la-fattoria-degli-animali",
-    "il-vecchio-e-il-bambino",
+    "ne-parliamo-a-gennaio",
     "il-giocatore",
     "padri-e-figli",
-    "dottor-zivago",
+    "il-dottor-zivago",
     "arcipelago-gulag",
     "le-anime-morte",
     "il-conte-di-montecristo",
     "i-tre-moschettieri",
     "madame-bovary",
     "alla-ricerca-del-tempo-perduto",
-    "l-educazione-sentimentale",
+    "leducazione-sentimentale",
     "germinal",
-    "l-assommoir",
-    "le-rouge-et-le-noir",
+    "lassommoir",
+    "il-rosso-e-il-nero",
     "candido",
     "il-diavolo-e-il-buon-dio",
-    "l-insostenibile-leggerezza-dellessere",
-    "il-libro-della-risata-e-dellobliolosso",
+    "linsostenibile-leggerezza-dellessere",
+    "il-libro-della-risata-e-delloblio",
     "il-castello",
     "la-metamorfosi",
     "il-tamburo-di-latta",
-    "berliner-alexanderplatz",
+    "berlino-alexanderplatz",
     "narciso-e-boccadoro",
     "il-lupo-della-steppa",
     "siddharta",
@@ -122,16 +122,16 @@
     "il-suono-e-la-furia",
     "mentre-agonizzavo",
     "il-mio-nome-e-rosso",
-    "neve-pamuk",
-    "istanbul-pamuk",
-    "il-dio-delle-piccole-cose",
+    "neve",
+    "istanbul",
+    "il-dio-delle-piccole-cose-roy",
     "i-figli-della-mezzanotte",
     "sottomissione",
     "le-particelle-elementari",
     "il-cacciatore-di-aquiloni",
     "mille-splendidi-soli",
     "il-profumo",
-    "catcher-in-the-rye-jp",
+    "la-bambina-che-salvava-i-libri",
     "sputnik-sweetheart",
     "norwegian-wood",
     "kafka-sulla-spiaggia",
@@ -139,11 +139,11 @@
     "kokoro",
     "il-paese-delle-nevi",
     "il-suono-del-monte",
-    "storia-di-genji",
+    "la-storia-di-genji",
     "la-fine-del-mondo-e-il-paese-delle-meraviglie",
     "la-vegetariana",
     "atti-umani",
-    "lezione-di-piano",
+    "la-lezione-di-piano",
     "vita-e-destino",
     "la-tregua-levi",
     "il-sistema-periodico",
@@ -151,166 +151,166 @@
     "notturno-indiano",
     "gli-anelli-di-saturno",
     "austerlitz",
-    "i-diari-di-adamo-ed-eva",
+    "gita-al-faro",
     "le-radici-del-cielo",
-    "la-promessa-durrenmatt",
-    "i-giudici-e-i-loro-boia",
-    "il-tamburo-nel-buio",
+    "la-promessa",
+    "il-giudice-e-il-suo-boia",
+    "il-buio-fuori",
     "meridiano-di-sangue",
     "non-e-un-paese-per-vecchi",
-    "il-buio-e-il-miele",
-    "their-eyes-were-watching-god",
+    "il-colore-viola",
+    "i-loro-occhi-guardavano-dio",
     "ragazzo-negro",
     "la-strada-per-wigan-pier",
     "senza-destino",
-    "il-pianista-szpilman",
+    "il-pianista",
     "il-bambino-con-il-pigiama-a-righe",
     "il-libro-del-riso-e-delloblio",
     "dora-bruder",
-    "i-beati-anni-del-castigo",
+    "leleganza-del-riccio",
     "il-mondo-di-sofia",
     "lalchimista",
     "conversazione-nella-cattedrale",
     "la-citta-e-i-cani",
     "il-signor-presidente",
-    "el-llano-en-llamas",
+    "il-llano-in-fiamme",
     "pedro-paramo",
     "come-lacqua-per-il-cioccolato",
     "la-casa-degli-spiriti",
-    "il-general-nel-suo-labirinto",
+    "il-generale-nel-suo-labirinto",
     "lamore-ai-tempi-del-colera",
-    "il-tunnel-sabato",
-    "ficciones",
+    "il-tunnel",
+    "finzioni",
     "laleph",
     "i-detective-selvaggi",
-    "2666-bolano",
-    "il-cappotto-gogol",
+    "2666",
+    "il-cappotto",
     "una-storia-semplice",
     "morte-a-venezia",
     "le-onde",
     "la-stanza-di-jacob",
     "viaggio-al-termine-della-notte",
     "aspettando-godot",
-    "molloy-beckett",
-    "tristan-shandy",
-    "tom-jones-fielding",
+    "molloy",
+    "la-vita-e-le-opinioni-di-tristram-shandy",
+    "tom-jones",
     "moll-flanders",
     "robinson-crusoe",
     "i-viaggi-di-gulliver",
-    "ritratto-di-signora-james",
-    "giro-di-vite",
-    "l-isola-del-tesoro",
-    "lo-strano-caso-jekyll",
+    "ritratto-di-signora",
+    "il-giro-di-vite",
+    "lisola-del-tesoro",
+    "lo-strano-caso-del-dottor-jekyll-e-del-signor-hyde",
     "il-richiamo-di-cthulhu",
-    "dracula-stoker",
+    "dracula",
     "il-mulino-sulla-floss",
-    "tess-dei-durberville",
+    "tess-dei-durbervilles",
     "via-col-vento",
-    "lotta-e-pace-di-kertesz",
+    "il-cercatore-di-tracce",
     "cats-eye",
     "il-racconto-dellancella",
     "denti-bianchi",
-    "espiazione-mcewan",
-    "sabato-mcewan",
-    "mai-lasciarmi-andare",
+    "espiazione",
+    "sabato",
+    "non-lasciarmi",
     "quel-che-resta-del-giorno",
     "amsterdam",
     "palazzo-yacoubian",
     "le-mille-e-una-notte",
     "rosshalde",
     "gargantua-e-pantagruele",
-    "don-chisciotte",
+    "don-chisciotte-della-mancia",
     "la-celestina",
     "lazarillo-de-tormes",
-    "faust-goethe",
+    "faust",
     "i-dolori-del-giovane-werther",
-    "la-saga-dei-vichinghi",
-    "hunger-hamsun",
-    "pan-hamsun",
-    "miss-julie-strindberg",
-    "la-camera-rossa-strindberg",
+    "la-saga-di-njall",
+    "fame",
+    "pan",
+    "la-signorina-julie",
+    "la-camera-rossa",
     "la-storia-di-gosta-berlings",
     "kristin-lavransdatter",
     "luomo-senza-qualita",
-    "radetzky-marsch",
-    "il-sigillo-di-giobbe-roth",
+    "la-marcia-di-radetzky",
+    "giobbe",
     "le-tribulazioni-del-giovane-torless",
     "sotto-la-ruota",
     "il-gabbiano-jonathan-livingston",
     "il-cuore-e-un-cacciatore-solitario",
     "riflessi-in-un-occhio-dorato",
-    "paura-e-tremore",
-    "gli-spettri-ibsen",
+    "timore-e-tremore",
+    "gli-spettri",
     "peer-gynt",
     "il-cuore-di-tenebra",
     "lord-jim",
     "nostromo",
     "il-crollo",
-    "le-frecce-di-dio-achebe",
-    "un-grano-di-grano",
-    "il-pianto-e-la-risata",
+    "le-frecce-di-dio",
+    "un-grano-di-frumento",
+    "il-dio-degli-insetti-striduli",
     "il-conservatore",
-    "disgrace-coetzee",
-    "foe-coetzee",
+    "vergogna",
+    "foe",
     "agosto-di-fuoco",
     "le-rane",
-    "sogno-del-padiglione-rosso",
+    "il-sogno-della-camera-rossa",
     "grida",
-    "notti-al-cairo-mahfouz",
-    "il-vicolo-del-mortaio-mahfouz",
+    "la-trilogia-del-cairo-tra-i-due-palazzi",
+    "vicolo-del-mortaio",
     "le-avventure-di-augie-march",
-    "herzogbellow",
+    "herzog",
     "il-dono",
-    "gli-indemoniati",
+    "i-demoni",
     "nebbia",
-    "il-libro-dell-inquietudine",
+    "il-libro-dellinquietudine",
     "il-marinaio",
     "la-signorina",
     "il-ponte-sulla-drina",
     "max-havelaar",
-    "il-rituale-nooteboom",
-    "le-botteghe-cannella",
+    "il-rituale",
+    "le-botteghe-color-cannella",
     "ferdydurke",
-    "cosmo-gombrowicz",
+    "cosmo",
     "la-mente-prigioniera",
-    "ho-servito-il-re",
-    "treni-sorvegliati",
-    "rur-capek",
+    "ho-servito-il-re-dinghilterra",
+    "treni-strettamente-sorvegliati",
+    "r-u-r",
     "la-guerra-delle-salamandre",
-    "il-libro-estate-jansson",
-    "il-palazzo-ghiaccio",
-    "voss-white",
+    "il-libro-dellestate",
+    "il-palazzo-di-ghiaccio",
+    "voss",
     "oscar-e-lucinda",
     "cloudstreet",
     "zorba-il-greco",
-    "ultima-tentazione-kazantzakis",
+    "lultima-tentazione",
     "passaggio-in-india",
     "camera-con-vista",
     "lamante-di-lady-chatterley",
     "figli-e-amanti",
-    "stiller-frisch",
+    "stiller",
     "homo-faber",
     "stupore-e-tremori",
-    "eta-dellinnocenza",
+    "leta-dellinnocenza",
     "la-casa-della-gioia",
     "sister-carrie",
-    "babbitt-lewis",
+    "babbitt",
     "corri-coniglio",
     "manhattan-transfer",
     "la-ferrovia-sotterranea",
     "la-stanza-di-giovanni",
     "uomo-invisibile",
-    "oscar-wao",
+    "la-breve-e-favolosa-vita-di-oscar-wao",
     "i-sette-pazzi",
     "io-il-supremo",
-    "la-passione-secondo-gh",
-    "lora-della-stella-lispector",
+    "la-passione-secondo-g-h",
+    "lora-della-stella",
     "terra-sonnambula",
-    "la-strada-affamata-okri",
-    "i-ricordi-del-futuro-garro",
-    "sinfonia-pastorale",
-    "limmoralista-gide",
-    "i-vagabondi-tokarczuk",
+    "la-strada-affamata",
+    "i-ricordi-del-futuro",
+    "la-sinfonia-pastorale",
+    "limmoralista",
+    "i-vagabondi",
     "lamico-ritrovato",
     "confessione-di-una-maschera",
     "il-padiglione-doro",
@@ -319,79 +319,79 @@
     "lo-squalificato",
     "la-civetta-cieca",
     "piangi-amato-paese",
-    "la-pianista-jelinek",
-    "correzione-bernhard",
+    "la-pianista",
+    "correzione",
     "langoscia-del-portiere",
-    "malina-bachmann",
+    "malina",
     "lettera-da-una-sconosciuta",
     "il-mondo-di-ieri",
     "opinioni-di-un-clown",
     "la-morte-di-artemio-cruz",
     "il-bacio-della-donna-ragno",
     "losceno-uccello-della-notte",
-    "gabriella-garofano-cannella",
-    "cecita-saramago",
+    "gabriella-garofano-e-cannella",
+    "cecita",
     "il-memoriale-del-convento",
-    "le-vite-delle-donne-munro",
-    "fuga-munro",
+    "le-vite-delle-donne",
+    "fuga",
     "il-paziente-inglese",
     "il-placido-don",
-    "kotlovan-platonov",
+    "il-pozzo",
     "vicolo-dei-tigli",
-    "il-duello-cechov",
+    "il-duello",
     "gora",
     "la-casa-e-il-mondo",
     "un-uomo-adatto",
     "le-linee-dombra",
-    "colette-la-vagabonda",
-    "il-sole-delle-indipendenze",
+    "la-vagabonda",
+    "i-soli-delle-indipendenze",
     "una-cosi-lunga-lettera",
-    "il-profeta-gibran",
+    "il-profeta",
     "la-principessa-di-cleves",
     "il-grande-meaulnes",
-    "leon-lafricano",
-    "pinocchio-collodi",
+    "leone-lafricano",
+    "le-avventure-di-pinocchio",
     "sotto-il-vulcano",
     "il-mare-il-mare",
-    "my-antonia-cather",
+    "my-antonia",
     "manon-lescaut",
     "il-diavolo-in-corpo",
     "un-anno-sullaltipiano",
     "i-giorni-di-birmingham",
-    "il-tamburo-di-sangre",
+    "il-sangue-meridiano",
     "racconti-dellimpossibile",
-    "the-awakening-chopin",
+    "il-risveglio",
     "ethan-frome",
-    "la-monaca-diderot",
-    "adolphe-constant",
+    "la-monaca",
+    "adolphe",
     "eugenie-grandet",
-    "papà-goriot",
+    "papa-goriot",
     "illusioni-perdute",
-    "la-chartreuse-de-parme",
-    "les-liaisons-dangereuses",
-    "paul-et-virginie",
-    "le-confessioni-rousseau",
-    "nana-zola",
-    "bel-ami-maupassant",
+    "la-certosa-di-parma",
+    "le-relazioni-pericolose",
+    "paul-e-virginia",
+    "le-confessioni",
+    "nana",
+    "bel-ami",
     "canne-al-vento",
     "elias-portolu",
-    "il-podere-tozzi",
-    "con-gli-occhi-chiusi-tozzi",
+    "il-podere",
+    "con-gli-occhi-chiusi",
     "le-confessioni-di-un-italiano",
     "la-coscienza-di-un-uomo",
     "il-giardino-dei-ciliegi",
     "zio-vanja",
     "oblomov",
     "un-eroe-del-nostro-tempo",
-    "resurrezione-tolstoi",
+    "resurrezione",
     "il-mastino-dei-baskerville",
-    "il-lungo-addio-chandler",
+    "il-lungo-addio",
     "il-falcone-maltese",
-    "i-dieci-piccoli-indiani",
+    "dieci-piccoli-indiani",
     "il-grande-sonno",
-    "rebecca-du-maurier",
+    "rebecca",
     "linquilina-di-wildfell-hall",
-    "nord-e-sud-gaskell",
+    "nord-e-sud",
     "barry-lyndon",
     "silas-marner",
     "daniel-deronda",
@@ -399,154 +399,154 @@
     "lidiota",
     "piccole-donne",
     "io-speriamo-che-me-la-cavo",
-    "acque-della-memoria-de-luca",
+    "acque-in-bocca",
     "montedidio",
-    "otto-montagne",
+    "le-otto-montagne",
     "senza-mai-arrivare-in-cima",
-    "io-non-ho-paura-ammaniti",
-    "come-dio-comanda-ammaniti",
-    "caos-calmo-veronesi",
+    "io-non-ho-paura",
+    "come-dio-comanda",
+    "caos-calmo",
     "il-colibri",
-    "tondelli-rimini",
-    "tondelli-altri-libertini",
-    "parise-il-padrone",
-    "parise-sillabari",
-    "volponi-memoriale",
-    "malerba-il-serpente",
-    "mazzucco-vita",
-    "arpino-un-delitto-donore",
+    "rimini",
+    "altri-libertini",
+    "il-padrone",
+    "sillabari",
+    "memoriale",
+    "il-serpente",
+    "vita",
+    "un-delitto-donore",
     "la-babysitter",
-    "carver-di-cosa-parliamo",
-    "carver-cathedral",
-    "yates-revolutionary-road",
-    "bukowski-post-office",
-    "bukowski-factotum",
-    "tim-obrien-things-they-carried",
-    "flannery-oconnor-a-good-man",
-    "oconnor-wise-blood",
-    "paul-auster-new-york-trilogy",
-    "javier-marias-un-cuore-cosi-bianco",
+    "di-cosa-parliamo-quando-parliamo-damore",
+    "cattedrale",
+    "revolutionary-road",
+    "post-office",
+    "factotum",
+    "le-cose-che-portavano",
+    "un-bravuomo-e-difficile-da-trovare",
+    "la-saggezza-nel-sangue",
+    "la-trilogia-di-new-york",
+    "un-cuore-cosi-bianco",
     "gli-emigranti",
-    "vertigini-sebald",
+    "vertigini",
     "nel-caffe-della-gioventu-perduta",
-    "modiano-rue-des-boutiques-obscures",
-    "peter-handke-sventura-indifferente",
-    "christa-wolf-cassandra",
-    "denis-johnson-jesus-son",
-    "jeffrey-eugenides-vergini-suicide",
-    "joyce-carol-oates-them",
-    "siti-resistere-non-serve-a-niente",
-    "prisco-la-provincia-addormentata",
-    "sciascia-giorno-civetta",
-    "pratolini-cronache-poveri-amanti",
-    "cassola-ragazza-di-bube",
-    "flaiano-tempo-di-uccidere",
-    "baricco-seta",
-    "baricco-oceano-mare",
-    "starnone-lacci",
-    "consolo-sorriso-ignoto-marinaio",
-    "bufalino-diceria-untore",
-    "ortese-mare-napoli",
-    "magris-danubio",
-    "berto-male-oscuro",
-    "bilenchi-il-gelo",
-    "consolo-retablo",
-    "cheever-falconer",
-    "cheever-le-storie",
-    "ford-the-sportswriter",
-    "doctorow-ragtime",
+    "rue-des-boutiques-obscures",
+    "sventura-indifferente",
+    "cassandra",
+    "figlio-di-gesu",
+    "le-vergini-suicide",
+    "loro",
+    "resistere-non-serve-a-niente",
+    "la-provincia-addormentata",
+    "il-giorno-della-civetta",
+    "cronache-di-poveri-amanti",
+    "la-ragazza-di-bube",
+    "tempo-di-uccidere",
+    "seta",
+    "oceano-mare",
+    "lacci",
+    "il-sorriso-dellignoto-marinaio",
+    "diceria-delluntore",
+    "il-mare-non-bagna-napoli",
+    "danubio",
+    "il-male-oscuro",
+    "il-gelo",
+    "retablo",
+    "falconer",
+    "le-storie-di-john-cheever",
+    "lo-scrittore-di-sport",
+    "ragtime",
     "lezioni-di-respiro",
-    "strout-olive-kitteridge",
-    "moore-birds-of-america",
-    "proulx-shipping-news",
-    "barnes-senso-di-una-fine",
-    "barnes-pappagallo-flaubert",
-    "burgess-arancia-meccanica",
-    "greene-fine-avventura",
-    "spark-jean-brodie",
-    "ernaux-gli-anni",
-    "yourcenar-memorie-adriano",
-    "tournier-venerdi",
-    "echenoz-mi-allontano",
-    "chirbes-crematorio",
-    "vila-matas-bartleby",
-    "mendoza-citta-prodigi",
-    "de-carlo-treno-di-panna",
-    "de-carlo-uccelli-da-gabbia",
-    "tomizza-la-miglior-vita",
-    "lodoli-i-pretendenti",
-    "morante-menzogna-sortilegio",
-    "veronesi-terre-rare",
-    "maraini-la-lunga-vita-di-marianna",
-    "jahier-relazione-a-nome",
-    "franzen-freedom",
-    "eugenides-middlesex",
-    "lahiri-omonimo",
-    "saunders-lincoln-nel-bardo",
-    "powers-albero-della-vita",
-    "mccarthy-suttree",
-    "ishiguro-il-gigante-sepolto",
-    "swift-ultima-gita",
-    "handke-infelicita-senza-desideri",
-    "jelinek-voglia",
-    "kehlmann-misurare-il-mondo",
-    "pelevin-omon-ra",
-    "perec-la-vita-istruzioni-per-luso",
-    "queneau-zazie-nel-metro",
-    "multaschen-simple-storys",
-    "couperus-piccole-zieleni",
-    "seferis-mithistorema",
-    "obreht-la-moglie-della-tigre",
-    "pamuk-il-museo-dellinnocenza",
-    "de-aanslag",
-    "de-ontdekking-van-de-hemel",
-    "turks-fruit",
-    "de-avonden",
-    "het-gouden-ei",
-    "het-verdriet-van-belgie",
-    "la-promesse-de-laube",
-    "les-gommes-robbe-grillet",
-    "la-modification-butor",
-    "soldados-de-salamina",
-    "anatomia-de-un-instante",
-    "el-corazon-helado",
-    "vila-matas-historia-abreviada",
-    "prowadz-swoj-plug",
-    "dom-dzienny-dom-nocny",
-    "prolis-hlucna-samota",
-    "bavlnkari",
-    "ince-memed",
-    "il-castello-bianco-pamuk",
-    "la-vita-nuova-pamuk",
-    "az-atya",
-    "embers-marai",
+    "olive-kitteridge",
+    "uccelli-damerica",
+    "avvisi-ai-naviganti",
+    "il-senso-di-una-fine",
+    "il-pappagallo-di-flaubert",
+    "arancia-meccanica",
+    "la-fine-dellavventura",
+    "la-signorina-jean-brodie",
+    "gli-anni",
+    "memorie-di-adriano",
+    "venerdi-o-i-limbi-del-pacifico",
+    "mi-allontano",
+    "crematorio",
+    "bartleby-e-compagnia",
+    "la-citta-dei-prodigi",
+    "treno-di-panna",
+    "uccelli-da-gabbia-e-da-voliera",
+    "la-miglior-vita",
+    "i-pretendenti",
+    "menzogna-e-sortilegio",
+    "terre-rare",
+    "la-lunga-vita-di-marianna-ucria",
+    "con-me-e-con-gli-alpini",
+    "liberta",
+    "middlesex",
+    "lo-stesso-mare",
+    "lincoln-nel-bardo",
+    "lalbero-della-vita",
+    "suttree",
+    "il-gigante-sepolto",
+    "lultima-gita",
+    "lora-del-vero-sentire",
+    "voglia",
+    "misurare-il-mondo",
+    "omon-ra",
+    "la-vita-istruzioni-per-luso",
+    "zazie-nel-metro",
+    "simple-storys",
+    "piccole-anime",
+    "mitistorima",
+    "la-moglie-della-tigre",
+    "il-museo-dellinnocenza",
+    "lattentato",
+    "la-scoperta-del-cielo",
+    "carne-viva",
+    "le-serate",
+    "luovo-doro",
+    "il-dolore-del-belgio",
+    "la-promessa-dellalba",
+    "le-gomme",
+    "la-modificazione",
+    "soldati-di-salamina",
+    "anatomia-di-un-istante",
+    "il-cuore-ghiacciato",
+    "storia-abbreviata-della-letteratura-portatile",
+    "guida-il-tuo-aratro-sulle-ossa-dei-morti",
+    "casa-di-giorno-casa-di-notte",
+    "una-solitudine-troppo-rumorosa",
+    "bambini-alla-tintoria",
+    "memed-il-falco",
+    "il-castello-bianco",
+    "la-vita-nuova",
+    "i-padri",
+    "le-braci",
     "il-ministero-del-dolore",
-    "kultura-bol-ugresic",
-    "holzfallen-bernhard",
-    "beton-bernhard",
-    "der-geher-bernhard",
-    "levantado-do-chao",
-    "o-ano-da-morte-de-ricardo",
-    "baltazar-e-blimunda",
-    "jo-nesbo-il-pipistrello",
-    "larsson-uomini-che-odiano",
-    "per-olov-enquist-il-medico",
-    "tove-jansson-oneri-e-onori",
-    "kertesz-kaddish",
-    "transit-anna-seghers",
-    "butor-emploi-du-temps",
-    "delibes-el-camino",
-    "landolfi-la-pietra-lunare",
-    "blixen-sette-storie-gotiche",
+    "il-museo-della-resa-incondizionata",
+    "taglio-del-bosco",
+    "cemento",
+    "il-camminatore",
+    "alzati-dalla-terra",
+    "lanno-della-morte-di-ricardo-reis",
+    "baldassarre-e-blimunda",
+    "il-pipistrello",
+    "uomini-che-odiano-le-donne",
+    "il-medico-di-corte",
+    "oneri-e-onori",
+    "kaddish-per-il-bambino-non-nato",
+    "transit",
+    "limpiego-del-tempo",
+    "il-sentiero",
+    "la-pietra-lunare",
+    "sette-storie-gotiche",
     "lisola-del-giorno-prima",
     "baudolino",
     "la-misteriosa-fiamma-della-regina-loana",
     "il-cimitero-di-praga",
     "numero-zero",
-    "terra-benni",
+    "terra",
     "il-bar-sotto-il-mare",
     "narratori-delle-pianure",
-    "la-chimera-vassalli",
+    "la-chimera",
     "va-dove-ti-porta-il-cuore",
     "la-forma-dellacqua",
     "il-birraio-di-preston",
@@ -554,7 +554,7 @@
     "ti-prendo-e-ti-porto-via",
     "seminario-sulla-gioventu",
     "il-filo-dellorizzonte",
-    "requiem-tabucchi",
+    "requiem",
     "la-ferocia",
     "gomorra",
     "romanzo-criminale",
@@ -562,13 +562,13 @@
     "larminuta",
     "acciaio",
     "la-solitudine-dei-numeri-primi",
-    "due-vite-trevi",
+    "due-vite",
     "spatriati",
     "lacqua-del-lago-non-e-mai-dolce",
     "resto-qui",
-    "prima-di-noi-fontana",
+    "prima-di-noi",
     "jack-frusciante-e-uscito-dal-gruppo",
-    "stabat-mater-scarpa",
+    "stabat-mater",
     "addio-fantasmi",
     "il-desiderio-di-essere-come-tutti",
     "con-le-peggiori-intenzioni",
@@ -577,126 +577,118 @@
     "non-ora-non-qui",
     "in-nome-della-madre",
     "via-gemito",
-    "confidenza-starnone",
+    "confidenza",
     "lamore-molesto",
     "la-figlia-oscura",
     "i-giorni-dellabbandono",
     "due-di-due",
     "castelli-di-rabbia",
-    "city-baricco",
+    "city",
     "la-scuola-cattolica",
-    "un-giorno-perfetto-mazzucco",
+    "un-giorno-perfetto",
     "la-citta-dei-vivi",
-    "invernale-voltolini",
-    "on-the-road",
-    "naked-lunch",
-    "catch-22",
-    "slaughterhouse-five",
-    "cats-cradle",
-    "the-bell-jar",
-    "invisible-man",
-    "go-tell-it-on-the-mountain",
-    "another-country",
-    "to-kill-a-mockingbird",
-    "the-crying-of-lot-49",
-    "gravitys-rainbow",
-    "rabbit-run",
+    "invernale",
+    "pasto-nudo",
+    "comma-22",
+    "mattatoio-n-5",
+    "la-culla-del-gatto",
+    "la-campana-di-vetro",
+    "va-e-racconta-al-monte",
+    "un-altro-mondo",
+    "lincanto-del-lotto-49",
+    "larcobaleno-della-gravita",
     "rabbit-redux",
-    "the-left-hand-of-darkness",
-    "the-dispossessed",
-    "song-of-solomon",
-    "the-bluest-eye",
+    "la-mano-sinistra-delle-tenebre",
+    "i-reietti-dellaltro-pianeta",
+    "la-canzone-di-salomone",
+    "gli-occhi-piu-azzurri",
     "sula",
-    "the-color-purple",
-    "humboldts-gift",
-    "henderson-the-rain-king",
+    "il-dono-di-humboldt",
+    "henderson-re-della-pioggia",
     "underworld",
-    "libra-delillo",
-    "pale-fire",
+    "libra",
+    "fuoco-pallido",
     "pnin",
-    "the-world-according-to-garp",
-    "a-prayer-for-owen-meany",
-    "the-shining",
-    "breakfast-of-champions",
-    "sophies-choice",
-    "the-bonfire-of-the-vanities",
-    "the-poisonwood-bible",
-    "house-of-leaves",
-    "the-kite-runner",
-    "the-woman-warrior",
-    "a-lesson-before-dying",
-    "interpreter-of-maladies",
-    "east-of-eden",
-    "no-country-for-old-men",
-    "the-executioners-song",
-    "the-hours",
+    "il-mondo-secondo-garp",
+    "una-preghiera-per-owen",
+    "shining",
+    "colazione-con-i-campioni",
+    "la-scelta-di-sophie",
+    "il-falo-delle-vanita",
+    "la-bibbia-del-veleno",
+    "casa-di-foglie",
+    "la-donna-guerriero",
+    "una-lezione-prima-di-morire",
+    "la-valle-delleden",
+    "la-canzone-del-boia",
+    "le-ore",
     "gilead",
-    "the-known-world",
-    "middle-passage-johnson",
-    "a-fable-faulkner",
-    "kindred",
-    "do-androids-dream-of-electric-sheep",
-    "calvino-marcovaldo",
+    "il-mondo-conosciuto",
+    "il-passaggio",
+    "una-favola",
+    "legami-di-sangue",
+    "ma-gli-androidi-sognano-pecore-elettriche",
+    "marcovaldo-ovvero-le-stagioni-in-citta",
     "le-citta-invisibili",
     "il-castello-dei-destini-incrociati",
     "palomar",
     "lisola-di-arturo",
-    "la-storia-morante",
+    "la-storia",
     "aracoeli",
     "le-voci-della-sera",
     "una-questione-privata",
     "il-partigiano-johnny",
     "ragazzi-di-vita",
     "metello",
-    "lalla-romano-le-parole-tra-noi-leggere",
-    "giovanni-arpino-unalma-persa",
-    "mario-soldati-lettere-da-capri",
-    "ignazio-silone-il-segreto-di-luca",
-    "italo-calvino-ti-con-zero",
+    "le-parole-tra-noi-leggere",
+    "unanima-persa",
+    "le-lettere-da-capri",
+    "il-segreto-di-luca",
+    "ti-con-zero",
     "una-vita-violenta",
     "se-non-ora-quando",
-    "la-noia-moravia",
+    "la-noia",
     "la-ciociara",
     "todo-modo",
     "il-consiglio-degitto",
     "libera-nos-a-malo",
-    "quer-pasticciaccio-brutto",
+    "quer-pasticciaccio-brutto-de-via-merulana",
     "le-libere-donne-di-magliano",
-    "un-amore-buzzati",
+    "un-amore",
     "il-prete-bello",
     "lettera-a-un-bambino-mai-nato",
-    "un-uomo-fallaci",
+    "un-uomo",
     "la-donna-della-domenica",
     "le-nozze-di-cadmo-e-armonia",
-    "microcosmi-magris",
+    "microcosmi",
     "venere-privata",
     "lultima-estate-a-roma",
-    "q-luther-blissett",
-    "nanni-balestrini-vogliamo-tutto",
+    "q",
+    "vogliamo-tutto",
     "le-piccole-virtu",
-    "dacia-maraini-lettere-a-marina",
-    "giuseppe-pontiggia-la-grande-sera",
-    "rosetta-loy-le-strade-di-polvere",
-    "alberto-arbasino-fratelli-ditalia",
-    "gli-occhiali-doro-bassani",
-    "pratolini-lo-scialo",
-    "la-chute-camus",
+    "lettere-a-marina",
+    "la-grande-sera",
+    "le-strade-di-polvere",
+    "fratelli-ditalia",
+    "gli-occhiali-doro",
+    "lo-scialo",
+    "la-chute",
     "les-mandarins",
     "bonjour-tristesse",
-    "lamant-duras",
+    "lamant",
     "le-roi-des-aulnes",
     "tous-les-matins-du-monde",
-    "desert-le-clezio",
+    "desert",
     "les-particules-elementaires",
-    "les-choses-perec",
-    "enfance-sarraute",
-    "texaco-chamoiseau",
+    "les-choses",
+    "enfance",
+    "texaco",
     "die-blechtrommel",
     "ansichten-eines-clowns",
-    "die-verlorene-ehre-katharina-blum",
+    "die-verlorene-ehre-der-katharina-blum",
     "deutschstunde",
-    "christa-wolf-der-geteilte-himmel",
-    "das-dreissigste-jahr",
+    "der-geteilte-himmel",
+    "das-drei-igste-jahr",
     "tiempo-de-silencio",
     "el-cuarto-de-atras",
     "si-te-dicen-que-cai",
@@ -707,166 +699,4877 @@
     "el-capitan-alatriste",
     "el-jarama",
     "o-evangelho-segundo-jesus-cristo",
-    "as-naus-lobo-antunes",
+    "as-naus",
     "o-manual-dos-inquisidores",
-    "lord-of-the-flies",
-    "the-golden-notebook",
-    "the-quiet-american",
-    "the-spy-who-came-in-from-the-cold",
-    "midnights-children",
-    "the-remains-of-the-day",
-    "white-teeth",
-    "money-amis",
-    "the-book-of-evidence-banville",
-    "amongst-women",
-    "the-country-girls",
-    "the-blackwater-lightship",
+    "il-taccuino-doro",
+    "il-commissario-americano",
+    "la-spia-che-venne-dal-freddo",
+    "money",
+    "il-libro-delle-prove",
+    "nelle-braccia-delle-donne",
+    "le-ragazze-di-campagna",
+    "il-faro-di-blackwater",
     "die-asthetik-des-widerstands",
     "la-verdad-sobre-el-caso-savolta",
     "primera-memoria",
     "el-invierno-en-lisboa",
-    "a-house-for-mr-biswas",
-    "the-french-lieutenants-woman",
-    "nights-at-the-circus",
+    "una-casa-per-il-signor-biswas",
+    "la-donna-del-tenente-francese",
+    "notti-al-circo",
     "sobre-heroes-y-tumbas",
-    "respiracion-artificial-piglia",
-    "el-juguete-rabioso-arlt",
-    "el-libro-de-manuel-cortazar",
-    "bestiario-cortazar",
+    "respiracion-artificial",
+    "el-juguete-rabioso",
+    "el-libro-de-manuel",
+    "bestiario",
     "el-coronel-no-tiene-quien-le-escriba",
-    "la-hojarasca-garcia-marquez",
+    "la-hojarasca",
     "la-region-mas-transparente",
-    "terranostro-fuentes",
-    "el-poder-del-perro",
+    "terra-nostra",
+    "il-potere-del-cane",
     "la-tia-julia-y-el-escribidor",
     "la-guerra-del-fin-del-mundo",
     "el-obsceno-pajaro-de-la-noche",
-    "paula-allende",
+    "paula",
     "tres-tristes-tigres",
-    "el-mundo-alucinante-arenas",
+    "el-mundo-alucinante",
     "a-maca-no-escuro",
-    "tereza-batista-amado",
+    "teresa-batista-cansada-de-guerra",
     "dona-barbara",
-    "la-treguatregua-benedetti",
-    "gracias-por-el-fuego-benedetti",
-    "el-astillero-onetti",
-    "hijo-de-hombre-roa-bastos",
-    "adán-buenosayres-marechal",
-    "el-informe-de-brodie-borges",
-    "la-invención-de-morel",
-    "manual-de-pintura-y-calligrafia-saramago",
-    "la-pesquisa-saer",
+    "la-tregua-benedetti",
+    "gracias-por-el-fuego",
+    "el-astillero",
+    "hijo-de-hombre",
+    "adan-buenosayres",
+    "el-informe-de-brodie",
+    "la-invencion-de-morel",
+    "el-manual-de-pintura-y-caligrafia",
+    "la-pesquisa",
     "como-agua-para-chocolate",
-    "aura-fuentes",
-    "el-laberinto-de-la-soledad-paz",
-    "el-desfile-del-amor-pitol",
-    "juan-rulfo-pedro-paramo",
+    "aura",
+    "el-laberinto-de-la-soledad",
+    "el-desfile-del-amor",
+    "balun-canan",
     "el-otono-del-patriarca",
-    "sin-remedio-caballero-calderon",
-    "grande-sertao-veredas-guimaraes-rosa",
-    "lacos-de-familia-lispector",
-    "vidas-secas-graciliano-ramos",
-    "o-cortico-azevedo",
-    "2666-nocturno-donoso",
-    "estrella-distante-bolano",
-    "los-cachorros-vargas-llosa",
-    "pantaleón-y-las-visitadoras",
-    "el-siglo-de-las-luces-carpentier",
-    "paradiso-lezama-lima",
-    "sobre-la-pampa-lynch",
-    "el-reino-de-este-mundo-carpentier",
-    "juntacadaveres-onetti",
-    "los-rios-profundos-arguedas",
-    "la-ciudad-y-los-perros-vargas-llosa",
-    "amado-nervo-la-amada-inmovil",
-    "the-wind-up-bird-chronicle",
-    "kokoro-no-yaami-kawabata",
-    "ningen-shikkaku-dazai",
-    "wagahai-wa-neko-de-aru-soseki",
-    "botchan-soseki",
-    "the-sailor-who-fell-from-grace-with-the-sea",
-    "the-temple-of-dawn-mishima",
-    "cha-guan-lao-she",
-    "hong-gao-liang-jia-zu-mo-yan",
-    "alive-yu-hua",
-    "brothers-yu-hua",
-    "the-white-tiger-adiga",
-    "the-inheritance-of-loss-desai",
-    "please-look-after-mom",
-    "your-republic-is-calling-you-kim-young-ha",
-    "after-dark-murakami",
-    "ogon-fumi-mishima",
-    "silence-shusaku-endo",
-    "to-live-yu-hua",
-    "raise-the-red-lantern-su-tong",
-    "wild-swans-jung-chang",
-    "the-guide-rk-narayan",
-    "english-august-upamanyu-chatterjee",
-    "a-fine-balance-rohinton-mistry",
-    "the-space-between-us-thrity-umrigar",
-    "the-hen-who-dreamed-she-could-fly",
-    "i-am-a-cat-soseki-ko",
-    "ince-memed-2-yashar-kemal",
-    "the-bastard-of-istanbul-elif-shafak",
-    "kitchen-yoshimoto",
-    "woman-in-the-dunes-kobo-abe",
-    "stranger-kobo-abe",
-    "season-of-migration-to-the-north-salih",
-    "my-name-is-red-pamuk",
-    "the-arab-of-the-future-riad-sattouf",
-    "see-under-love-grossman",
-    "the-yacoubian-building-al-aswany",
-    "rice-mother-rani-manicka",
-    "to-the-lighthouse-kyoto-nishida",
-    "thousand-cranes-kawabata",
-    "sound-waves-kawabata",
-    "the-god-of-small-things-roy",
-    "interpreter-of-maladies-lahiri",
-    "the-story-of-the-stone-cao-xueqin",
-    "to-the-end-of-the-land-grossman",
-    "the-swallows-of-kabul-khadra",
-    "petals-of-blood-ngugi",
-    "weep-not-child-ngugi",
-    "age-of-iron-coetzee",
-    "purple-hibiscus-adichie",
-    "the-arabian-nights-mahfouz",
-    "the-yacoubian-building",
-    "stone-of-laughter-barakat",
-    "reading-lolita-in-tehran",
-    "the-colonel-mahmoud-dowlatabadi",
-    "the-bone-people-hulme",
-    "carpentaria-alexis-wright",
-    "potiki-grace-patricia",
-    "true-history-ned-kelly-carey",
-    "the-book-of-laughter-and-forgetting-kundera",
-    "the-doll-prus",
-    "the-tin-drum-grass",
-    "half-of-a-yellow-sun-adichie",
-    "a-long-way-gone-beah",
-    "so-long-a-letter-ba",
-    "anthills-of-the-savannah-achebe",
-    "midaq-alley-mahfouz",
-    "the-map-of-love-soueif",
-    "the-blood-of-flowers-amirrezvani",
-    "beirut-blues-hanan-al-shaykh",
-    "the-piano-lesson-campion",
-    "voss-patrick-white",
-    "the-book-thief-zusak",
-    "the-tiger-by-the-tail-rumiz",
-    "herta-muller-the-land-of-green-plums",
-    "the-tin-drum-grassroots",
-    "the-last-unicorn-miklosh",
-    "the-sorrows-of-belgium-claus",
-    "death-ceremony-kazantzakis",
-    "the-appointed-hour-andric",
-    "season-of-migration-extra",
-    "the-no-1-ladies-detective-mccall-smith",
-    "the-story-of-zahra-al-shaykh",
-    "the-patience-stone-rahimi",
-    "mr-gwyn-baricco",
-    "your-face-tomorrow-marias",
-    "the-general-of-the-dead-army-kadare",
-    "solzhenitsyn-one-day",
-    "venedikt-erofeev-moskva"
+    "el-buen-salvaje",
+    "grande-sertao-veredas",
+    "lacos-de-familia",
+    "vidas-secas",
+    "o-cortico",
+    "nocturno-de-chile",
+    "estrella-distante",
+    "los-cachorros",
+    "pantaleon-y-las-visitadoras",
+    "el-siglo-de-las-luces",
+    "paradiso",
+    "el-ingles-de-los-guesos",
+    "el-reino-de-este-mundo",
+    "juntacadaveres",
+    "los-rios-profundos",
+    "la-ciudad-y-los-perros",
+    "el-tunel",
+    "cronache-delluccello-da-corda",
+    "paese-di-neve",
+    "indigno-di-essere-umano",
+    "sono-un-gatto",
+    "botchan",
+    "il-marinaio-che-aveva-perduto-la-grazia-del-mare",
+    "langelo-in-decomposizione",
+    "casa-da-te",
+    "il-clan-del-sorgo-rosso",
+    "vivere",
+    "fratelli",
+    "la-tigre-bianca",
+    "leredita-della-perdita",
+    "prenditi-cura-di-mia-madre",
+    "la-tua-repubblica-ti-chiama",
+    "after-dark",
+    "mare-di-fertilita-vol-1-neve-di-primavera",
+    "silenzio",
+    "boy-in-the-twilight",
+    "mogli-e-concubine",
+    "cigni-selvatici",
+    "la-guida",
+    "english-august",
+    "un-perfetto-equilibrio",
+    "lo-spazio-che-ci-separa",
+    "la-gallina-che-sognava-di-volare",
+    "la-biblioteca-di-mezzanotte",
+    "memed-il-falco-vol-2",
+    "il-bastardo-di-istanbul",
+    "kitchen",
+    "la-donna-di-sabbia",
+    "il-volto-dellaltro",
+    "stagione-di-migrazione-verso-il-nord",
+    "il-museum-dellinnocenza",
+    "larabo-del-futuro",
+    "vedi-alla-voce-amore",
+    "il-palazzo-dello-yacoubian",
+    "la-figlia-del-riso",
+    "storia-di-una-geisha",
+    "mille-gru",
+    "il-lago",
+    "il-dio-delle-piccole-cose-desai",
+    "linterprete-dei-malanni",
+    "la-sognatrice-del-padiglione-rosso",
+    "una-donna-che-fugge-dallannuncio",
+    "le-rondini-di-kabul",
+    "petali-di-sangue",
+    "non-piangere-bambino",
+    "leta-del-ferro",
+    "libisco-viola",
+    "figlie-del-quartiere",
+    "la-pietra-del-riso",
+    "leggere-lolita-a-teheran",
+    "il-colonnello",
+    "la-gente-ossuta",
+    "carpentaria",
+    "potiki",
+    "la-vera-storia-di-ned-kelly",
+    "la-vita-e-altrove",
+    "la-bambola",
+    "anno-domini",
+    "meta-di-un-sole-giallo",
+    "un-lungo-cammino",
+    "una-lettera-cosi-lunga",
+    "i-formicai-della-savana",
+    "il-vicolo-dei-miracoli",
+    "la-mappa-dellamore",
+    "la-sposa-del-vento",
+    "beirut-blues",
+    "tirra-lirra-sul-fiume",
+    "locchio-della-tempesta",
+    "la-ladra-di-libri",
+    "il-processo-di-kafka",
+    "in-viaggio-su-una-gamba-sola",
+    "la-risata-del-diavolo",
+    "il-libro-dei-ricordi",
+    "le-pene-del-belgio",
+    "cristo-di-nuovo-in-croce",
+    "la-cronaca-di-travnik",
+    "allah-nest-pas-oblige",
+    "la-prima-detective-del-botswana",
+    "la-storia-di-zahra",
+    "la-pietra-della-pazienza",
+    "orfani-con-gli-stivali",
+    "ferit",
+    "il-generale-dellarmata-morta",
+    "una-giornata-di-ivan-denisovic",
+    "mosca-petuski",
+    "la-macchia-umana",
+    "anni-luce",
+    "ironweed",
+    "il-teatro-di-sabbath",
+    "lezioni-di-anatomia",
+    "americana",
+    "jr",
+    "le-regole-dellattrazione",
+    "mao-ii",
+    "i-nomi",
+    "rock-springs",
+    "la-scopa-del-sistema",
+    "snow-crash",
+    "il-lamento-di-portnoy",
+    "il-cinefilo",
+    "un-gioco-e-un-passatempo",
+    "i-riconoscimenti",
+    "la-confessione-di-nat-turner",
+    "gli-eserciti-della-notte",
+    "qualcosa-e-successo",
+    "il-te-nel-deserto",
+    "qualcuno-volo-sul-nido-del-cuculo",
+    "coniglio-e-ricco",
+    "moon-palace",
+    "legs",
+    "rock-e-fanteria",
+    "mozzo",
+    "albero-di-fumo",
+    "belli-e-dannati",
+    "linformatore",
+    "il-meccanismo",
+    "le-operazioni",
+    "la-solitudine-del-manager",
+    "veronica",
+    "le-notti-di-salem",
+    "lombra-dello-scorpione",
+    "il-centauro",
+    "coppie",
+    "coniglio-in-pace",
+    "il-commesso",
+    "lassistente",
+    "riflessioni-in-un-occhio-doro",
+    "ballata-del-caffe-triste",
+    "colazione-da-tiffany",
+    "lincubo-di-hill-house",
+    "abbiamo-sempre-vissuto-nel-castello",
+    "gatto-nella-culla",
+    "la-colazione-dei-campioni",
+    "da-qui-alleternita",
+    "luomo-dal-braccio-doro",
+    "cryptonomicon",
+    "bellefleur",
+    "il-giardino-delle-delizie",
+    "la-musica-del-caso",
+    "billy-bathgate",
+    "il-libro-di-daniel",
+    "lhotel-new-hampshire",
+    "le-regole-della-casa-del-sidro",
+    "requiem-per-un-sogno",
+    "nel-lago-dei-boschi",
+    "jazz",
+    "tar-baby",
+    "la-bianca-album",
+    "los-angeles-confidential",
+    "il-grande-nulla",
+    "le-piccole-contrarieta-della-vita",
+    "lonesome-dove",
+    "v",
+    "il-camminatore-nella-notte",
+    "i-sotterranei",
+    "big-sur",
+    "la-pesca-alla-trota-in-america",
+    "ultima-fermata-brooklyn",
+    "il-gruppo"
+  ],
+  "books": [
+    {
+      "id": "il-nome-della-rosa",
+      "title": "Il nome della rosa",
+      "author": "Umberto Eco"
+    },
+    {
+      "id": "centanni-di-solitudine",
+      "title": "Cent'anni di solitudine",
+      "author": "Gabriel García Márquez"
+    },
+    {
+      "id": "1984",
+      "title": "1984",
+      "author": "George Orwell"
+    },
+    {
+      "id": "delitto-e-castigo",
+      "title": "Delitto e castigo",
+      "author": "Fëdor Dostoevskij"
+    },
+    {
+      "id": "orgoglio-e-pregiudizio",
+      "title": "Orgoglio e pregiudizio",
+      "author": "Jane Austen"
+    },
+    {
+      "id": "il-processo",
+      "title": "Il processo",
+      "author": "Franz Kafka"
+    },
+    {
+      "id": "la-montagna-magica",
+      "title": "La montagna magica",
+      "author": "Thomas Mann"
+    },
+    {
+      "id": "il-signore-degli-anelli",
+      "title": "Il Signore degli Anelli",
+      "author": "J.R.R. Tolkien"
+    },
+    {
+      "id": "anna-karenina",
+      "title": "Anna Karenina",
+      "author": "Lev Tolstoj"
+    },
+    {
+      "id": "il-grande-gatsby",
+      "title": "Il grande Gatsby",
+      "author": "F. Scott Fitzgerald"
+    },
+    {
+      "id": "lolita",
+      "title": "Lolita",
+      "author": "Vladimir Nabokov"
+    },
+    {
+      "id": "le-correzioni",
+      "title": "Le correzioni",
+      "author": "Jonathan Franzen"
+    },
+    {
+      "id": "amata",
+      "title": "Amata",
+      "author": "Toni Morrison"
+    },
+    {
+      "id": "la-strada",
+      "title": "La strada",
+      "author": "Cormac McCarthy"
+    },
+    {
+      "id": "i-fratelli-karamazov",
+      "title": "I fratelli Karamazov",
+      "author": "Fëdor Dostoevskij"
+    },
+    {
+      "id": "se-questo-e-un-uomo",
+      "title": "Se questo è un uomo",
+      "author": "Primo Levi"
+    },
+    {
+      "id": "moby-dick",
+      "title": "Moby Dick",
+      "author": "Herman Melville"
+    },
+    {
+      "id": "la-coscienza-di-zeno",
+      "title": "La coscienza di Zeno",
+      "author": "Italo Svevo"
+    },
+    {
+      "id": "la-peste",
+      "title": "La peste",
+      "author": "Albert Camus"
+    },
+    {
+      "id": "lo-straniero",
+      "title": "Lo straniero",
+      "author": "Albert Camus"
+    },
+    {
+      "id": "sulla-strada",
+      "title": "Sulla strada",
+      "author": "Jack Kerouac"
+    },
+    {
+      "id": "il-maestro-e-margherita",
+      "title": "Il maestro e Margherita",
+      "author": "Mikhail Bulgakov"
+    },
+    {
+      "id": "i-promessi-sposi",
+      "title": "I promessi sposi",
+      "author": "Alessandro Manzoni"
+    },
+    {
+      "id": "il-barone-rampante",
+      "title": "Il barone rampante",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "le-cosmicomiche",
+      "title": "Le cosmicomiche",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "rayuela",
+      "title": "Rayuela",
+      "author": "Julio Cortázar"
+    },
+    {
+      "id": "casa-di-bambola",
+      "title": "Casa di bambola",
+      "author": "Henrik Ibsen"
+    },
+    {
+      "id": "ulisse",
+      "title": "Ulisse",
+      "author": "James Joyce"
+    },
+    {
+      "id": "furore",
+      "title": "Furore",
+      "author": "John Steinbeck"
+    },
+    {
+      "id": "il-deserto-dei-tartari",
+      "title": "Il deserto dei Tartari",
+      "author": "Dino Buzzati"
+    },
+    {
+      "id": "frankenstein",
+      "title": "Frankenstein",
+      "author": "Mary Shelley"
+    },
+    {
+      "id": "il-giovane-holden",
+      "title": "Il giovane Holden",
+      "author": "J.D. Salinger"
+    },
+    {
+      "id": "il-signore-delle-mosche",
+      "title": "Il signore delle mosche",
+      "author": "William Golding"
+    },
+    {
+      "id": "a-sangue-freddo",
+      "title": "A sangue freddo",
+      "author": "Truman Capote"
+    },
+    {
+      "id": "i-buddenbrook",
+      "title": "I Buddenbrook",
+      "author": "Thomas Mann"
+    },
+    {
+      "id": "il-gattopardo",
+      "title": "Il Gattopardo",
+      "author": "Giuseppe Tomasi di Lampedusa"
+    },
+    {
+      "id": "la-nausea",
+      "title": "La nausea",
+      "author": "Jean-Paul Sartre"
+    },
+    {
+      "id": "la-vedova-inconsolabile",
+      "title": "La vedova inconsolabile",
+      "author": "Elena Ferrante"
+    },
+    {
+      "id": "lamica-geniale",
+      "title": "L'amica geniale",
+      "author": "Elena Ferrante"
+    },
+    {
+      "id": "guerra-e-pace",
+      "title": "Guerra e pace",
+      "author": "Lev Tolstoj"
+    },
+    {
+      "id": "il-vecchio-e-il-mare",
+      "title": "Il vecchio e il mare",
+      "author": "Ernest Hemingway"
+    },
+    {
+      "id": "le-avventure-di-huckleberry-finn",
+      "title": "Le avventure di Huckleberry Finn",
+      "author": "Mark Twain"
+    },
+    {
+      "id": "alice-nel-paese-delle-meraviglie",
+      "title": "Alice nel paese delle meraviglie",
+      "author": "Lewis Carroll"
+    },
+    {
+      "id": "i-miserabili",
+      "title": "I miserabili",
+      "author": "Victor Hugo"
+    },
+    {
+      "id": "il-gioco-degli-specchi",
+      "title": "Il gioco degli specchi",
+      "author": "Andrea Camilleri"
+    },
+    {
+      "id": "il-pendolo-di-foucault",
+      "title": "Il pendolo di Foucault",
+      "author": "Umberto Eco"
+    },
+    {
+      "id": "donna-in-guerra",
+      "title": "Donna in guerra",
+      "author": "Dacia Maraini"
+    },
+    {
+      "id": "il-mondo-nuovo",
+      "title": "Il mondo nuovo",
+      "author": "Aldous Huxley"
+    },
+    {
+      "id": "il-fu-mattia-pascal",
+      "title": "Il fu Mattia Pascal",
+      "author": "Luigi Pirandello"
+    },
+    {
+      "id": "uno-nessuno-e-centomila",
+      "title": "Uno, nessuno e centomila",
+      "author": "Luigi Pirandello"
+    },
+    {
+      "id": "fontamara",
+      "title": "Fontamara",
+      "author": "Ignazio Silone"
+    },
+    {
+      "id": "il-visconte-dimezzato",
+      "title": "Il visconte dimezzato",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "il-cavaliere-inesistente",
+      "title": "Il cavaliere inesistente",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "se-una-notte-dinverno-un-viaggiatore",
+      "title": "Se una notte d'inverno un viaggiatore",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "la-luna-e-i-falo",
+      "title": "La luna e i falò",
+      "author": "Cesare Pavese"
+    },
+    {
+      "id": "cristo-si-e-fermato-a-eboli",
+      "title": "Cristo si è fermato a Eboli",
+      "author": "Carlo Levi"
+    },
+    {
+      "id": "paesi-tuoi",
+      "title": "Paesi tuoi",
+      "author": "Cesare Pavese"
+    },
+    {
+      "id": "il-giardino-dei-finzi-contini",
+      "title": "Il giardino dei Finzi-Contini",
+      "author": "Giorgio Bassani"
+    },
+    {
+      "id": "lessico-famigliare",
+      "title": "Lessico famigliare",
+      "author": "Natalia Ginzburg"
+    },
+    {
+      "id": "la-madre",
+      "title": "La madre",
+      "author": "Grazia Deledda"
+    },
+    {
+      "id": "ferito-a-morte",
+      "title": "Ferito a morte",
+      "author": "Raffaele La Capria"
+    },
+    {
+      "id": "il-conformista",
+      "title": "Il conformista",
+      "author": "Alberto Moravia"
+    },
+    {
+      "id": "il-sergente-nella-neve",
+      "title": "Il sergente nella neve",
+      "author": "Mario Rigoni Stern"
+    },
+    {
+      "id": "i-vicere",
+      "title": "I Viceré",
+      "author": "Federico De Roberto"
+    },
+    {
+      "id": "malombra",
+      "title": "Malombra",
+      "author": "Antonio Fogazzaro"
+    },
+    {
+      "id": "le-mie-prigioni",
+      "title": "Le mie prigioni",
+      "author": "Silvio Pellico"
+    },
+    {
+      "id": "i-malavoglia",
+      "title": "I Malavoglia",
+      "author": "Giovanni Verga"
+    },
+    {
+      "id": "middlemarch",
+      "title": "Middlemarch",
+      "author": "George Eliot"
+    },
+    {
+      "id": "jane-eyre",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë"
+    },
+    {
+      "id": "cime-tempestose",
+      "title": "Cime tempestose",
+      "author": "Emily Brontë"
+    },
+    {
+      "id": "oliver-twist",
+      "title": "Oliver Twist",
+      "author": "Charles Dickens"
+    },
+    {
+      "id": "david-copperfield",
+      "title": "David Copperfield",
+      "author": "Charles Dickens"
+    },
+    {
+      "id": "il-ritratto-di-dorian-gray",
+      "title": "Il ritratto di Dorian Gray",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": "grandi-speranze",
+      "title": "Grandi speranze",
+      "author": "Charles Dickens"
+    },
+    {
+      "id": "il-richiamo-della-foresta",
+      "title": "Il richiamo della foresta",
+      "author": "Jack London"
+    },
+    {
+      "id": "gente-di-dublino",
+      "title": "Gente di Dublino",
+      "author": "James Joyce"
+    },
+    {
+      "id": "al-faro",
+      "title": "Al faro",
+      "author": "Virginia Woolf"
+    },
+    {
+      "id": "la-signora-dalloway",
+      "title": "La signora Dalloway",
+      "author": "Virginia Woolf"
+    },
+    {
+      "id": "stoner",
+      "title": "Stoner",
+      "author": "John Williams"
+    },
+    {
+      "id": "pastorale-americana",
+      "title": "Pastorale americana",
+      "author": "Philip Roth"
+    },
+    {
+      "id": "il-buio-oltre-la-siepe",
+      "title": "Il buio oltre la siepe",
+      "author": "Harper Lee"
+    },
+    {
+      "id": "ragione-e-sentimento",
+      "title": "Ragione e sentimento",
+      "author": "Jane Austen"
+    },
+    {
+      "id": "lavventura-di-un-povero-cristiano",
+      "title": "L'avventura di un povero cristiano",
+      "author": "Ignazio Silone"
+    },
+    {
+      "id": "american-psycho",
+      "title": "American Psycho",
+      "author": "Bret Easton Ellis"
+    },
+    {
+      "id": "rumore-bianco",
+      "title": "Rumore bianco",
+      "author": "Don DeLillo"
+    },
+    {
+      "id": "infinite-jest",
+      "title": "Infinite Jest",
+      "author": "David Foster Wallace"
+    },
+    {
+      "id": "il-simposio",
+      "title": "Il simposio",
+      "author": "Platone"
+    },
+    {
+      "id": "la-fattoria-degli-animali",
+      "title": "La fattoria degli animali",
+      "author": "George Orwell"
+    },
+    {
+      "id": "ne-parliamo-a-gennaio",
+      "title": "Ne parliamo a gennaio",
+      "author": "Brendan Graham"
+    },
+    {
+      "id": "il-giocatore",
+      "title": "Il giocatore",
+      "author": "Fëdor Dostoevskij"
+    },
+    {
+      "id": "padri-e-figli",
+      "title": "Padri e figli",
+      "author": "Ivan Turgenev"
+    },
+    {
+      "id": "il-dottor-zivago",
+      "title": "Il dottor Živago",
+      "author": "Boris Pasternak"
+    },
+    {
+      "id": "arcipelago-gulag",
+      "title": "Arcipelago Gulag",
+      "author": "Aleksandr Solženicyn"
+    },
+    {
+      "id": "le-anime-morte",
+      "title": "Le anime morte",
+      "author": "Nikolaj Gogol"
+    },
+    {
+      "id": "il-conte-di-montecristo",
+      "title": "Il conte di Montecristo",
+      "author": "Alexandre Dumas"
+    },
+    {
+      "id": "i-tre-moschettieri",
+      "title": "I tre moschettieri",
+      "author": "Alexandre Dumas"
+    },
+    {
+      "id": "madame-bovary",
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert"
+    },
+    {
+      "id": "alla-ricerca-del-tempo-perduto",
+      "title": "Alla ricerca del tempo perduto",
+      "author": "Marcel Proust"
+    },
+    {
+      "id": "leducazione-sentimentale",
+      "title": "L'educazione sentimentale",
+      "author": "Gustave Flaubert"
+    },
+    {
+      "id": "germinal",
+      "title": "Germinal",
+      "author": "Émile Zola"
+    },
+    {
+      "id": "lassommoir",
+      "title": "L'Assommoir",
+      "author": "Émile Zola"
+    },
+    {
+      "id": "il-rosso-e-il-nero",
+      "title": "Il rosso e il nero",
+      "author": "Stendhal"
+    },
+    {
+      "id": "candido",
+      "title": "Candido",
+      "author": "Voltaire"
+    },
+    {
+      "id": "il-diavolo-e-il-buon-dio",
+      "title": "Il diavolo e il buon Dio",
+      "author": "Jean-Paul Sartre"
+    },
+    {
+      "id": "linsostenibile-leggerezza-dellessere",
+      "title": "L'insostenibile leggerezza dell'essere",
+      "author": "Milan Kundera"
+    },
+    {
+      "id": "il-libro-della-risata-e-delloblio",
+      "title": "Il libro della risata e dell'oblio",
+      "author": "Milan Kundera"
+    },
+    {
+      "id": "il-castello",
+      "title": "Il castello",
+      "author": "Franz Kafka"
+    },
+    {
+      "id": "la-metamorfosi",
+      "title": "La metamorfosi",
+      "author": "Franz Kafka"
+    },
+    {
+      "id": "il-tamburo-di-latta",
+      "title": "Il tamburo di latta",
+      "author": "Günter Grass"
+    },
+    {
+      "id": "berlino-alexanderplatz",
+      "title": "Berlino Alexanderplatz",
+      "author": "Alfred Döblin"
+    },
+    {
+      "id": "narciso-e-boccadoro",
+      "title": "Narciso e Boccadoro",
+      "author": "Hermann Hesse"
+    },
+    {
+      "id": "il-lupo-della-steppa",
+      "title": "Il lupo della steppa",
+      "author": "Hermann Hesse"
+    },
+    {
+      "id": "siddharta",
+      "title": "Siddharta",
+      "author": "Hermann Hesse"
+    },
+    {
+      "id": "il-gioco-delle-perle-di-vetro",
+      "title": "Il gioco delle perle di vetro",
+      "author": "Hermann Hesse"
+    },
+    {
+      "id": "demian",
+      "title": "Demian",
+      "author": "Hermann Hesse"
+    },
+    {
+      "id": "uomini-e-topi",
+      "title": "Uomini e topi",
+      "author": "John Steinbeck"
+    },
+    {
+      "id": "fiesta",
+      "title": "Fiesta",
+      "author": "Ernest Hemingway"
+    },
+    {
+      "id": "addio-alle-armi",
+      "title": "Addio alle armi",
+      "author": "Ernest Hemingway"
+    },
+    {
+      "id": "il-suono-e-la-furia",
+      "title": "Il suono e la furia",
+      "author": "William Faulkner"
+    },
+    {
+      "id": "mentre-agonizzavo",
+      "title": "Mentre agonizzavo",
+      "author": "William Faulkner"
+    },
+    {
+      "id": "il-mio-nome-e-rosso",
+      "title": "Il mio nome è rosso",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "id": "neve",
+      "title": "Neve",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "id": "istanbul",
+      "title": "Istanbul",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "id": "il-dio-delle-piccole-cose-roy",
+      "title": "Il dio delle piccole cose",
+      "author": "Arundhati Roy"
+    },
+    {
+      "id": "i-figli-della-mezzanotte",
+      "title": "I figli della mezzanotte",
+      "author": "Salman Rushdie"
+    },
+    {
+      "id": "sottomissione",
+      "title": "Sottomissione",
+      "author": "Michel Houellebecq"
+    },
+    {
+      "id": "le-particelle-elementari",
+      "title": "Le particelle elementari",
+      "author": "Michel Houellebecq"
+    },
+    {
+      "id": "il-cacciatore-di-aquiloni",
+      "title": "Il cacciatore di aquiloni",
+      "author": "Khaled Hosseini"
+    },
+    {
+      "id": "mille-splendidi-soli",
+      "title": "Mille splendidi soli",
+      "author": "Khaled Hosseini"
+    },
+    {
+      "id": "il-profumo",
+      "title": "Il profumo",
+      "author": "Patrick Süskind"
+    },
+    {
+      "id": "la-bambina-che-salvava-i-libri",
+      "title": "La bambina che salvava i libri",
+      "author": "Markus Zusak"
+    },
+    {
+      "id": "sputnik-sweetheart",
+      "title": "Sputnik Sweetheart",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": "norwegian-wood",
+      "title": "Norwegian Wood",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": "kafka-sulla-spiaggia",
+      "title": "Kafka sulla spiaggia",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": "1q84",
+      "title": "1Q84",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": "kokoro",
+      "title": "Kokoro",
+      "author": "Natsume Soseki"
+    },
+    {
+      "id": "il-paese-delle-nevi",
+      "title": "Il paese delle nevi",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "id": "il-suono-del-monte",
+      "title": "Il suono del monte",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "id": "la-storia-di-genji",
+      "title": "La storia di Genji",
+      "author": "Murasaki Shikibu"
+    },
+    {
+      "id": "la-fine-del-mondo-e-il-paese-delle-meraviglie",
+      "title": "La fine del mondo e il paese delle meraviglie",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": "la-vegetariana",
+      "title": "La vegetariana",
+      "author": "Han Kang"
+    },
+    {
+      "id": "atti-umani",
+      "title": "Atti umani",
+      "author": "Han Kang"
+    },
+    {
+      "id": "la-lezione-di-piano",
+      "title": "La lezione di piano",
+      "author": "Jane Campion"
+    },
+    {
+      "id": "vita-e-destino",
+      "title": "Vita e destino",
+      "author": "Vasily Grossman"
+    },
+    {
+      "id": "la-tregua-levi",
+      "title": "La tregua",
+      "author": "Primo Levi"
+    },
+    {
+      "id": "il-sistema-periodico",
+      "title": "Il sistema periodico",
+      "author": "Primo Levi"
+    },
+    {
+      "id": "sostiene-pereira",
+      "title": "Sostiene Pereira",
+      "author": "Antonio Tabucchi"
+    },
+    {
+      "id": "notturno-indiano",
+      "title": "Notturno indiano",
+      "author": "Antonio Tabucchi"
+    },
+    {
+      "id": "gli-anelli-di-saturno",
+      "title": "Gli anelli di Saturno",
+      "author": "W.G. Sebald"
+    },
+    {
+      "id": "austerlitz",
+      "title": "Austerlitz",
+      "author": "W.G. Sebald"
+    },
+    {
+      "id": "gita-al-faro",
+      "title": "Gita al faro",
+      "author": "Penelope Fitzgerald"
+    },
+    {
+      "id": "le-radici-del-cielo",
+      "title": "Le radici del cielo",
+      "author": "Romain Gary"
+    },
+    {
+      "id": "la-promessa",
+      "title": "La promessa",
+      "author": "Friedrich Dürrenmatt"
+    },
+    {
+      "id": "il-giudice-e-il-suo-boia",
+      "title": "Il giudice e il suo boia",
+      "author": "Friedrich Dürrenmatt"
+    },
+    {
+      "id": "il-buio-fuori",
+      "title": "Il buio fuori",
+      "author": "Cormac McCarthy"
+    },
+    {
+      "id": "meridiano-di-sangue",
+      "title": "Meridiano di sangue",
+      "author": "Cormac McCarthy"
+    },
+    {
+      "id": "non-e-un-paese-per-vecchi",
+      "title": "Non è un paese per vecchi",
+      "author": "Cormac McCarthy"
+    },
+    {
+      "id": "il-colore-viola",
+      "title": "Il colore viola",
+      "author": "Alice Walker"
+    },
+    {
+      "id": "i-loro-occhi-guardavano-dio",
+      "title": "I loro occhi guardavano Dio",
+      "author": "Zora Neale Hurston"
+    },
+    {
+      "id": "ragazzo-negro",
+      "title": "Ragazzo negro",
+      "author": "Richard Wright"
+    },
+    {
+      "id": "la-strada-per-wigan-pier",
+      "title": "La strada per Wigan Pier",
+      "author": "George Orwell"
+    },
+    {
+      "id": "senza-destino",
+      "title": "Senza destino",
+      "author": "Imre Kertész"
+    },
+    {
+      "id": "il-pianista",
+      "title": "Il pianista",
+      "author": "Władysław Szpilman"
+    },
+    {
+      "id": "il-bambino-con-il-pigiama-a-righe",
+      "title": "Il bambino con il pigiama a righe",
+      "author": "John Boyne"
+    },
+    {
+      "id": "il-libro-del-riso-e-delloblio",
+      "title": "Il libro del riso e dell'oblio",
+      "author": "Patrick Modiano"
+    },
+    {
+      "id": "dora-bruder",
+      "title": "Dora Bruder",
+      "author": "Patrick Modiano"
+    },
+    {
+      "id": "leleganza-del-riccio",
+      "title": "L'eleganza del riccio",
+      "author": "Muriel Barbery"
+    },
+    {
+      "id": "il-mondo-di-sofia",
+      "title": "Il mondo di Sofia",
+      "author": "Jostein Gaarder"
+    },
+    {
+      "id": "lalchimista",
+      "title": "L'alchimista",
+      "author": "Paulo Coelho"
+    },
+    {
+      "id": "conversazione-nella-cattedrale",
+      "title": "Conversazione nella Cattedrale",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "id": "la-citta-e-i-cani",
+      "title": "La città e i cani",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "id": "il-signor-presidente",
+      "title": "Il Signor Presidente",
+      "author": "Miguel Ángel Asturias"
+    },
+    {
+      "id": "il-llano-in-fiamme",
+      "title": "Il llano in fiamme",
+      "author": "Juan Rulfo"
+    },
+    {
+      "id": "pedro-paramo",
+      "title": "Pedro Páramo",
+      "author": "Juan Rulfo"
+    },
+    {
+      "id": "come-lacqua-per-il-cioccolato",
+      "title": "Come l'acqua per il cioccolato",
+      "author": "Laura Esquivel"
+    },
+    {
+      "id": "la-casa-degli-spiriti",
+      "title": "La casa degli spiriti",
+      "author": "Isabel Allende"
+    },
+    {
+      "id": "il-generale-nel-suo-labirinto",
+      "title": "Il generale nel suo labirinto",
+      "author": "Gabriel García Márquez"
+    },
+    {
+      "id": "lamore-ai-tempi-del-colera",
+      "title": "L'amore ai tempi del colera",
+      "author": "Gabriel García Márquez"
+    },
+    {
+      "id": "il-tunnel",
+      "title": "Il tunnel",
+      "author": "Ernesto Sabato"
+    },
+    {
+      "id": "finzioni",
+      "title": "Finzioni",
+      "author": "Jorge Luis Borges"
+    },
+    {
+      "id": "laleph",
+      "title": "L'Aleph",
+      "author": "Jorge Luis Borges"
+    },
+    {
+      "id": "i-detective-selvaggi",
+      "title": "I detective selvaggi",
+      "author": "Roberto Bolaño"
+    },
+    {
+      "id": "2666",
+      "title": "2666",
+      "author": "Roberto Bolaño"
+    },
+    {
+      "id": "il-cappotto",
+      "title": "Il cappotto",
+      "author": "Nikolaj Gogol"
+    },
+    {
+      "id": "una-storia-semplice",
+      "title": "Una storia semplice",
+      "author": "Gustave Flaubert"
+    },
+    {
+      "id": "morte-a-venezia",
+      "title": "Morte a Venezia",
+      "author": "Thomas Mann"
+    },
+    {
+      "id": "le-onde",
+      "title": "Le onde",
+      "author": "Virginia Woolf"
+    },
+    {
+      "id": "la-stanza-di-jacob",
+      "title": "La stanza di Jacob",
+      "author": "Virginia Woolf"
+    },
+    {
+      "id": "viaggio-al-termine-della-notte",
+      "title": "Viaggio al termine della notte",
+      "author": "Louis-Ferdinand Céline"
+    },
+    {
+      "id": "aspettando-godot",
+      "title": "Aspettando Godot",
+      "author": "Samuel Beckett"
+    },
+    {
+      "id": "molloy",
+      "title": "Molloy",
+      "author": "Samuel Beckett"
+    },
+    {
+      "id": "la-vita-e-le-opinioni-di-tristram-shandy",
+      "title": "La vita e le opinioni di Tristram Shandy",
+      "author": "Laurence Sterne"
+    },
+    {
+      "id": "tom-jones",
+      "title": "Tom Jones",
+      "author": "Henry Fielding"
+    },
+    {
+      "id": "moll-flanders",
+      "title": "Moll Flanders",
+      "author": "Daniel Defoe"
+    },
+    {
+      "id": "robinson-crusoe",
+      "title": "Robinson Crusoe",
+      "author": "Daniel Defoe"
+    },
+    {
+      "id": "i-viaggi-di-gulliver",
+      "title": "I viaggi di Gulliver",
+      "author": "Jonathan Swift"
+    },
+    {
+      "id": "ritratto-di-signora",
+      "title": "Ritratto di signora",
+      "author": "Henry James"
+    },
+    {
+      "id": "il-giro-di-vite",
+      "title": "Il giro di vite",
+      "author": "Henry James"
+    },
+    {
+      "id": "lisola-del-tesoro",
+      "title": "L'isola del tesoro",
+      "author": "Robert Louis Stevenson"
+    },
+    {
+      "id": "lo-strano-caso-del-dottor-jekyll-e-del-signor-hyde",
+      "title": "Lo strano caso del dottor Jekyll e del signor Hyde",
+      "author": "Robert Louis Stevenson"
+    },
+    {
+      "id": "il-richiamo-di-cthulhu",
+      "title": "Il richiamo di Cthulhu",
+      "author": "H.P. Lovecraft"
+    },
+    {
+      "id": "dracula",
+      "title": "Dracula",
+      "author": "Bram Stoker"
+    },
+    {
+      "id": "il-mulino-sulla-floss",
+      "title": "Il mulino sulla Floss",
+      "author": "George Eliot"
+    },
+    {
+      "id": "tess-dei-durbervilles",
+      "title": "Tess dei d'Urbervilles",
+      "author": "Thomas Hardy"
+    },
+    {
+      "id": "via-col-vento",
+      "title": "Via col vento",
+      "author": "Margaret Mitchell"
+    },
+    {
+      "id": "il-cercatore-di-tracce",
+      "title": "Il cercatore di tracce",
+      "author": "Imre Kertész"
+    },
+    {
+      "id": "cats-eye",
+      "title": "Cat's Eye",
+      "author": "Margaret Atwood"
+    },
+    {
+      "id": "il-racconto-dellancella",
+      "title": "Il racconto dell'ancella",
+      "author": "Margaret Atwood"
+    },
+    {
+      "id": "denti-bianchi",
+      "title": "Denti bianchi",
+      "author": "Zadie Smith"
+    },
+    {
+      "id": "espiazione",
+      "title": "Espiazione",
+      "author": "Ian McEwan"
+    },
+    {
+      "id": "sabato",
+      "title": "Sabato",
+      "author": "Ian McEwan"
+    },
+    {
+      "id": "non-lasciarmi",
+      "title": "Non lasciarmi",
+      "author": "Kazuo Ishiguro"
+    },
+    {
+      "id": "quel-che-resta-del-giorno",
+      "title": "Quel che resta del giorno",
+      "author": "Kazuo Ishiguro"
+    },
+    {
+      "id": "amsterdam",
+      "title": "Amsterdam",
+      "author": "Ian McEwan"
+    },
+    {
+      "id": "palazzo-yacoubian",
+      "title": "Palazzo Yacoubian",
+      "author": "Alaa Al Aswany"
+    },
+    {
+      "id": "le-mille-e-una-notte",
+      "title": "Le mille e una notte",
+      "author": "Anonimo"
+    },
+    {
+      "id": "rosshalde",
+      "title": "Rosshalde",
+      "author": "Hermann Hesse"
+    },
+    {
+      "id": "gargantua-e-pantagruele",
+      "title": "Gargantua e Pantagruele",
+      "author": "François Rabelais"
+    },
+    {
+      "id": "don-chisciotte-della-mancia",
+      "title": "Don Chisciotte della Mancia",
+      "author": "Miguel de Cervantes"
+    },
+    {
+      "id": "la-celestina",
+      "title": "La Celestina",
+      "author": "Fernando de Rojas"
+    },
+    {
+      "id": "lazarillo-de-tormes",
+      "title": "Lazarillo de Tormes",
+      "author": "Anonimo"
+    },
+    {
+      "id": "faust",
+      "title": "Faust",
+      "author": "Johann Wolfgang von Goethe"
+    },
+    {
+      "id": "i-dolori-del-giovane-werther",
+      "title": "I dolori del giovane Werther",
+      "author": "Johann Wolfgang von Goethe"
+    },
+    {
+      "id": "la-saga-di-njall",
+      "title": "La saga di Njáll",
+      "author": "Anonimo"
+    },
+    {
+      "id": "fame",
+      "title": "Fame",
+      "author": "Knut Hamsun"
+    },
+    {
+      "id": "pan",
+      "title": "Pan",
+      "author": "Knut Hamsun"
+    },
+    {
+      "id": "la-signorina-julie",
+      "title": "La signorina Julie",
+      "author": "August Strindberg"
+    },
+    {
+      "id": "la-camera-rossa",
+      "title": "La camera rossa",
+      "author": "August Strindberg"
+    },
+    {
+      "id": "la-storia-di-gosta-berlings",
+      "title": "La storia di Gösta Berlings",
+      "author": "Selma Lagerlöf"
+    },
+    {
+      "id": "kristin-lavransdatter",
+      "title": "Kristin Lavransdatter",
+      "author": "Sigrid Undset"
+    },
+    {
+      "id": "luomo-senza-qualita",
+      "title": "L'uomo senza qualità",
+      "author": "Robert Musil"
+    },
+    {
+      "id": "la-marcia-di-radetzky",
+      "title": "La marcia di Radetzky",
+      "author": "Joseph Roth"
+    },
+    {
+      "id": "giobbe",
+      "title": "Giobbe",
+      "author": "Joseph Roth"
+    },
+    {
+      "id": "le-tribulazioni-del-giovane-torless",
+      "title": "Le tribulazioni del giovane Törless",
+      "author": "Robert Musil"
+    },
+    {
+      "id": "sotto-la-ruota",
+      "title": "Sotto la ruota",
+      "author": "Hermann Hesse"
+    },
+    {
+      "id": "il-gabbiano-jonathan-livingston",
+      "title": "Il gabbiano Jonathan Livingston",
+      "author": "Richard Bach"
+    },
+    {
+      "id": "il-cuore-e-un-cacciatore-solitario",
+      "title": "Il cuore è un cacciatore solitario",
+      "author": "Carson McCullers"
+    },
+    {
+      "id": "riflessi-in-un-occhio-dorato",
+      "title": "Riflessi in un occhio dorato",
+      "author": "Carson McCullers"
+    },
+    {
+      "id": "timore-e-tremore",
+      "title": "Timore e tremore",
+      "author": "Søren Kierkegaard"
+    },
+    {
+      "id": "gli-spettri",
+      "title": "Gli spettri",
+      "author": "Henrik Ibsen"
+    },
+    {
+      "id": "peer-gynt",
+      "title": "Peer Gynt",
+      "author": "Henrik Ibsen"
+    },
+    {
+      "id": "il-cuore-di-tenebra",
+      "title": "Il cuore di tenebra",
+      "author": "Joseph Conrad"
+    },
+    {
+      "id": "lord-jim",
+      "title": "Lord Jim",
+      "author": "Joseph Conrad"
+    },
+    {
+      "id": "nostromo",
+      "title": "Nostromo",
+      "author": "Joseph Conrad"
+    },
+    {
+      "id": "il-crollo",
+      "title": "Il crollo",
+      "author": "Chinua Achebe"
+    },
+    {
+      "id": "le-frecce-di-dio",
+      "title": "Le frecce di Dio",
+      "author": "Chinua Achebe"
+    },
+    {
+      "id": "un-grano-di-frumento",
+      "title": "Un grano di frumento",
+      "author": "Ngũgĩ wa Thiong'o"
+    },
+    {
+      "id": "il-dio-degli-insetti-striduli",
+      "title": "Il dio degli insetti striduli",
+      "author": "Wole Soyinka"
+    },
+    {
+      "id": "il-conservatore",
+      "title": "Il conservatore",
+      "author": "Nadine Gordimer"
+    },
+    {
+      "id": "vergogna",
+      "title": "Vergogna",
+      "author": "J.M. Coetzee"
+    },
+    {
+      "id": "foe",
+      "title": "Foe",
+      "author": "J.M. Coetzee"
+    },
+    {
+      "id": "agosto-di-fuoco",
+      "title": "Agosto di fuoco",
+      "author": "Mo Yan"
+    },
+    {
+      "id": "le-rane",
+      "title": "Le rane",
+      "author": "Mo Yan"
+    },
+    {
+      "id": "il-sogno-della-camera-rossa",
+      "title": "Il sogno della camera rossa",
+      "author": "Cao Xueqin"
+    },
+    {
+      "id": "grida",
+      "title": "Grida",
+      "author": "Lu Xun"
+    },
+    {
+      "id": "la-trilogia-del-cairo-tra-i-due-palazzi",
+      "title": "La trilogia del Cairo: Tra i due palazzi",
+      "author": "Naguib Mahfouz"
+    },
+    {
+      "id": "vicolo-del-mortaio",
+      "title": "Vicolo del mortaio",
+      "author": "Naguib Mahfouz"
+    },
+    {
+      "id": "le-avventure-di-augie-march",
+      "title": "Le avventure di Augie March",
+      "author": "Saul Bellow"
+    },
+    {
+      "id": "herzog",
+      "title": "Herzog",
+      "author": "Saul Bellow"
+    },
+    {
+      "id": "il-dono",
+      "title": "Il dono",
+      "author": "Vladimir Nabokov"
+    },
+    {
+      "id": "i-demoni",
+      "title": "I demoni",
+      "author": "Fjodor Dostoevskij"
+    },
+    {
+      "id": "nebbia",
+      "title": "Nebbia",
+      "author": "Miguel de Unamuno"
+    },
+    {
+      "id": "il-libro-dellinquietudine",
+      "title": "Il libro dell'inquietudine",
+      "author": "Fernando Pessoa"
+    },
+    {
+      "id": "il-marinaio",
+      "title": "Il marinaio",
+      "author": "Fernando Pessoa"
+    },
+    {
+      "id": "la-signorina",
+      "title": "La signorina",
+      "author": "Ivo Andrić"
+    },
+    {
+      "id": "il-ponte-sulla-drina",
+      "title": "Il ponte sulla Drina",
+      "author": "Ivo Andrić"
+    },
+    {
+      "id": "max-havelaar",
+      "title": "Max Havelaar",
+      "author": "Multatuli"
+    },
+    {
+      "id": "il-rituale",
+      "title": "Il rituale",
+      "author": "Cees Nooteboom"
+    },
+    {
+      "id": "le-botteghe-color-cannella",
+      "title": "Le botteghe color cannella",
+      "author": "Bruno Schulz"
+    },
+    {
+      "id": "ferdydurke",
+      "title": "Ferdydurke",
+      "author": "Witold Gombrowicz"
+    },
+    {
+      "id": "cosmo",
+      "title": "Cosmo",
+      "author": "Witold Gombrowicz"
+    },
+    {
+      "id": "la-mente-prigioniera",
+      "title": "La mente prigioniera",
+      "author": "Czesław Miłosz"
+    },
+    {
+      "id": "ho-servito-il-re-dinghilterra",
+      "title": "Ho servito il re d'Inghilterra",
+      "author": "Bohumil Hrabal"
+    },
+    {
+      "id": "treni-strettamente-sorvegliati",
+      "title": "Treni strettamente sorvegliati",
+      "author": "Bohumil Hrabal"
+    },
+    {
+      "id": "r-u-r",
+      "title": "R.U.R.",
+      "author": "Karel Čapek"
+    },
+    {
+      "id": "la-guerra-delle-salamandre",
+      "title": "La guerra delle salamandre",
+      "author": "Karel Čapek"
+    },
+    {
+      "id": "il-libro-dellestate",
+      "title": "Il libro dell'estate",
+      "author": "Tove Jansson"
+    },
+    {
+      "id": "il-palazzo-di-ghiaccio",
+      "title": "Il palazzo di ghiaccio",
+      "author": "Tarjei Vesaas"
+    },
+    {
+      "id": "voss",
+      "title": "Voss",
+      "author": "Patrick White"
+    },
+    {
+      "id": "oscar-e-lucinda",
+      "title": "Oscar e Lucinda",
+      "author": "Peter Carey"
+    },
+    {
+      "id": "cloudstreet",
+      "title": "Cloudstreet",
+      "author": "Tim Winton"
+    },
+    {
+      "id": "zorba-il-greco",
+      "title": "Zorba il greco",
+      "author": "Nikos Kazantzakis"
+    },
+    {
+      "id": "lultima-tentazione",
+      "title": "L'ultima tentazione",
+      "author": "Nikos Kazantzakis"
+    },
+    {
+      "id": "passaggio-in-india",
+      "title": "Passaggio in India",
+      "author": "E.M. Forster"
+    },
+    {
+      "id": "camera-con-vista",
+      "title": "Camera con vista",
+      "author": "E.M. Forster"
+    },
+    {
+      "id": "lamante-di-lady-chatterley",
+      "title": "L'amante di Lady Chatterley",
+      "author": "D.H. Lawrence"
+    },
+    {
+      "id": "figli-e-amanti",
+      "title": "Figli e amanti",
+      "author": "D.H. Lawrence"
+    },
+    {
+      "id": "stiller",
+      "title": "Stiller",
+      "author": "Max Frisch"
+    },
+    {
+      "id": "homo-faber",
+      "title": "Homo Faber",
+      "author": "Max Frisch"
+    },
+    {
+      "id": "stupore-e-tremori",
+      "title": "Stupore e tremori",
+      "author": "Amélie Nothomb"
+    },
+    {
+      "id": "leta-dellinnocenza",
+      "title": "L'età dell'innocenza",
+      "author": "Edith Wharton"
+    },
+    {
+      "id": "la-casa-della-gioia",
+      "title": "La casa della gioia",
+      "author": "Edith Wharton"
+    },
+    {
+      "id": "sister-carrie",
+      "title": "Sister Carrie",
+      "author": "Theodore Dreiser"
+    },
+    {
+      "id": "babbitt",
+      "title": "Babbitt",
+      "author": "Sinclair Lewis"
+    },
+    {
+      "id": "corri-coniglio",
+      "title": "Corri, coniglio",
+      "author": "John Updike"
+    },
+    {
+      "id": "manhattan-transfer",
+      "title": "Manhattan Transfer",
+      "author": "John Dos Passos"
+    },
+    {
+      "id": "la-ferrovia-sotterranea",
+      "title": "La ferrovia sotterranea",
+      "author": "Colson Whitehead"
+    },
+    {
+      "id": "la-stanza-di-giovanni",
+      "title": "La stanza di Giovanni",
+      "author": "James Baldwin"
+    },
+    {
+      "id": "uomo-invisibile",
+      "title": "Uomo invisibile",
+      "author": "Ralph Ellison"
+    },
+    {
+      "id": "la-breve-e-favolosa-vita-di-oscar-wao",
+      "title": "La breve e favolosa vita di Oscar Wao",
+      "author": "Junot Díaz"
+    },
+    {
+      "id": "i-sette-pazzi",
+      "title": "I sette pazzi",
+      "author": "Roberto Arlt"
+    },
+    {
+      "id": "io-il-supremo",
+      "title": "Io, il Supremo",
+      "author": "Augusto Roa Bastos"
+    },
+    {
+      "id": "la-passione-secondo-g-h",
+      "title": "La passione secondo G.H.",
+      "author": "Clarice Lispector"
+    },
+    {
+      "id": "lora-della-stella",
+      "title": "L'ora della stella",
+      "author": "Clarice Lispector"
+    },
+    {
+      "id": "terra-sonnambula",
+      "title": "Terra sonnambula",
+      "author": "Mia Couto"
+    },
+    {
+      "id": "la-strada-affamata",
+      "title": "La strada affamata",
+      "author": "Ben Okri"
+    },
+    {
+      "id": "i-ricordi-del-futuro",
+      "title": "I ricordi del futuro",
+      "author": "Elena Garro"
+    },
+    {
+      "id": "la-sinfonia-pastorale",
+      "title": "La sinfonia pastorale",
+      "author": "André Gide"
+    },
+    {
+      "id": "limmoralista",
+      "title": "L'immoralista",
+      "author": "André Gide"
+    },
+    {
+      "id": "i-vagabondi",
+      "title": "I vagabondi",
+      "author": "Olga Tokarczuk"
+    },
+    {
+      "id": "lamico-ritrovato",
+      "title": "L'amico ritrovato",
+      "author": "Fred Uhlman"
+    },
+    {
+      "id": "confessione-di-una-maschera",
+      "title": "Confessione di una maschera",
+      "author": "Yukio Mishima"
+    },
+    {
+      "id": "il-padiglione-doro",
+      "title": "Il padiglione d'oro",
+      "author": "Yukio Mishima"
+    },
+    {
+      "id": "una-questione-personale",
+      "title": "Una questione personale",
+      "author": "Kenzaburo Oe"
+    },
+    {
+      "id": "neve-sottile",
+      "title": "Neve sottile",
+      "author": "Jun'ichiro Tanizaki"
+    },
+    {
+      "id": "lo-squalificato",
+      "title": "Lo squalificato",
+      "author": "Osamu Dazai"
+    },
+    {
+      "id": "la-civetta-cieca",
+      "title": "La civetta cieca",
+      "author": "Sadegh Hedayat"
+    },
+    {
+      "id": "piangi-amato-paese",
+      "title": "Piangi, amato paese",
+      "author": "Alan Paton"
+    },
+    {
+      "id": "la-pianista",
+      "title": "La pianista",
+      "author": "Elfriede Jelinek"
+    },
+    {
+      "id": "correzione",
+      "title": "Correzione",
+      "author": "Thomas Bernhard"
+    },
+    {
+      "id": "langoscia-del-portiere",
+      "title": "L'angoscia del portiere",
+      "author": "Peter Handke"
+    },
+    {
+      "id": "malina",
+      "title": "Malina",
+      "author": "Ingeborg Bachmann"
+    },
+    {
+      "id": "lettera-da-una-sconosciuta",
+      "title": "Lettera da una sconosciuta",
+      "author": "Stefan Zweig"
+    },
+    {
+      "id": "il-mondo-di-ieri",
+      "title": "Il mondo di ieri",
+      "author": "Stefan Zweig"
+    },
+    {
+      "id": "opinioni-di-un-clown",
+      "title": "Opinioni di un clown",
+      "author": "Heinrich Böll"
+    },
+    {
+      "id": "la-morte-di-artemio-cruz",
+      "title": "La morte di Artemio Cruz",
+      "author": "Carlos Fuentes"
+    },
+    {
+      "id": "il-bacio-della-donna-ragno",
+      "title": "Il bacio della donna ragno",
+      "author": "Manuel Puig"
+    },
+    {
+      "id": "losceno-uccello-della-notte",
+      "title": "L'osceno uccello della notte",
+      "author": "José Donoso"
+    },
+    {
+      "id": "gabriella-garofano-e-cannella",
+      "title": "Gabriella, garofano e cannella",
+      "author": "Jorge Amado"
+    },
+    {
+      "id": "cecita",
+      "title": "Cecità",
+      "author": "José Saramago"
+    },
+    {
+      "id": "il-memoriale-del-convento",
+      "title": "Il memoriale del convento",
+      "author": "José Saramago"
+    },
+    {
+      "id": "le-vite-delle-donne",
+      "title": "Le vite delle donne",
+      "author": "Alice Munro"
+    },
+    {
+      "id": "fuga",
+      "title": "Fuga",
+      "author": "Alice Munro"
+    },
+    {
+      "id": "il-paziente-inglese",
+      "title": "Il paziente inglese",
+      "author": "Michael Ondaatje"
+    },
+    {
+      "id": "il-placido-don",
+      "title": "Il placido Don",
+      "author": "Mikhail Sholokhov"
+    },
+    {
+      "id": "il-pozzo",
+      "title": "Il pozzo",
+      "author": "Andrei Platonov"
+    },
+    {
+      "id": "vicolo-dei-tigli",
+      "title": "Vicolo dei tigli",
+      "author": "Ivan Bunin"
+    },
+    {
+      "id": "il-duello",
+      "title": "Il duello",
+      "author": "Anton Chekhov"
+    },
+    {
+      "id": "gora",
+      "title": "Gora",
+      "author": "Rabindranath Tagore"
+    },
+    {
+      "id": "la-casa-e-il-mondo",
+      "title": "La casa e il mondo",
+      "author": "Rabindranath Tagore"
+    },
+    {
+      "id": "un-uomo-adatto",
+      "title": "Un uomo adatto",
+      "author": "Vikram Seth"
+    },
+    {
+      "id": "le-linee-dombra",
+      "title": "Le linee d'ombra",
+      "author": "Amitav Ghosh"
+    },
+    {
+      "id": "la-vagabonda",
+      "title": "La vagabonda",
+      "author": "Colette"
+    },
+    {
+      "id": "i-soli-delle-indipendenze",
+      "title": "I soli delle indipendenze",
+      "author": "Ahmadou Kourouma"
+    },
+    {
+      "id": "una-cosi-lunga-lettera",
+      "title": "Una così lunga lettera",
+      "author": "Mariama Bâ"
+    },
+    {
+      "id": "il-profeta",
+      "title": "Il profeta",
+      "author": "Kahlil Gibran"
+    },
+    {
+      "id": "la-principessa-di-cleves",
+      "title": "La principessa di Clèves",
+      "author": "Madame de La Fayette"
+    },
+    {
+      "id": "il-grande-meaulnes",
+      "title": "Il grande Meaulnes",
+      "author": "Alain-Fournier"
+    },
+    {
+      "id": "leone-lafricano",
+      "title": "Leone l'africano",
+      "author": "Amin Maalouf"
+    },
+    {
+      "id": "le-avventure-di-pinocchio",
+      "title": "Le avventure di Pinocchio",
+      "author": "Carlo Collodi"
+    },
+    {
+      "id": "sotto-il-vulcano",
+      "title": "Sotto il vulcano",
+      "author": "Malcolm Lowry"
+    },
+    {
+      "id": "il-mare-il-mare",
+      "title": "Il mare, il mare",
+      "author": "Iris Murdoch"
+    },
+    {
+      "id": "my-antonia",
+      "title": "My Ántonia",
+      "author": "Willa Cather"
+    },
+    {
+      "id": "manon-lescaut",
+      "title": "Manon Lescaut",
+      "author": "Abbé Prévost"
+    },
+    {
+      "id": "il-diavolo-in-corpo",
+      "title": "Il diavolo in corpo",
+      "author": "Raymond Radiguet"
+    },
+    {
+      "id": "un-anno-sullaltipiano",
+      "title": "Un anno sull'altipiano",
+      "author": "Emilio Lussu"
+    },
+    {
+      "id": "i-giorni-di-birmingham",
+      "title": "I giorni di Birmingham",
+      "author": "William Maxwell"
+    },
+    {
+      "id": "il-sangue-meridiano",
+      "title": "Il sangue meridiano",
+      "author": "Sherwood Anderson"
+    },
+    {
+      "id": "racconti-dellimpossibile",
+      "title": "Racconti dell'impossibile",
+      "author": "Ambrose Bierce"
+    },
+    {
+      "id": "il-risveglio",
+      "title": "Il risveglio",
+      "author": "Kate Chopin"
+    },
+    {
+      "id": "ethan-frome",
+      "title": "Ethan Frome",
+      "author": "Edith Wharton"
+    },
+    {
+      "id": "la-monaca",
+      "title": "La monaca",
+      "author": "Denis Diderot"
+    },
+    {
+      "id": "adolphe",
+      "title": "Adolphe",
+      "author": "Benjamin Constant"
+    },
+    {
+      "id": "eugenie-grandet",
+      "title": "Eugénie Grandet",
+      "author": "Honoré de Balzac"
+    },
+    {
+      "id": "papa-goriot",
+      "title": "Papà Goriot",
+      "author": "Honoré de Balzac"
+    },
+    {
+      "id": "illusioni-perdute",
+      "title": "Illusioni perdute",
+      "author": "Honoré de Balzac"
+    },
+    {
+      "id": "la-certosa-di-parma",
+      "title": "La Certosa di Parma",
+      "author": "Stendhal"
+    },
+    {
+      "id": "le-relazioni-pericolose",
+      "title": "Le relazioni pericolose",
+      "author": "Pierre Choderlos de Laclos"
+    },
+    {
+      "id": "paul-e-virginia",
+      "title": "Paul e Virginia",
+      "author": "Bernardin de Saint-Pierre"
+    },
+    {
+      "id": "le-confessioni",
+      "title": "Le confessioni",
+      "author": "Jean-Jacques Rousseau"
+    },
+    {
+      "id": "nana",
+      "title": "Nana",
+      "author": "Émile Zola"
+    },
+    {
+      "id": "bel-ami",
+      "title": "Bel-Ami",
+      "author": "Guy de Maupassant"
+    },
+    {
+      "id": "canne-al-vento",
+      "title": "Canne al vento",
+      "author": "Grazia Deledda"
+    },
+    {
+      "id": "elias-portolu",
+      "title": "Elias Portolu",
+      "author": "Grazia Deledda"
+    },
+    {
+      "id": "il-podere",
+      "title": "Il podere",
+      "author": "Federigo Tozzi"
+    },
+    {
+      "id": "con-gli-occhi-chiusi",
+      "title": "Con gli occhi chiusi",
+      "author": "Federigo Tozzi"
+    },
+    {
+      "id": "le-confessioni-di-un-italiano",
+      "title": "Le confessioni di un italiano",
+      "author": "Ippolito Nievo"
+    },
+    {
+      "id": "la-coscienza-di-un-uomo",
+      "title": "La coscienza di un uomo",
+      "author": "Aldo Palazzeschi"
+    },
+    {
+      "id": "il-giardino-dei-ciliegi",
+      "title": "Il giardino dei ciliegi",
+      "author": "Anton Chekhov"
+    },
+    {
+      "id": "zio-vanja",
+      "title": "Zio Vanja",
+      "author": "Anton Chekhov"
+    },
+    {
+      "id": "oblomov",
+      "title": "Oblomov",
+      "author": "Ivan Goncharov"
+    },
+    {
+      "id": "un-eroe-del-nostro-tempo",
+      "title": "Un eroe del nostro tempo",
+      "author": "Mikhail Lermontov"
+    },
+    {
+      "id": "resurrezione",
+      "title": "Resurrezione",
+      "author": "Lev Tolstoj"
+    },
+    {
+      "id": "il-mastino-dei-baskerville",
+      "title": "Il mastino dei Baskerville",
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "id": "il-lungo-addio",
+      "title": "Il lungo addio",
+      "author": "Raymond Chandler"
+    },
+    {
+      "id": "il-falcone-maltese",
+      "title": "Il falcone maltese",
+      "author": "Dashiell Hammett"
+    },
+    {
+      "id": "dieci-piccoli-indiani",
+      "title": "Dieci piccoli indiani",
+      "author": "Agatha Christie"
+    },
+    {
+      "id": "il-grande-sonno",
+      "title": "Il grande sonno",
+      "author": "Raymond Chandler"
+    },
+    {
+      "id": "rebecca",
+      "title": "Rebecca",
+      "author": "Daphne du Maurier"
+    },
+    {
+      "id": "linquilina-di-wildfell-hall",
+      "title": "L'inquilina di Wildfell Hall",
+      "author": "Anne Brontë"
+    },
+    {
+      "id": "nord-e-sud",
+      "title": "Nord e Sud",
+      "author": "Elizabeth Gaskell"
+    },
+    {
+      "id": "barry-lyndon",
+      "title": "Barry Lyndon",
+      "author": "William Makepeace Thackeray"
+    },
+    {
+      "id": "silas-marner",
+      "title": "Silas Marner",
+      "author": "George Eliot"
+    },
+    {
+      "id": "daniel-deronda",
+      "title": "Daniel Deronda",
+      "author": "George Eliot"
+    },
+    {
+      "id": "ritratto-dellartista-da-giovane",
+      "title": "Ritratto dell'artista da giovane",
+      "author": "James Joyce"
+    },
+    {
+      "id": "lidiota",
+      "title": "L'idiota",
+      "author": "Fjodor Dostoevskij"
+    },
+    {
+      "id": "piccole-donne",
+      "title": "Piccole donne",
+      "author": "Louisa May Alcott"
+    },
+    {
+      "id": "io-speriamo-che-me-la-cavo",
+      "title": "Io speriamo che me la cavo",
+      "author": "Marcello D'Orta"
+    },
+    {
+      "id": "acque-in-bocca",
+      "title": "Acque in bocca",
+      "author": "Erri De Luca"
+    },
+    {
+      "id": "montedidio",
+      "title": "Montedidio",
+      "author": "Erri De Luca"
+    },
+    {
+      "id": "le-otto-montagne",
+      "title": "Le otto montagne",
+      "author": "Paolo Cognetti"
+    },
+    {
+      "id": "senza-mai-arrivare-in-cima",
+      "title": "Senza mai arrivare in cima",
+      "author": "Paolo Cognetti"
+    },
+    {
+      "id": "io-non-ho-paura",
+      "title": "Io non ho paura",
+      "author": "Niccolò Ammaniti"
+    },
+    {
+      "id": "come-dio-comanda",
+      "title": "Come Dio comanda",
+      "author": "Niccolò Ammaniti"
+    },
+    {
+      "id": "caos-calmo",
+      "title": "Caos calmo",
+      "author": "Sandro Veronesi"
+    },
+    {
+      "id": "il-colibri",
+      "title": "Il colibrì",
+      "author": "Sandro Veronesi"
+    },
+    {
+      "id": "rimini",
+      "title": "Rimini",
+      "author": "Pier Vittorio Tondelli"
+    },
+    {
+      "id": "altri-libertini",
+      "title": "Altri libertini",
+      "author": "Pier Vittorio Tondelli"
+    },
+    {
+      "id": "il-padrone",
+      "title": "Il padrone",
+      "author": "Goffredo Parise"
+    },
+    {
+      "id": "sillabari",
+      "title": "Sillabari",
+      "author": "Goffredo Parise"
+    },
+    {
+      "id": "memoriale",
+      "title": "Memoriale",
+      "author": "Paolo Volponi"
+    },
+    {
+      "id": "il-serpente",
+      "title": "Il serpente",
+      "author": "Luigi Malerba"
+    },
+    {
+      "id": "vita",
+      "title": "Vita",
+      "author": "Melania Mazzucco"
+    },
+    {
+      "id": "un-delitto-donore",
+      "title": "Un delitto d'onore",
+      "author": "Giovanni Arpino"
+    },
+    {
+      "id": "la-babysitter",
+      "title": "La babysitter",
+      "author": "Giovanni Arpino"
+    },
+    {
+      "id": "di-cosa-parliamo-quando-parliamo-damore",
+      "title": "Di cosa parliamo quando parliamo d'amore",
+      "author": "Raymond Carver"
+    },
+    {
+      "id": "cattedrale",
+      "title": "Cattedrale",
+      "author": "Raymond Carver"
+    },
+    {
+      "id": "revolutionary-road",
+      "title": "Revolutionary Road",
+      "author": "Richard Yates"
+    },
+    {
+      "id": "post-office",
+      "title": "Post Office",
+      "author": "Charles Bukowski"
+    },
+    {
+      "id": "factotum",
+      "title": "Factotum",
+      "author": "Charles Bukowski"
+    },
+    {
+      "id": "le-cose-che-portavano",
+      "title": "Le cose che portavano",
+      "author": "Tim O'Brien"
+    },
+    {
+      "id": "un-bravuomo-e-difficile-da-trovare",
+      "title": "Un brav'uomo è difficile da trovare",
+      "author": "Flannery O'Connor"
+    },
+    {
+      "id": "la-saggezza-nel-sangue",
+      "title": "La saggezza nel sangue",
+      "author": "Flannery O'Connor"
+    },
+    {
+      "id": "la-trilogia-di-new-york",
+      "title": "La trilogia di New York",
+      "author": "Paul Auster"
+    },
+    {
+      "id": "un-cuore-cosi-bianco",
+      "title": "Un cuore così bianco",
+      "author": "Javier Marías"
+    },
+    {
+      "id": "gli-emigranti",
+      "title": "Gli emigranti",
+      "author": "W.G. Sebald"
+    },
+    {
+      "id": "vertigini",
+      "title": "Vertigini",
+      "author": "W.G. Sebald"
+    },
+    {
+      "id": "nel-caffe-della-gioventu-perduta",
+      "title": "Nel caffè della gioventù perduta",
+      "author": "Patrick Modiano"
+    },
+    {
+      "id": "rue-des-boutiques-obscures",
+      "title": "Rue des boutiques obscures",
+      "author": "Patrick Modiano"
+    },
+    {
+      "id": "sventura-indifferente",
+      "title": "Sventura indifferente",
+      "author": "Peter Handke"
+    },
+    {
+      "id": "cassandra",
+      "title": "Cassandra",
+      "author": "Christa Wolf"
+    },
+    {
+      "id": "figlio-di-gesu",
+      "title": "Figlio di Gesù",
+      "author": "Denis Johnson"
+    },
+    {
+      "id": "le-vergini-suicide",
+      "title": "Le vergini suicide",
+      "author": "Jeffrey Eugenides"
+    },
+    {
+      "id": "loro",
+      "title": "Loro",
+      "author": "Joyce Carol Oates"
+    },
+    {
+      "id": "resistere-non-serve-a-niente",
+      "title": "Resistere non serve a niente",
+      "author": "Walter Siti"
+    },
+    {
+      "id": "la-provincia-addormentata",
+      "title": "La provincia addormentata",
+      "author": "Michele Prisco"
+    },
+    {
+      "id": "il-giorno-della-civetta",
+      "title": "Il giorno della civetta",
+      "author": "Leonardo Sciascia"
+    },
+    {
+      "id": "cronache-di-poveri-amanti",
+      "title": "Cronache di poveri amanti",
+      "author": "Vasco Pratolini"
+    },
+    {
+      "id": "la-ragazza-di-bube",
+      "title": "La ragazza di Bube",
+      "author": "Carlo Cassola"
+    },
+    {
+      "id": "tempo-di-uccidere",
+      "title": "Tempo di uccidere",
+      "author": "Ennio Flaiano"
+    },
+    {
+      "id": "seta",
+      "title": "Seta",
+      "author": "Alessandro Baricco"
+    },
+    {
+      "id": "oceano-mare",
+      "title": "Oceano mare",
+      "author": "Alessandro Baricco"
+    },
+    {
+      "id": "lacci",
+      "title": "Lacci",
+      "author": "Domenico Starnone"
+    },
+    {
+      "id": "il-sorriso-dellignoto-marinaio",
+      "title": "Il sorriso dell'ignoto marinaio",
+      "author": "Vincenzo Consolo"
+    },
+    {
+      "id": "diceria-delluntore",
+      "title": "Diceria dell'untore",
+      "author": "Gesualdo Bufalino"
+    },
+    {
+      "id": "il-mare-non-bagna-napoli",
+      "title": "Il mare non bagna Napoli",
+      "author": "Anna Maria Ortese"
+    },
+    {
+      "id": "danubio",
+      "title": "Danubio",
+      "author": "Claudio Magris"
+    },
+    {
+      "id": "il-male-oscuro",
+      "title": "Il male oscuro",
+      "author": "Giuseppe Berto"
+    },
+    {
+      "id": "il-gelo",
+      "title": "Il gelo",
+      "author": "Romano Bilenchi"
+    },
+    {
+      "id": "retablo",
+      "title": "Retablo",
+      "author": "Vincenzo Consolo"
+    },
+    {
+      "id": "falconer",
+      "title": "Falconer",
+      "author": "John Cheever"
+    },
+    {
+      "id": "le-storie-di-john-cheever",
+      "title": "Le storie di John Cheever",
+      "author": "John Cheever"
+    },
+    {
+      "id": "lo-scrittore-di-sport",
+      "title": "Lo scrittore di sport",
+      "author": "Richard Ford"
+    },
+    {
+      "id": "ragtime",
+      "title": "Ragtime",
+      "author": "E.L. Doctorow"
+    },
+    {
+      "id": "lezioni-di-respiro",
+      "title": "Lezioni di respiro",
+      "author": "Anne Tyler"
+    },
+    {
+      "id": "olive-kitteridge",
+      "title": "Olive Kitteridge",
+      "author": "Elizabeth Strout"
+    },
+    {
+      "id": "uccelli-damerica",
+      "title": "Uccelli d'America",
+      "author": "Lorrie Moore"
+    },
+    {
+      "id": "avvisi-ai-naviganti",
+      "title": "Avvisi ai naviganti",
+      "author": "Annie Proulx"
+    },
+    {
+      "id": "il-senso-di-una-fine",
+      "title": "Il senso di una fine",
+      "author": "Julian Barnes"
+    },
+    {
+      "id": "il-pappagallo-di-flaubert",
+      "title": "Il pappagallo di Flaubert",
+      "author": "Julian Barnes"
+    },
+    {
+      "id": "arancia-meccanica",
+      "title": "Arancia meccanica",
+      "author": "Anthony Burgess"
+    },
+    {
+      "id": "la-fine-dellavventura",
+      "title": "La fine dell'avventura",
+      "author": "Graham Greene"
+    },
+    {
+      "id": "la-signorina-jean-brodie",
+      "title": "La signorina Jean Brodie",
+      "author": "Muriel Spark"
+    },
+    {
+      "id": "gli-anni",
+      "title": "Gli anni",
+      "author": "Annie Ernaux"
+    },
+    {
+      "id": "memorie-di-adriano",
+      "title": "Memorie di Adriano",
+      "author": "Marguerite Yourcenar"
+    },
+    {
+      "id": "venerdi-o-i-limbi-del-pacifico",
+      "title": "Venerdì o i Limbi del Pacifico",
+      "author": "Michel Tournier"
+    },
+    {
+      "id": "mi-allontano",
+      "title": "Mi allontano",
+      "author": "Jean Echenoz"
+    },
+    {
+      "id": "crematorio",
+      "title": "Crematorio",
+      "author": "Rafael Chirbes"
+    },
+    {
+      "id": "bartleby-e-compagnia",
+      "title": "Bartleby e compagnia",
+      "author": "Enrique Vila-Matas"
+    },
+    {
+      "id": "la-citta-dei-prodigi",
+      "title": "La città dei prodigi",
+      "author": "Eduardo Mendoza"
+    },
+    {
+      "id": "treno-di-panna",
+      "title": "Treno di panna",
+      "author": "Andrea De Carlo"
+    },
+    {
+      "id": "uccelli-da-gabbia-e-da-voliera",
+      "title": "Uccelli da gabbia e da voliera",
+      "author": "Andrea De Carlo"
+    },
+    {
+      "id": "la-miglior-vita",
+      "title": "La miglior vita",
+      "author": "Fulvio Tomizza"
+    },
+    {
+      "id": "i-pretendenti",
+      "title": "I pretendenti",
+      "author": "Marco Lodoli"
+    },
+    {
+      "id": "menzogna-e-sortilegio",
+      "title": "Menzogna e sortilegio",
+      "author": "Elsa Morante"
+    },
+    {
+      "id": "terre-rare",
+      "title": "Terre rare",
+      "author": "Sandro Veronesi"
+    },
+    {
+      "id": "la-lunga-vita-di-marianna-ucria",
+      "title": "La lunga vita di Marianna Ucrìa",
+      "author": "Dacia Maraini"
+    },
+    {
+      "id": "con-me-e-con-gli-alpini",
+      "title": "Con me e con gli alpini",
+      "author": "Piero Jahier"
+    },
+    {
+      "id": "liberta",
+      "title": "Libertà",
+      "author": "Jonathan Franzen"
+    },
+    {
+      "id": "middlesex",
+      "title": "Middlesex",
+      "author": "Jeffrey Eugenides"
+    },
+    {
+      "id": "lo-stesso-mare",
+      "title": "Lo stesso mare",
+      "author": "Jhumpa Lahiri"
+    },
+    {
+      "id": "lincoln-nel-bardo",
+      "title": "Lincoln nel Bardo",
+      "author": "George Saunders"
+    },
+    {
+      "id": "lalbero-della-vita",
+      "title": "L'albero della vita",
+      "author": "Richard Powers"
+    },
+    {
+      "id": "suttree",
+      "title": "Suttree",
+      "author": "Cormac McCarthy"
+    },
+    {
+      "id": "il-gigante-sepolto",
+      "title": "Il gigante sepolto",
+      "author": "Kazuo Ishiguro"
+    },
+    {
+      "id": "lultima-gita",
+      "title": "L'ultima gita",
+      "author": "Graham Swift"
+    },
+    {
+      "id": "lora-del-vero-sentire",
+      "title": "L'ora del vero sentire",
+      "author": "Peter Handke"
+    },
+    {
+      "id": "voglia",
+      "title": "Voglia",
+      "author": "Elfriede Jelinek"
+    },
+    {
+      "id": "misurare-il-mondo",
+      "title": "Misurare il mondo",
+      "author": "Daniel Kehlmann"
+    },
+    {
+      "id": "omon-ra",
+      "title": "Omon Ra",
+      "author": "Viktor Pelevin"
+    },
+    {
+      "id": "la-vita-istruzioni-per-luso",
+      "title": "La vita istruzioni per l'uso",
+      "author": "Georges Perec"
+    },
+    {
+      "id": "zazie-nel-metro",
+      "title": "Zazie nel metrò",
+      "author": "Raymond Queneau"
+    },
+    {
+      "id": "simple-storys",
+      "title": "Simple Storys",
+      "author": "Ingo Schulze"
+    },
+    {
+      "id": "piccole-anime",
+      "title": "Piccole anime",
+      "author": "Louis Couperus"
+    },
+    {
+      "id": "mitistorima",
+      "title": "Mitistòrima",
+      "author": "Giorgos Seferis"
+    },
+    {
+      "id": "la-moglie-della-tigre",
+      "title": "La moglie della tigre",
+      "author": "Téa Obreht"
+    },
+    {
+      "id": "il-museo-dellinnocenza",
+      "title": "Il museo dell'innocenza",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "id": "lattentato",
+      "title": "L'attentato",
+      "author": "Harry Mulisch"
+    },
+    {
+      "id": "la-scoperta-del-cielo",
+      "title": "La scoperta del cielo",
+      "author": "Harry Mulisch"
+    },
+    {
+      "id": "carne-viva",
+      "title": "Carne viva",
+      "author": "Jan Wolkers"
+    },
+    {
+      "id": "le-serate",
+      "title": "Le serate",
+      "author": "Gerard Reve"
+    },
+    {
+      "id": "luovo-doro",
+      "title": "L'uovo d'oro",
+      "author": "Tim Krabbé"
+    },
+    {
+      "id": "il-dolore-del-belgio",
+      "title": "Il dolore del Belgio",
+      "author": "Hugo Claus"
+    },
+    {
+      "id": "la-promessa-dellalba",
+      "title": "La promessa dell'alba",
+      "author": "Romain Gary"
+    },
+    {
+      "id": "le-gomme",
+      "title": "Le gomme",
+      "author": "Alain Robbe-Grillet"
+    },
+    {
+      "id": "la-modificazione",
+      "title": "La modificazione",
+      "author": "Michel Butor"
+    },
+    {
+      "id": "soldati-di-salamina",
+      "title": "Soldati di Salamina",
+      "author": "Javier Cercas"
+    },
+    {
+      "id": "anatomia-di-un-istante",
+      "title": "Anatomia di un istante",
+      "author": "Javier Cercas"
+    },
+    {
+      "id": "il-cuore-ghiacciato",
+      "title": "Il cuore ghiacciato",
+      "author": "Almudena Grandes"
+    },
+    {
+      "id": "storia-abbreviata-della-letteratura-portatile",
+      "title": "Storia abbreviata della letteratura portatile",
+      "author": "Enrique Vila-Matas"
+    },
+    {
+      "id": "guida-il-tuo-aratro-sulle-ossa-dei-morti",
+      "title": "Guida il tuo aratro sulle ossa dei morti",
+      "author": "Olga Tokarczuk"
+    },
+    {
+      "id": "casa-di-giorno-casa-di-notte",
+      "title": "Casa di giorno, casa di notte",
+      "author": "Olga Tokarczuk"
+    },
+    {
+      "id": "una-solitudine-troppo-rumorosa",
+      "title": "Una solitudine troppo rumorosa",
+      "author": "Bohumil Hrabal"
+    },
+    {
+      "id": "bambini-alla-tintoria",
+      "title": "Bambini alla tintoria",
+      "author": "Bohumil Hrabal"
+    },
+    {
+      "id": "memed-il-falco",
+      "title": "Memed il falco",
+      "author": "Yaşar Kemal"
+    },
+    {
+      "id": "il-castello-bianco",
+      "title": "Il castello bianco",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "id": "la-vita-nuova",
+      "title": "La vita nuova",
+      "author": "Orhan Pamuk"
+    },
+    {
+      "id": "i-padri",
+      "title": "I padri",
+      "author": "Sándor Márai"
+    },
+    {
+      "id": "le-braci",
+      "title": "Le braci",
+      "author": "Sándor Márai"
+    },
+    {
+      "id": "il-ministero-del-dolore",
+      "title": "Il ministero del dolore",
+      "author": "Dubravka Ugrešić"
+    },
+    {
+      "id": "il-museo-della-resa-incondizionata",
+      "title": "Il museo della resa incondizionata",
+      "author": "Dubravka Ugrešić"
+    },
+    {
+      "id": "taglio-del-bosco",
+      "title": "Taglio del bosco",
+      "author": "Thomas Bernhard"
+    },
+    {
+      "id": "cemento",
+      "title": "Cemento",
+      "author": "Thomas Bernhard"
+    },
+    {
+      "id": "il-camminatore",
+      "title": "Il camminatore",
+      "author": "Thomas Bernhard"
+    },
+    {
+      "id": "alzati-dalla-terra",
+      "title": "Alzati dalla terra",
+      "author": "José Saramago"
+    },
+    {
+      "id": "lanno-della-morte-di-ricardo-reis",
+      "title": "L'anno della morte di Ricardo Reis",
+      "author": "José Saramago"
+    },
+    {
+      "id": "baldassarre-e-blimunda",
+      "title": "Baldassarre e Blimunda",
+      "author": "José Saramago"
+    },
+    {
+      "id": "il-pipistrello",
+      "title": "Il pipistrello",
+      "author": "Jo Nesbø"
+    },
+    {
+      "id": "uomini-che-odiano-le-donne",
+      "title": "Uomini che odiano le donne",
+      "author": "Stieg Larsson"
+    },
+    {
+      "id": "il-medico-di-corte",
+      "title": "Il medico di corte",
+      "author": "Per Olov Enquist"
+    },
+    {
+      "id": "oneri-e-onori",
+      "title": "Oneri e onori",
+      "author": "Tove Jansson"
+    },
+    {
+      "id": "kaddish-per-il-bambino-non-nato",
+      "title": "Kaddish per il bambino non nato",
+      "author": "Imre Kertész"
+    },
+    {
+      "id": "transit",
+      "title": "Transit",
+      "author": "Anna Seghers"
+    },
+    {
+      "id": "limpiego-del-tempo",
+      "title": "L'impiego del tempo",
+      "author": "Michel Butor"
+    },
+    {
+      "id": "il-sentiero",
+      "title": "Il sentiero",
+      "author": "Miguel Delibes"
+    },
+    {
+      "id": "la-pietra-lunare",
+      "title": "La pietra lunare",
+      "author": "Tommaso Landolfi"
+    },
+    {
+      "id": "sette-storie-gotiche",
+      "title": "Sette storie gotiche",
+      "author": "Karen Blixen"
+    },
+    {
+      "id": "lisola-del-giorno-prima",
+      "title": "L'isola del giorno prima",
+      "author": "Umberto Eco"
+    },
+    {
+      "id": "baudolino",
+      "title": "Baudolino",
+      "author": "Umberto Eco"
+    },
+    {
+      "id": "la-misteriosa-fiamma-della-regina-loana",
+      "title": "La misteriosa fiamma della regina Loana",
+      "author": "Umberto Eco"
+    },
+    {
+      "id": "il-cimitero-di-praga",
+      "title": "Il cimitero di Praga",
+      "author": "Umberto Eco"
+    },
+    {
+      "id": "numero-zero",
+      "title": "Numero zero",
+      "author": "Umberto Eco"
+    },
+    {
+      "id": "terra",
+      "title": "Terra!",
+      "author": "Stefano Benni"
+    },
+    {
+      "id": "il-bar-sotto-il-mare",
+      "title": "Il bar sotto il mare",
+      "author": "Stefano Benni"
+    },
+    {
+      "id": "narratori-delle-pianure",
+      "title": "Narratori delle pianure",
+      "author": "Gianni Celati"
+    },
+    {
+      "id": "la-chimera",
+      "title": "La chimera",
+      "author": "Sebastiano Vassalli"
+    },
+    {
+      "id": "va-dove-ti-porta-il-cuore",
+      "title": "Va' dove ti porta il cuore",
+      "author": "Susanna Tamaro"
+    },
+    {
+      "id": "la-forma-dellacqua",
+      "title": "La forma dell'acqua",
+      "author": "Andrea Camilleri"
+    },
+    {
+      "id": "il-birraio-di-preston",
+      "title": "Il birraio di Preston",
+      "author": "Andrea Camilleri"
+    },
+    {
+      "id": "la-concessione-del-telefono",
+      "title": "La concessione del telefono",
+      "author": "Andrea Camilleri"
+    },
+    {
+      "id": "ti-prendo-e-ti-porto-via",
+      "title": "Ti prendo e ti porto via",
+      "author": "Niccolò Ammaniti"
+    },
+    {
+      "id": "seminario-sulla-gioventu",
+      "title": "Seminario sulla gioventù",
+      "author": "Aldo Busi"
+    },
+    {
+      "id": "il-filo-dellorizzonte",
+      "title": "Il filo dell'orizzonte",
+      "author": "Antonio Tabucchi"
+    },
+    {
+      "id": "requiem",
+      "title": "Requiem",
+      "author": "Antonio Tabucchi"
+    },
+    {
+      "id": "la-ferocia",
+      "title": "La ferocia",
+      "author": "Nicola Lagioia"
+    },
+    {
+      "id": "gomorra",
+      "title": "Gomorra",
+      "author": "Roberto Saviano"
+    },
+    {
+      "id": "romanzo-criminale",
+      "title": "Romanzo criminale",
+      "author": "Giancarlo De Cataldo"
+    },
+    {
+      "id": "accabadora",
+      "title": "Accabadora",
+      "author": "Michela Murgia"
+    },
+    {
+      "id": "larminuta",
+      "title": "L'arminuta",
+      "author": "Donatella Di Pietrantonio"
+    },
+    {
+      "id": "acciaio",
+      "title": "Acciaio",
+      "author": "Silvia Avallone"
+    },
+    {
+      "id": "la-solitudine-dei-numeri-primi",
+      "title": "La solitudine dei numeri primi",
+      "author": "Paolo Giordano"
+    },
+    {
+      "id": "due-vite",
+      "title": "Due vite",
+      "author": "Emanuele Trevi"
+    },
+    {
+      "id": "spatriati",
+      "title": "Spatriati",
+      "author": "Mario Desiati"
+    },
+    {
+      "id": "lacqua-del-lago-non-e-mai-dolce",
+      "title": "L'acqua del lago non è mai dolce",
+      "author": "Giulia Caminito"
+    },
+    {
+      "id": "resto-qui",
+      "title": "Resto qui",
+      "author": "Marco Balzano"
+    },
+    {
+      "id": "prima-di-noi",
+      "title": "Prima di noi",
+      "author": "Giorgio Fontana"
+    },
+    {
+      "id": "jack-frusciante-e-uscito-dal-gruppo",
+      "title": "Jack Frusciante è uscito dal gruppo",
+      "author": "Enrico Brizzi"
+    },
+    {
+      "id": "stabat-mater",
+      "title": "Stabat Mater",
+      "author": "Tiziano Scarpa"
+    },
+    {
+      "id": "addio-fantasmi",
+      "title": "Addio fantasmi",
+      "author": "Nadia Terranova"
+    },
+    {
+      "id": "il-desiderio-di-essere-come-tutti",
+      "title": "Il desiderio di essere come tutti",
+      "author": "Francesco Piccolo"
+    },
+    {
+      "id": "con-le-peggiori-intenzioni",
+      "title": "Con le peggiori intenzioni",
+      "author": "Alessandro Piperno"
+    },
+    {
+      "id": "testimone-inconsapevole",
+      "title": "Testimone inconsapevole",
+      "author": "Gianrico Carofiglio"
+    },
+    {
+      "id": "troppi-paradisi",
+      "title": "Troppi paradisi",
+      "author": "Walter Siti"
+    },
+    {
+      "id": "non-ora-non-qui",
+      "title": "Non ora, non qui",
+      "author": "Erri De Luca"
+    },
+    {
+      "id": "in-nome-della-madre",
+      "title": "In nome della madre",
+      "author": "Erri De Luca"
+    },
+    {
+      "id": "via-gemito",
+      "title": "Via Gemito",
+      "author": "Domenico Starnone"
+    },
+    {
+      "id": "confidenza",
+      "title": "Confidenza",
+      "author": "Domenico Starnone"
+    },
+    {
+      "id": "lamore-molesto",
+      "title": "L'amore molesto",
+      "author": "Elena Ferrante"
+    },
+    {
+      "id": "la-figlia-oscura",
+      "title": "La figlia oscura",
+      "author": "Elena Ferrante"
+    },
+    {
+      "id": "i-giorni-dellabbandono",
+      "title": "I giorni dell'abbandono",
+      "author": "Elena Ferrante"
+    },
+    {
+      "id": "due-di-due",
+      "title": "Due di due",
+      "author": "Andrea De Carlo"
+    },
+    {
+      "id": "castelli-di-rabbia",
+      "title": "Castelli di rabbia",
+      "author": "Alessandro Baricco"
+    },
+    {
+      "id": "city",
+      "title": "City",
+      "author": "Alessandro Baricco"
+    },
+    {
+      "id": "la-scuola-cattolica",
+      "title": "La scuola cattolica",
+      "author": "Edoardo Albinati"
+    },
+    {
+      "id": "un-giorno-perfetto",
+      "title": "Un giorno perfetto",
+      "author": "Melania Mazzucco"
+    },
+    {
+      "id": "la-citta-dei-vivi",
+      "title": "La città dei vivi",
+      "author": "Nicola Lagioia"
+    },
+    {
+      "id": "invernale",
+      "title": "Invernale",
+      "author": "Dario Voltolini"
+    },
+    {
+      "id": "pasto-nudo",
+      "title": "Pasto nudo",
+      "author": "William S. Burroughs"
+    },
+    {
+      "id": "comma-22",
+      "title": "Comma 22",
+      "author": "Joseph Heller"
+    },
+    {
+      "id": "mattatoio-n-5",
+      "title": "Mattatoio n. 5",
+      "author": "Kurt Vonnegut"
+    },
+    {
+      "id": "la-culla-del-gatto",
+      "title": "La culla del gatto",
+      "author": "Kurt Vonnegut"
+    },
+    {
+      "id": "la-campana-di-vetro",
+      "title": "La campana di vetro",
+      "author": "Sylvia Plath"
+    },
+    {
+      "id": "va-e-racconta-al-monte",
+      "title": "Va' e racconta al monte",
+      "author": "James Baldwin"
+    },
+    {
+      "id": "un-altro-mondo",
+      "title": "Un altro mondo",
+      "author": "James Baldwin"
+    },
+    {
+      "id": "lincanto-del-lotto-49",
+      "title": "L'incanto del lotto 49",
+      "author": "Thomas Pynchon"
+    },
+    {
+      "id": "larcobaleno-della-gravita",
+      "title": "L'arcobaleno della gravità",
+      "author": "Thomas Pynchon"
+    },
+    {
+      "id": "rabbit-redux",
+      "title": "Rabbit Redux",
+      "author": "John Updike"
+    },
+    {
+      "id": "la-mano-sinistra-delle-tenebre",
+      "title": "La mano sinistra delle tenebre",
+      "author": "Ursula K. Le Guin"
+    },
+    {
+      "id": "i-reietti-dellaltro-pianeta",
+      "title": "I reietti dell'altro pianeta",
+      "author": "Ursula K. Le Guin"
+    },
+    {
+      "id": "la-canzone-di-salomone",
+      "title": "La canzone di Salomone",
+      "author": "Toni Morrison"
+    },
+    {
+      "id": "gli-occhi-piu-azzurri",
+      "title": "Gli occhi più azzurri",
+      "author": "Toni Morrison"
+    },
+    {
+      "id": "sula",
+      "title": "Sula",
+      "author": "Toni Morrison"
+    },
+    {
+      "id": "il-dono-di-humboldt",
+      "title": "Il dono di Humboldt",
+      "author": "Saul Bellow"
+    },
+    {
+      "id": "henderson-re-della-pioggia",
+      "title": "Henderson re della pioggia",
+      "author": "Saul Bellow"
+    },
+    {
+      "id": "underworld",
+      "title": "Underworld",
+      "author": "Don DeLillo"
+    },
+    {
+      "id": "libra",
+      "title": "Libra",
+      "author": "Don DeLillo"
+    },
+    {
+      "id": "fuoco-pallido",
+      "title": "Fuoco pallido",
+      "author": "Vladimir Nabokov"
+    },
+    {
+      "id": "pnin",
+      "title": "Pnin",
+      "author": "Vladimir Nabokov"
+    },
+    {
+      "id": "il-mondo-secondo-garp",
+      "title": "Il mondo secondo Garp",
+      "author": "John Irving"
+    },
+    {
+      "id": "una-preghiera-per-owen",
+      "title": "Una preghiera per Owen",
+      "author": "John Irving"
+    },
+    {
+      "id": "shining",
+      "title": "Shining",
+      "author": "Stephen King"
+    },
+    {
+      "id": "colazione-con-i-campioni",
+      "title": "Colazione con i campioni",
+      "author": "Kurt Vonnegut"
+    },
+    {
+      "id": "la-scelta-di-sophie",
+      "title": "La scelta di Sophie",
+      "author": "William Styron"
+    },
+    {
+      "id": "il-falo-delle-vanita",
+      "title": "Il falò delle vanità",
+      "author": "Tom Wolfe"
+    },
+    {
+      "id": "la-bibbia-del-veleno",
+      "title": "La Bibbia del veleno",
+      "author": "Barbara Kingsolver"
+    },
+    {
+      "id": "casa-di-foglie",
+      "title": "Casa di foglie",
+      "author": "Mark Z. Danielewski"
+    },
+    {
+      "id": "la-donna-guerriero",
+      "title": "La donna guerriero",
+      "author": "Maxine Hong Kingston"
+    },
+    {
+      "id": "una-lezione-prima-di-morire",
+      "title": "Una lezione prima di morire",
+      "author": "Ernest J. Gaines"
+    },
+    {
+      "id": "la-valle-delleden",
+      "title": "La valle dell'Eden",
+      "author": "John Steinbeck"
+    },
+    {
+      "id": "la-canzone-del-boia",
+      "title": "La canzone del boia",
+      "author": "Norman Mailer"
+    },
+    {
+      "id": "le-ore",
+      "title": "Le ore",
+      "author": "Michael Cunningham"
+    },
+    {
+      "id": "gilead",
+      "title": "Gilead",
+      "author": "Marilynne Robinson"
+    },
+    {
+      "id": "il-mondo-conosciuto",
+      "title": "Il mondo conosciuto",
+      "author": "Edward P. Jones"
+    },
+    {
+      "id": "il-passaggio",
+      "title": "Il passaggio",
+      "author": "Charles Johnson"
+    },
+    {
+      "id": "una-favola",
+      "title": "Una favola",
+      "author": "William Faulkner"
+    },
+    {
+      "id": "legami-di-sangue",
+      "title": "Legami di sangue",
+      "author": "Octavia E. Butler"
+    },
+    {
+      "id": "ma-gli-androidi-sognano-pecore-elettriche",
+      "title": "Ma gli androidi sognano pecore elettriche?",
+      "author": "Philip K. Dick"
+    },
+    {
+      "id": "marcovaldo-ovvero-le-stagioni-in-citta",
+      "title": "Marcovaldo ovvero Le stagioni in città",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "le-citta-invisibili",
+      "title": "Le città invisibili",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "il-castello-dei-destini-incrociati",
+      "title": "Il castello dei destini incrociati",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "palomar",
+      "title": "Palomar",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "lisola-di-arturo",
+      "title": "L'isola di Arturo",
+      "author": "Elsa Morante"
+    },
+    {
+      "id": "la-storia",
+      "title": "La storia",
+      "author": "Elsa Morante"
+    },
+    {
+      "id": "aracoeli",
+      "title": "Aracoeli",
+      "author": "Elsa Morante"
+    },
+    {
+      "id": "le-voci-della-sera",
+      "title": "Le voci della sera",
+      "author": "Natalia Ginzburg"
+    },
+    {
+      "id": "una-questione-privata",
+      "title": "Una questione privata",
+      "author": "Beppe Fenoglio"
+    },
+    {
+      "id": "il-partigiano-johnny",
+      "title": "Il partigiano Johnny",
+      "author": "Beppe Fenoglio"
+    },
+    {
+      "id": "ragazzi-di-vita",
+      "title": "Ragazzi di vita",
+      "author": "Pier Paolo Pasolini"
+    },
+    {
+      "id": "metello",
+      "title": "Metello",
+      "author": "Vasco Pratolini"
+    },
+    {
+      "id": "le-parole-tra-noi-leggere",
+      "title": "Le parole tra noi leggere",
+      "author": "Lalla Romano"
+    },
+    {
+      "id": "unanima-persa",
+      "title": "Un'anima persa",
+      "author": "Giovanni Arpino"
+    },
+    {
+      "id": "le-lettere-da-capri",
+      "title": "Le lettere da Capri",
+      "author": "Mario Soldati"
+    },
+    {
+      "id": "il-segreto-di-luca",
+      "title": "Il segreto di Luca",
+      "author": "Ignazio Silone"
+    },
+    {
+      "id": "ti-con-zero",
+      "title": "Ti con zero",
+      "author": "Italo Calvino"
+    },
+    {
+      "id": "una-vita-violenta",
+      "title": "Una vita violenta",
+      "author": "Pier Paolo Pasolini"
+    },
+    {
+      "id": "se-non-ora-quando",
+      "title": "Se non ora, quando?",
+      "author": "Primo Levi"
+    },
+    {
+      "id": "la-noia",
+      "title": "La noia",
+      "author": "Alberto Moravia"
+    },
+    {
+      "id": "la-ciociara",
+      "title": "La ciociara",
+      "author": "Alberto Moravia"
+    },
+    {
+      "id": "todo-modo",
+      "title": "Todo modo",
+      "author": "Leonardo Sciascia"
+    },
+    {
+      "id": "il-consiglio-degitto",
+      "title": "Il Consiglio d'Egitto",
+      "author": "Leonardo Sciascia"
+    },
+    {
+      "id": "libera-nos-a-malo",
+      "title": "Libera nos a Malo",
+      "author": "Luigi Meneghello"
+    },
+    {
+      "id": "quer-pasticciaccio-brutto-de-via-merulana",
+      "title": "Quer pasticciaccio brutto de via Merulana",
+      "author": "Carlo Emilio Gadda"
+    },
+    {
+      "id": "le-libere-donne-di-magliano",
+      "title": "Le libere donne di Magliano",
+      "author": "Mario Tobino"
+    },
+    {
+      "id": "un-amore",
+      "title": "Un amore",
+      "author": "Dino Buzzati"
+    },
+    {
+      "id": "il-prete-bello",
+      "title": "Il prete bello",
+      "author": "Goffredo Parise"
+    },
+    {
+      "id": "lettera-a-un-bambino-mai-nato",
+      "title": "Lettera a un bambino mai nato",
+      "author": "Oriana Fallaci"
+    },
+    {
+      "id": "un-uomo",
+      "title": "Un uomo",
+      "author": "Oriana Fallaci"
+    },
+    {
+      "id": "la-donna-della-domenica",
+      "title": "La donna della domenica",
+      "author": "Carlo Fruttero, Franco Lucentini"
+    },
+    {
+      "id": "le-nozze-di-cadmo-e-armonia",
+      "title": "Le nozze di Cadmo e Armonia",
+      "author": "Roberto Calasso"
+    },
+    {
+      "id": "microcosmi",
+      "title": "Microcosmi",
+      "author": "Claudio Magris"
+    },
+    {
+      "id": "venere-privata",
+      "title": "Venere privata",
+      "author": "Giorgio Scerbanenco"
+    },
+    {
+      "id": "lultima-estate-a-roma",
+      "title": "L'ultima estate a Roma",
+      "author": "Gianfranco Calligarich"
+    },
+    {
+      "id": "q",
+      "title": "Q",
+      "author": "Luther Blissett"
+    },
+    {
+      "id": "vogliamo-tutto",
+      "title": "Vogliamo tutto",
+      "author": "Nanni Balestrini"
+    },
+    {
+      "id": "le-piccole-virtu",
+      "title": "Le piccole virtù",
+      "author": "Natalia Ginzburg"
+    },
+    {
+      "id": "lettere-a-marina",
+      "title": "Lettere a Marina",
+      "author": "Dacia Maraini"
+    },
+    {
+      "id": "la-grande-sera",
+      "title": "La grande sera",
+      "author": "Giuseppe Pontiggia"
+    },
+    {
+      "id": "le-strade-di-polvere",
+      "title": "Le strade di polvere",
+      "author": "Rosetta Loy"
+    },
+    {
+      "id": "fratelli-ditalia",
+      "title": "Fratelli d'Italia",
+      "author": "Alberto Arbasino"
+    },
+    {
+      "id": "gli-occhiali-doro",
+      "title": "Gli occhiali d'oro",
+      "author": "Giorgio Bassani"
+    },
+    {
+      "id": "lo-scialo",
+      "title": "Lo scialo",
+      "author": "Vasco Pratolini"
+    },
+    {
+      "id": "la-chute",
+      "title": "La Chute",
+      "author": "Albert Camus"
+    },
+    {
+      "id": "les-mandarins",
+      "title": "Les Mandarins",
+      "author": "Simone de Beauvoir"
+    },
+    {
+      "id": "bonjour-tristesse",
+      "title": "Bonjour tristesse",
+      "author": "Françoise Sagan"
+    },
+    {
+      "id": "lamant",
+      "title": "L'Amant",
+      "author": "Marguerite Duras"
+    },
+    {
+      "id": "le-roi-des-aulnes",
+      "title": "Le Roi des Aulnes",
+      "author": "Michel Tournier"
+    },
+    {
+      "id": "tous-les-matins-du-monde",
+      "title": "Tous les matins du monde",
+      "author": "Pascal Quignard"
+    },
+    {
+      "id": "desert",
+      "title": "Désert",
+      "author": "J.M.G. Le Clézio"
+    },
+    {
+      "id": "les-particules-elementaires",
+      "title": "Les Particules élémentaires",
+      "author": "Michel Houellebecq"
+    },
+    {
+      "id": "les-choses",
+      "title": "Les Choses",
+      "author": "Georges Perec"
+    },
+    {
+      "id": "enfance",
+      "title": "Enfance",
+      "author": "Nathalie Sarraute"
+    },
+    {
+      "id": "texaco",
+      "title": "Texaco",
+      "author": "Patrick Chamoiseau"
+    },
+    {
+      "id": "die-blechtrommel",
+      "title": "Die Blechtrommel",
+      "author": "Günter Grass"
+    },
+    {
+      "id": "ansichten-eines-clowns",
+      "title": "Ansichten eines Clowns",
+      "author": "Heinrich Böll"
+    },
+    {
+      "id": "die-verlorene-ehre-der-katharina-blum",
+      "title": "Die verlorene Ehre der Katharina Blum",
+      "author": "Heinrich Böll"
+    },
+    {
+      "id": "deutschstunde",
+      "title": "Deutschstunde",
+      "author": "Siegfried Lenz"
+    },
+    {
+      "id": "der-geteilte-himmel",
+      "title": "Der geteilte Himmel",
+      "author": "Christa Wolf"
+    },
+    {
+      "id": "das-drei-igste-jahr",
+      "title": "Das Dreißigste Jahr",
+      "author": "Ingeborg Bachmann"
+    },
+    {
+      "id": "tiempo-de-silencio",
+      "title": "Tiempo de silencio",
+      "author": "Luis Martín-Santos"
+    },
+    {
+      "id": "el-cuarto-de-atras",
+      "title": "El cuarto de atrás",
+      "author": "Carmen Martín Gaite"
+    },
+    {
+      "id": "si-te-dicen-que-cai",
+      "title": "Si te dicen que caí",
+      "author": "Juan Marsé"
+    },
+    {
+      "id": "todas-las-almas",
+      "title": "Todas las almas",
+      "author": "Javier Marías"
+    },
+    {
+      "id": "las-edades-de-lulu",
+      "title": "Las edades de Lulú",
+      "author": "Almudena Grandes"
+    },
+    {
+      "id": "la-sombra-del-viento",
+      "title": "La sombra del viento",
+      "author": "Carlos Ruiz Zafón"
+    },
+    {
+      "id": "senas-de-identidad",
+      "title": "Señas de identidad",
+      "author": "Juan Goytisolo"
+    },
+    {
+      "id": "el-capitan-alatriste",
+      "title": "El capitán Alatriste",
+      "author": "Arturo Pérez-Reverte"
+    },
+    {
+      "id": "el-jarama",
+      "title": "El Jarama",
+      "author": "Rafael Sánchez Ferlosio"
+    },
+    {
+      "id": "o-evangelho-segundo-jesus-cristo",
+      "title": "O Evangelho segundo Jesus Cristo",
+      "author": "José Saramago"
+    },
+    {
+      "id": "as-naus",
+      "title": "As Naus",
+      "author": "António Lobo Antunes"
+    },
+    {
+      "id": "o-manual-dos-inquisidores",
+      "title": "O Manual dos Inquisidores",
+      "author": "António Lobo Antunes"
+    },
+    {
+      "id": "il-taccuino-doro",
+      "title": "Il taccuino d'oro",
+      "author": "Doris Lessing"
+    },
+    {
+      "id": "il-commissario-americano",
+      "title": "Il commissario americano",
+      "author": "Graham Greene"
+    },
+    {
+      "id": "la-spia-che-venne-dal-freddo",
+      "title": "La spia che venne dal freddo",
+      "author": "John le Carré"
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "author": "Martin Amis"
+    },
+    {
+      "id": "il-libro-delle-prove",
+      "title": "Il libro delle prove",
+      "author": "John Banville"
+    },
+    {
+      "id": "nelle-braccia-delle-donne",
+      "title": "Nelle braccia delle donne",
+      "author": "John McGahern"
+    },
+    {
+      "id": "le-ragazze-di-campagna",
+      "title": "Le ragazze di campagna",
+      "author": "Edna O'Brien"
+    },
+    {
+      "id": "il-faro-di-blackwater",
+      "title": "Il faro di Blackwater",
+      "author": "Colm Tóibín"
+    },
+    {
+      "id": "die-asthetik-des-widerstands",
+      "title": "Die Ästhetik des Widerstands",
+      "author": "Peter Weiss"
+    },
+    {
+      "id": "la-verdad-sobre-el-caso-savolta",
+      "title": "La verdad sobre el caso Savolta",
+      "author": "Eduardo Mendoza"
+    },
+    {
+      "id": "primera-memoria",
+      "title": "Primera memoria",
+      "author": "Ana María Matute"
+    },
+    {
+      "id": "el-invierno-en-lisboa",
+      "title": "El invierno en Lisboa",
+      "author": "Antonio Muñoz Molina"
+    },
+    {
+      "id": "una-casa-per-il-signor-biswas",
+      "title": "Una casa per il signor Biswas",
+      "author": "V.S. Naipaul"
+    },
+    {
+      "id": "la-donna-del-tenente-francese",
+      "title": "La donna del tenente francese",
+      "author": "John Fowles"
+    },
+    {
+      "id": "notti-al-circo",
+      "title": "Notti al circo",
+      "author": "Angela Carter"
+    },
+    {
+      "id": "sobre-heroes-y-tumbas",
+      "title": "Sobre héroes y tumbas",
+      "author": "Ernesto Sabato"
+    },
+    {
+      "id": "respiracion-artificial",
+      "title": "Respiración artificial",
+      "author": "Ricardo Piglia"
+    },
+    {
+      "id": "el-juguete-rabioso",
+      "title": "El juguete rabioso",
+      "author": "Roberto Arlt"
+    },
+    {
+      "id": "el-libro-de-manuel",
+      "title": "El libro de Manuel",
+      "author": "Julio Cortázar"
+    },
+    {
+      "id": "bestiario",
+      "title": "Bestiario",
+      "author": "Julio Cortázar"
+    },
+    {
+      "id": "el-coronel-no-tiene-quien-le-escriba",
+      "title": "El coronel no tiene quien le escriba",
+      "author": "Gabriel García Márquez"
+    },
+    {
+      "id": "la-hojarasca",
+      "title": "La hojarasca",
+      "author": "Gabriel García Márquez"
+    },
+    {
+      "id": "la-region-mas-transparente",
+      "title": "La región más transparente",
+      "author": "Carlos Fuentes"
+    },
+    {
+      "id": "terra-nostra",
+      "title": "Terra nostra",
+      "author": "Carlos Fuentes"
+    },
+    {
+      "id": "il-potere-del-cane",
+      "title": "Il potere del cane",
+      "author": "Don Winslow"
+    },
+    {
+      "id": "la-tia-julia-y-el-escribidor",
+      "title": "La tía Julia y el escribidor",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "id": "la-guerra-del-fin-del-mundo",
+      "title": "La guerra del fin del mundo",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "id": "el-obsceno-pajaro-de-la-noche",
+      "title": "El obsceno pájaro de la noche",
+      "author": "José Donoso"
+    },
+    {
+      "id": "paula",
+      "title": "Paula",
+      "author": "Isabel Allende"
+    },
+    {
+      "id": "tres-tristes-tigres",
+      "title": "Tres tristes tigres",
+      "author": "Guillermo Cabrera Infante"
+    },
+    {
+      "id": "el-mundo-alucinante",
+      "title": "El mundo alucinante",
+      "author": "Reinaldo Arenas"
+    },
+    {
+      "id": "a-maca-no-escuro",
+      "title": "A Maçã no Escuro",
+      "author": "Clarice Lispector"
+    },
+    {
+      "id": "teresa-batista-cansada-de-guerra",
+      "title": "Teresa Batista, cansada de guerra",
+      "author": "Jorge Amado"
+    },
+    {
+      "id": "dona-barbara",
+      "title": "Doña Bárbara",
+      "author": "Rómulo Gallegos"
+    },
+    {
+      "id": "la-tregua-benedetti",
+      "title": "La tregua",
+      "author": "Mario Benedetti"
+    },
+    {
+      "id": "gracias-por-el-fuego",
+      "title": "Gracias por el fuego",
+      "author": "Mario Benedetti"
+    },
+    {
+      "id": "el-astillero",
+      "title": "El astillero",
+      "author": "Juan Carlos Onetti"
+    },
+    {
+      "id": "hijo-de-hombre",
+      "title": "Hijo de hombre",
+      "author": "Augusto Roa Bastos"
+    },
+    {
+      "id": "adan-buenosayres",
+      "title": "Adán Buenosayres",
+      "author": "Leopoldo Marechal"
+    },
+    {
+      "id": "el-informe-de-brodie",
+      "title": "El informe de Brodie",
+      "author": "Jorge Luis Borges"
+    },
+    {
+      "id": "la-invencion-de-morel",
+      "title": "La invención de Morel",
+      "author": "Adolfo Bioy Casares"
+    },
+    {
+      "id": "el-manual-de-pintura-y-caligrafia",
+      "title": "El Manual de pintura y caligrafía",
+      "author": "Juan José Saer"
+    },
+    {
+      "id": "la-pesquisa",
+      "title": "La pesquisa",
+      "author": "Juan José Saer"
+    },
+    {
+      "id": "como-agua-para-chocolate",
+      "title": "Como agua para chocolate",
+      "author": "Laura Esquivel"
+    },
+    {
+      "id": "aura",
+      "title": "Aura",
+      "author": "Carlos Fuentes"
+    },
+    {
+      "id": "el-laberinto-de-la-soledad",
+      "title": "El laberinto de la soledad",
+      "author": "Octavio Paz"
+    },
+    {
+      "id": "el-desfile-del-amor",
+      "title": "El desfile del amor",
+      "author": "Sergio Pitol"
+    },
+    {
+      "id": "balun-canan",
+      "title": "Balún Canán",
+      "author": "Rosario Castellanos"
+    },
+    {
+      "id": "el-otono-del-patriarca",
+      "title": "El otoño del patriarca",
+      "author": "Gabriel García Márquez"
+    },
+    {
+      "id": "el-buen-salvaje",
+      "title": "El buen salvaje",
+      "author": "Eduardo Caballero Calderón"
+    },
+    {
+      "id": "grande-sertao-veredas",
+      "title": "Grande Sertão: Veredas",
+      "author": "João Guimarães Rosa"
+    },
+    {
+      "id": "lacos-de-familia",
+      "title": "Laços de família",
+      "author": "Clarice Lispector"
+    },
+    {
+      "id": "vidas-secas",
+      "title": "Vidas secas",
+      "author": "Graciliano Ramos"
+    },
+    {
+      "id": "o-cortico",
+      "title": "O Cortiço",
+      "author": "Aluísio de Azevedo"
+    },
+    {
+      "id": "nocturno-de-chile",
+      "title": "Nocturno de Chile",
+      "author": "Roberto Bolaño"
+    },
+    {
+      "id": "estrella-distante",
+      "title": "Estrella distante",
+      "author": "Roberto Bolaño"
+    },
+    {
+      "id": "los-cachorros",
+      "title": "Los cachorros",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "id": "pantaleon-y-las-visitadoras",
+      "title": "Pantaleón y las visitadoras",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "id": "el-siglo-de-las-luces",
+      "title": "El siglo de las luces",
+      "author": "Alejo Carpentier"
+    },
+    {
+      "id": "paradiso",
+      "title": "Paradiso",
+      "author": "José Lezama Lima"
+    },
+    {
+      "id": "el-ingles-de-los-guesos",
+      "title": "El inglés de los güesos",
+      "author": "Benito Lynch"
+    },
+    {
+      "id": "el-reino-de-este-mundo",
+      "title": "El reino de este mundo",
+      "author": "Alejo Carpentier"
+    },
+    {
+      "id": "juntacadaveres",
+      "title": "Juntacadáveres",
+      "author": "Juan Carlos Onetti"
+    },
+    {
+      "id": "los-rios-profundos",
+      "title": "Los ríos profundos",
+      "author": "José María Arguedas"
+    },
+    {
+      "id": "la-ciudad-y-los-perros",
+      "title": "La ciudad y los perros",
+      "author": "Mario Vargas Llosa"
+    },
+    {
+      "id": "el-tunel",
+      "title": "El túnel",
+      "author": "Ernesto Sabato"
+    },
+    {
+      "id": "cronache-delluccello-da-corda",
+      "title": "Cronache dell'uccello da corda",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": "paese-di-neve",
+      "title": "Paese di neve",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "id": "indigno-di-essere-umano",
+      "title": "Indigno di essere umano",
+      "author": "Osamu Dazai"
+    },
+    {
+      "id": "sono-un-gatto",
+      "title": "Sono un gatto",
+      "author": "Natsume Soseki"
+    },
+    {
+      "id": "botchan",
+      "title": "Botchan",
+      "author": "Natsume Soseki"
+    },
+    {
+      "id": "il-marinaio-che-aveva-perduto-la-grazia-del-mare",
+      "title": "Il marinaio che aveva perduto la grazia del mare",
+      "author": "Yukio Mishima"
+    },
+    {
+      "id": "langelo-in-decomposizione",
+      "title": "L'angelo in decomposizione",
+      "author": "Yukio Mishima"
+    },
+    {
+      "id": "casa-da-te",
+      "title": "Casa da tè",
+      "author": "Lao She"
+    },
+    {
+      "id": "il-clan-del-sorgo-rosso",
+      "title": "Il clan del sorgo rosso",
+      "author": "Mo Yan"
+    },
+    {
+      "id": "vivere",
+      "title": "Vivere",
+      "author": "Yu Hua"
+    },
+    {
+      "id": "fratelli",
+      "title": "Fratelli",
+      "author": "Yu Hua"
+    },
+    {
+      "id": "la-tigre-bianca",
+      "title": "La tigre bianca",
+      "author": "Aravind Adiga"
+    },
+    {
+      "id": "leredita-della-perdita",
+      "title": "L'eredità della perdita",
+      "author": "Kiran Desai"
+    },
+    {
+      "id": "prenditi-cura-di-mia-madre",
+      "title": "Prenditi cura di mia madre",
+      "author": "Shin Kyung-sook"
+    },
+    {
+      "id": "la-tua-repubblica-ti-chiama",
+      "title": "La tua repubblica ti chiama",
+      "author": "Kim Young-ha"
+    },
+    {
+      "id": "after-dark",
+      "title": "After Dark",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": "mare-di-fertilita-vol-1-neve-di-primavera",
+      "title": "Mare di fertilità (vol. 1): Neve di primavera",
+      "author": "Yukio Mishima"
+    },
+    {
+      "id": "silenzio",
+      "title": "Silenzio",
+      "author": "Shusaku Endo"
+    },
+    {
+      "id": "boy-in-the-twilight",
+      "title": "Boy in the Twilight",
+      "author": "Su Tong"
+    },
+    {
+      "id": "mogli-e-concubine",
+      "title": "Mogli e Concubine",
+      "author": "Su Tong"
+    },
+    {
+      "id": "cigni-selvatici",
+      "title": "Cigni selvatici",
+      "author": "Jung Chang"
+    },
+    {
+      "id": "la-guida",
+      "title": "La guida",
+      "author": "R.K. Narayan"
+    },
+    {
+      "id": "english-august",
+      "title": "English, August",
+      "author": "Upamanyu Chatterjee"
+    },
+    {
+      "id": "un-perfetto-equilibrio",
+      "title": "Un perfetto equilibrio",
+      "author": "Rohinton Mistry"
+    },
+    {
+      "id": "lo-spazio-che-ci-separa",
+      "title": "Lo spazio che ci separa",
+      "author": "Thrity Umrigar"
+    },
+    {
+      "id": "la-gallina-che-sognava-di-volare",
+      "title": "La gallina che sognava di volare",
+      "author": "Sun-mi Hwang"
+    },
+    {
+      "id": "la-biblioteca-di-mezzanotte",
+      "title": "La biblioteca di mezzanotte",
+      "author": "Bae Suah"
+    },
+    {
+      "id": "memed-il-falco-vol-2",
+      "title": "Memed il falco, vol. 2",
+      "author": "Yaşar Kemal"
+    },
+    {
+      "id": "il-bastardo-di-istanbul",
+      "title": "Il bastardo di Istanbul",
+      "author": "Elif Shafak"
+    },
+    {
+      "id": "kitchen",
+      "title": "Kitchen",
+      "author": "Banana Yoshimoto"
+    },
+    {
+      "id": "la-donna-di-sabbia",
+      "title": "La donna di sabbia",
+      "author": "Kobo Abe"
+    },
+    {
+      "id": "il-volto-dellaltro",
+      "title": "Il volto dell'altro",
+      "author": "Kobo Abe"
+    },
+    {
+      "id": "stagione-di-migrazione-verso-il-nord",
+      "title": "Stagione di migrazione verso il nord",
+      "author": "Tayeb Salih"
+    },
+    {
+      "id": "il-museum-dellinnocenza",
+      "title": "Il museum dell'innocenza",
+      "author": "Elif Shafak"
+    },
+    {
+      "id": "larabo-del-futuro",
+      "title": "L'Arabo del futuro",
+      "author": "Riad Sattouf"
+    },
+    {
+      "id": "vedi-alla-voce-amore",
+      "title": "Vedi alla voce: amore",
+      "author": "David Grossman"
+    },
+    {
+      "id": "il-palazzo-dello-yacoubian",
+      "title": "Il palazzo dello yacoubian",
+      "author": "Naguib Mahfouz"
+    },
+    {
+      "id": "la-figlia-del-riso",
+      "title": "La figlia del riso",
+      "author": "Rani Manicka"
+    },
+    {
+      "id": "storia-di-una-geisha",
+      "title": "Storia di una geisha",
+      "author": "Arthur Golden"
+    },
+    {
+      "id": "mille-gru",
+      "title": "Mille gru",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "id": "il-lago",
+      "title": "Il lago",
+      "author": "Yasunari Kawabata"
+    },
+    {
+      "id": "il-dio-delle-piccole-cose-desai",
+      "title": "Il dio delle piccole cose",
+      "author": "Kiran Desai"
+    },
+    {
+      "id": "linterprete-dei-malanni",
+      "title": "L'interprete dei malanni",
+      "author": "Jhumpa Lahiri"
+    },
+    {
+      "id": "la-sognatrice-del-padiglione-rosso",
+      "title": "La sognatrice del padiglione rosso",
+      "author": "Zhang Ailing"
+    },
+    {
+      "id": "una-donna-che-fugge-dallannuncio",
+      "title": "Una donna che fugge dall'annuncio",
+      "author": "David Grossman"
+    },
+    {
+      "id": "le-rondini-di-kabul",
+      "title": "Le rondini di Kabul",
+      "author": "Yasmina Khadra"
+    },
+    {
+      "id": "petali-di-sangue",
+      "title": "Petali di sangue",
+      "author": "Ngũgĩ wa Thiong'o"
+    },
+    {
+      "id": "non-piangere-bambino",
+      "title": "Non piangere, bambino",
+      "author": "Ngũgĩ wa Thiong'o"
+    },
+    {
+      "id": "leta-del-ferro",
+      "title": "L'età del ferro",
+      "author": "J.M. Coetzee"
+    },
+    {
+      "id": "libisco-viola",
+      "title": "L'ibisco viola",
+      "author": "Chimamanda Ngozi Adichie"
+    },
+    {
+      "id": "figlie-del-quartiere",
+      "title": "Figlie del quartiere",
+      "author": "Naguib Mahfouz"
+    },
+    {
+      "id": "la-pietra-del-riso",
+      "title": "La pietra del riso",
+      "author": "Hoda Barakat"
+    },
+    {
+      "id": "leggere-lolita-a-teheran",
+      "title": "Leggere Lolita a Teheran",
+      "author": "Azar Nafisi"
+    },
+    {
+      "id": "il-colonnello",
+      "title": "Il colonnello",
+      "author": "Mahmoud Dowlatabadi"
+    },
+    {
+      "id": "la-gente-ossuta",
+      "title": "La gente ossuta",
+      "author": "Keri Hulme"
+    },
+    {
+      "id": "carpentaria",
+      "title": "Carpentaria",
+      "author": "Alexis Wright"
+    },
+    {
+      "id": "potiki",
+      "title": "Potiki",
+      "author": "Patricia Grace"
+    },
+    {
+      "id": "la-vera-storia-di-ned-kelly",
+      "title": "La vera storia di Ned Kelly",
+      "author": "Peter Carey"
+    },
+    {
+      "id": "la-vita-e-altrove",
+      "title": "La vita è altrove",
+      "author": "Milan Kundera"
+    },
+    {
+      "id": "la-bambola",
+      "title": "La bambola",
+      "author": "Bolesław Prus"
+    },
+    {
+      "id": "anno-domini",
+      "title": "Anno Domini",
+      "author": "Herta Müller"
+    },
+    {
+      "id": "meta-di-un-sole-giallo",
+      "title": "Metà di un sole giallo",
+      "author": "Chimamanda Ngozi Adichie"
+    },
+    {
+      "id": "un-lungo-cammino",
+      "title": "Un lungo cammino",
+      "author": "Ishmael Beah"
+    },
+    {
+      "id": "una-lettera-cosi-lunga",
+      "title": "Una lettera così lunga",
+      "author": "Mariama Bâ"
+    },
+    {
+      "id": "i-formicai-della-savana",
+      "title": "I formicai della savana",
+      "author": "Chinua Achebe"
+    },
+    {
+      "id": "il-vicolo-dei-miracoli",
+      "title": "Il vicolo dei miracoli",
+      "author": "Naguib Mahfouz"
+    },
+    {
+      "id": "la-mappa-dellamore",
+      "title": "La mappa dell'amore",
+      "author": "Ahdaf Soueif"
+    },
+    {
+      "id": "la-sposa-del-vento",
+      "title": "La sposa del vento",
+      "author": "Anita Amirrezvani"
+    },
+    {
+      "id": "beirut-blues",
+      "title": "Beirut Blues",
+      "author": "Hanan al-Shaykh"
+    },
+    {
+      "id": "tirra-lirra-sul-fiume",
+      "title": "Tirra Lirra sul fiume",
+      "author": "Jessica Anderson"
+    },
+    {
+      "id": "locchio-della-tempesta",
+      "title": "L'occhio della tempesta",
+      "author": "Patrick White"
+    },
+    {
+      "id": "la-ladra-di-libri",
+      "title": "La ladra di libri",
+      "author": "Markus Zusak"
+    },
+    {
+      "id": "il-processo-di-kafka",
+      "title": "Il processo di Kafka",
+      "author": "Péter Nádas"
+    },
+    {
+      "id": "in-viaggio-su-una-gamba-sola",
+      "title": "In viaggio su una gamba sola",
+      "author": "Herta Müller"
+    },
+    {
+      "id": "la-risata-del-diavolo",
+      "title": "La risata del diavolo",
+      "author": "Mircea Cărtărescu"
+    },
+    {
+      "id": "il-libro-dei-ricordi",
+      "title": "Il libro dei ricordi",
+      "author": "Péter Nádas"
+    },
+    {
+      "id": "le-pene-del-belgio",
+      "title": "Le pene del Belgio",
+      "author": "Hugo Claus"
+    },
+    {
+      "id": "cristo-di-nuovo-in-croce",
+      "title": "Cristo di nuovo in croce",
+      "author": "Nikos Kazantzakis"
+    },
+    {
+      "id": "la-cronaca-di-travnik",
+      "title": "La cronaca di Travnik",
+      "author": "Ivo Andrić"
+    },
+    {
+      "id": "allah-nest-pas-oblige",
+      "title": "Allah n'est pas obligé",
+      "author": "Ahmadou Kourouma"
+    },
+    {
+      "id": "la-prima-detective-del-botswana",
+      "title": "La prima detective del Botswana",
+      "author": "Alexander McCall Smith"
+    },
+    {
+      "id": "la-storia-di-zahra",
+      "title": "La storia di Zahra",
+      "author": "Hanan al-Shaykh"
+    },
+    {
+      "id": "la-pietra-della-pazienza",
+      "title": "La pietra della pazienza",
+      "author": "Atiq Rahimi"
+    },
+    {
+      "id": "orfani-con-gli-stivali",
+      "title": "Orfani con gli stivali",
+      "author": "Georgi Gospodinov"
+    },
+    {
+      "id": "ferit",
+      "title": "Ferit",
+      "author": "Ismail Kadare"
+    },
+    {
+      "id": "il-generale-dellarmata-morta",
+      "title": "Il generale dell'armata morta",
+      "author": "Ismail Kadare"
+    },
+    {
+      "id": "una-giornata-di-ivan-denisovic",
+      "title": "Una giornata di Ivan Denisovič",
+      "author": "Aleksandr Solzhenitsyn"
+    },
+    {
+      "id": "mosca-petuski",
+      "title": "Mosca-Petuški",
+      "author": "Venedikt Erofeev"
+    },
+    {
+      "id": "la-macchia-umana",
+      "title": "La macchia umana",
+      "author": "Philip Roth"
+    },
+    {
+      "id": "anni-luce",
+      "title": "Anni luce",
+      "author": "James Salter"
+    },
+    {
+      "id": "ironweed",
+      "title": "Ironweed",
+      "author": "William Kennedy"
+    },
+    {
+      "id": "il-teatro-di-sabbath",
+      "title": "Il teatro di Sabbath",
+      "author": "Philip Roth"
+    },
+    {
+      "id": "lezioni-di-anatomia",
+      "title": "Lezioni di anatomia",
+      "author": "Philip Roth"
+    },
+    {
+      "id": "americana",
+      "title": "Americana",
+      "author": "Don DeLillo"
+    },
+    {
+      "id": "jr",
+      "title": "JR",
+      "author": "William Gaddis"
+    },
+    {
+      "id": "le-regole-dellattrazione",
+      "title": "Le regole dell'attrazione",
+      "author": "Bret Easton Ellis"
+    },
+    {
+      "id": "mao-ii",
+      "title": "Mao II",
+      "author": "Don DeLillo"
+    },
+    {
+      "id": "i-nomi",
+      "title": "I nomi",
+      "author": "Don DeLillo"
+    },
+    {
+      "id": "rock-springs",
+      "title": "Rock Springs",
+      "author": "Richard Ford"
+    },
+    {
+      "id": "la-scopa-del-sistema",
+      "title": "La scopa del sistema",
+      "author": "David Foster Wallace"
+    },
+    {
+      "id": "snow-crash",
+      "title": "Snow Crash",
+      "author": "Neal Stephenson"
+    },
+    {
+      "id": "il-lamento-di-portnoy",
+      "title": "Il lamento di Portnoy",
+      "author": "Philip Roth"
+    },
+    {
+      "id": "il-cinefilo",
+      "title": "Il cinefilo",
+      "author": "Walker Percy"
+    },
+    {
+      "id": "un-gioco-e-un-passatempo",
+      "title": "Un gioco e un passatempo",
+      "author": "James Salter"
+    },
+    {
+      "id": "i-riconoscimenti",
+      "title": "I riconoscimenti",
+      "author": "William Gaddis"
+    },
+    {
+      "id": "la-confessione-di-nat-turner",
+      "title": "La confessione di Nat Turner",
+      "author": "William Styron"
+    },
+    {
+      "id": "gli-eserciti-della-notte",
+      "title": "Gli eserciti della notte",
+      "author": "Norman Mailer"
+    },
+    {
+      "id": "qualcosa-e-successo",
+      "title": "Qualcosa è successo",
+      "author": "Joseph Heller"
+    },
+    {
+      "id": "il-te-nel-deserto",
+      "title": "Il tè nel deserto",
+      "author": "Paul Bowles"
+    },
+    {
+      "id": "qualcuno-volo-sul-nido-del-cuculo",
+      "title": "Qualcuno volò sul nido del cuculo",
+      "author": "Ken Kesey"
+    },
+    {
+      "id": "coniglio-e-ricco",
+      "title": "Coniglio è ricco",
+      "author": "John Updike"
+    },
+    {
+      "id": "moon-palace",
+      "title": "Moon Palace",
+      "author": "Paul Auster"
+    },
+    {
+      "id": "legs",
+      "title": "Legs",
+      "author": "William Kennedy"
+    },
+    {
+      "id": "rock-e-fanteria",
+      "title": "Rock e fanteria",
+      "author": "Robert Stone"
+    },
+    {
+      "id": "mozzo",
+      "title": "Mozzo",
+      "author": "Denis Johnson"
+    },
+    {
+      "id": "albero-di-fumo",
+      "title": "Albero di fumo",
+      "author": "Denis Johnson"
+    },
+    {
+      "id": "belli-e-dannati",
+      "title": "Belli e dannati",
+      "author": "Bret Easton Ellis"
+    },
+    {
+      "id": "linformatore",
+      "title": "L'informatore",
+      "author": "Don DeLillo"
+    },
+    {
+      "id": "il-meccanismo",
+      "title": "Il meccanismo",
+      "author": "Richard Powers"
+    },
+    {
+      "id": "le-operazioni",
+      "title": "Le operazioni",
+      "author": "Richard Powers"
+    },
+    {
+      "id": "la-solitudine-del-manager",
+      "title": "La solitudine del manager",
+      "author": "Robert Stone"
+    },
+    {
+      "id": "veronica",
+      "title": "Veronica",
+      "author": "Mary Gaitskill"
+    },
+    {
+      "id": "le-notti-di-salem",
+      "title": "Le notti di Salem",
+      "author": "Stephen King"
+    },
+    {
+      "id": "lombra-dello-scorpione",
+      "title": "L'ombra dello scorpione",
+      "author": "Stephen King"
+    },
+    {
+      "id": "il-centauro",
+      "title": "Il centauro",
+      "author": "John Updike"
+    },
+    {
+      "id": "coppie",
+      "title": "Coppie",
+      "author": "John Updike"
+    },
+    {
+      "id": "coniglio-in-pace",
+      "title": "Coniglio in pace",
+      "author": "John Updike"
+    },
+    {
+      "id": "il-commesso",
+      "title": "Il commesso",
+      "author": "Bernard Malamud"
+    },
+    {
+      "id": "lassistente",
+      "title": "L'assistente",
+      "author": "Bernard Malamud"
+    },
+    {
+      "id": "riflessioni-in-un-occhio-doro",
+      "title": "Riflessioni in un occhio d'oro",
+      "author": "Carson McCullers"
+    },
+    {
+      "id": "ballata-del-caffe-triste",
+      "title": "Ballata del caffè triste",
+      "author": "Carson McCullers"
+    },
+    {
+      "id": "colazione-da-tiffany",
+      "title": "Colazione da Tiffany",
+      "author": "Truman Capote"
+    },
+    {
+      "id": "lincubo-di-hill-house",
+      "title": "L'incubo di Hill House",
+      "author": "Shirley Jackson"
+    },
+    {
+      "id": "abbiamo-sempre-vissuto-nel-castello",
+      "title": "Abbiamo sempre vissuto nel castello",
+      "author": "Shirley Jackson"
+    },
+    {
+      "id": "gatto-nella-culla",
+      "title": "Gatto nella culla",
+      "author": "Kurt Vonnegut"
+    },
+    {
+      "id": "la-colazione-dei-campioni",
+      "title": "La colazione dei campioni",
+      "author": "Kurt Vonnegut"
+    },
+    {
+      "id": "da-qui-alleternita",
+      "title": "Da qui all'eternità",
+      "author": "James Jones"
+    },
+    {
+      "id": "luomo-dal-braccio-doro",
+      "title": "L'uomo dal braccio d'oro",
+      "author": "Nelson Algren"
+    },
+    {
+      "id": "cryptonomicon",
+      "title": "Cryptonomicon",
+      "author": "Neal Stephenson"
+    },
+    {
+      "id": "bellefleur",
+      "title": "Bellefleur",
+      "author": "Joyce Carol Oates"
+    },
+    {
+      "id": "il-giardino-delle-delizie",
+      "title": "Il giardino delle delizie",
+      "author": "Joyce Carol Oates"
+    },
+    {
+      "id": "la-musica-del-caso",
+      "title": "La musica del caso",
+      "author": "Paul Auster"
+    },
+    {
+      "id": "billy-bathgate",
+      "title": "Billy Bathgate",
+      "author": "E.L. Doctorow"
+    },
+    {
+      "id": "il-libro-di-daniel",
+      "title": "Il libro di Daniel",
+      "author": "E.L. Doctorow"
+    },
+    {
+      "id": "lhotel-new-hampshire",
+      "title": "L'hotel New Hampshire",
+      "author": "John Irving"
+    },
+    {
+      "id": "le-regole-della-casa-del-sidro",
+      "title": "Le regole della casa del sidro",
+      "author": "John Irving"
+    },
+    {
+      "id": "requiem-per-un-sogno",
+      "title": "Requiem per un sogno",
+      "author": "Hubert Selby Jr"
+    },
+    {
+      "id": "nel-lago-dei-boschi",
+      "title": "Nel lago dei boschi",
+      "author": "Tim O'Brien"
+    },
+    {
+      "id": "jazz",
+      "title": "Jazz",
+      "author": "Toni Morrison"
+    },
+    {
+      "id": "tar-baby",
+      "title": "Tar Baby",
+      "author": "Toni Morrison"
+    },
+    {
+      "id": "la-bianca-album",
+      "title": "La bianca album",
+      "author": "Joan Didion"
+    },
+    {
+      "id": "los-angeles-confidential",
+      "title": "Los Angeles Confidential",
+      "author": "James Ellroy"
+    },
+    {
+      "id": "il-grande-nulla",
+      "title": "Il grande nulla",
+      "author": "James Ellroy"
+    },
+    {
+      "id": "le-piccole-contrarieta-della-vita",
+      "title": "Le piccole contrarietà della vita",
+      "author": "Grace Paley"
+    },
+    {
+      "id": "lonesome-dove",
+      "title": "Lonesome Dove",
+      "author": "Larry McMurtry"
+    },
+    {
+      "id": "v",
+      "title": "V.",
+      "author": "Thomas Pynchon"
+    },
+    {
+      "id": "il-camminatore-nella-notte",
+      "title": "Il camminatore nella notte",
+      "author": "Nelson Algren"
+    },
+    {
+      "id": "i-sotterranei",
+      "title": "I sotterranei",
+      "author": "Jack Kerouac"
+    },
+    {
+      "id": "big-sur",
+      "title": "Big Sur",
+      "author": "Jack Kerouac"
+    },
+    {
+      "id": "la-pesca-alla-trota-in-america",
+      "title": "La pesca alla trota in America",
+      "author": "Richard Brautigan"
+    },
+    {
+      "id": "ultima-fermata-brooklyn",
+      "title": "Ultima fermata Brooklyn",
+      "author": "Hubert Selby Jr"
+    },
+    {
+      "id": "il-gruppo",
+      "title": "Il gruppo",
+      "author": "Mary McCarthy"
+    }
   ]
 }

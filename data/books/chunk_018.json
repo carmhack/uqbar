@@ -40,7 +40,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-treguatregua-benedetti",
+    "id": "la-tregua-benedetti",
     "title": "La tregua",
     "author": "Mario Benedetti",
     "year": 1960,
@@ -80,7 +80,7 @@
     "series": "standalone"
   },
   {
-    "id": "gracias-por-el-fuego-benedetti",
+    "id": "gracias-por-el-fuego",
     "title": "Gracias por el fuego",
     "author": "Mario Benedetti",
     "year": 1965,
@@ -120,7 +120,7 @@
     "series": "standalone"
   },
   {
-    "id": "el-astillero-onetti",
+    "id": "el-astillero",
     "title": "El astillero",
     "author": "Juan Carlos Onetti",
     "year": 1961,
@@ -159,7 +159,7 @@
     "series": "series"
   },
   {
-    "id": "hijo-de-hombre-roa-bastos",
+    "id": "hijo-de-hombre",
     "title": "Hijo de hombre",
     "author": "Augusto Roa Bastos",
     "year": 1960,
@@ -199,7 +199,7 @@
     "series": "standalone"
   },
   {
-    "id": "adán-buenosayres-marechal",
+    "id": "adan-buenosayres",
     "title": "Adán Buenosayres",
     "author": "Leopoldo Marechal",
     "year": 1948,
@@ -240,7 +240,7 @@
     "series": "standalone"
   },
   {
-    "id": "el-informe-de-brodie-borges",
+    "id": "el-informe-de-brodie",
     "title": "El informe de Brodie",
     "author": "Jorge Luis Borges",
     "year": 1970,
@@ -280,7 +280,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-invención-de-morel",
+    "id": "la-invencion-de-morel",
     "title": "La invención de Morel",
     "author": "Adolfo Bioy Casares",
     "year": 1940,
@@ -320,7 +320,7 @@
     "series": "standalone"
   },
   {
-    "id": "manual-de-pintura-y-calligrafia-saramago",
+    "id": "el-manual-de-pintura-y-caligrafia",
     "title": "El Manual de pintura y caligrafía",
     "author": "Juan José Saer",
     "year": 1974,
@@ -359,7 +359,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-pesquisa-saer",
+    "id": "la-pesquisa",
     "title": "La pesquisa",
     "author": "Juan José Saer",
     "year": 1994,
@@ -440,7 +440,7 @@
     "series": "standalone"
   },
   {
-    "id": "aura-fuentes",
+    "id": "aura",
     "title": "Aura",
     "author": "Carlos Fuentes",
     "year": 1962,
@@ -481,7 +481,7 @@
     "series": "standalone"
   },
   {
-    "id": "el-laberinto-de-la-soledad-paz",
+    "id": "el-laberinto-de-la-soledad",
     "title": "El laberinto de la soledad",
     "author": "Octavio Paz",
     "year": 1950,
@@ -521,7 +521,7 @@
     "series": "standalone"
   },
   {
-    "id": "el-desfile-del-amor-pitol",
+    "id": "el-desfile-del-amor",
     "title": "El desfile del amor",
     "author": "Sergio Pitol",
     "year": 1984,
@@ -562,7 +562,7 @@
     "series": "series"
   },
   {
-    "id": "juan-rulfo-pedro-paramo",
+    "id": "balun-canan",
     "title": "Balún Canán",
     "author": "Rosario Castellanos",
     "year": 1957,
@@ -643,7 +643,7 @@
     "series": "standalone"
   },
   {
-    "id": "sin-remedio-caballero-calderon",
+    "id": "el-buen-salvaje",
     "title": "El buen salvaje",
     "author": "Eduardo Caballero Calderón",
     "year": 1966,
@@ -682,7 +682,7 @@
     "series": "standalone"
   },
   {
-    "id": "grande-sertao-veredas-guimaraes-rosa",
+    "id": "grande-sertao-veredas",
     "title": "Grande Sertão: Veredas",
     "author": "João Guimarães Rosa",
     "year": 1956,
@@ -723,7 +723,7 @@
     "series": "standalone"
   },
   {
-    "id": "lacos-de-familia-lispector",
+    "id": "lacos-de-familia",
     "title": "Laços de família",
     "author": "Clarice Lispector",
     "year": 1960,
@@ -763,7 +763,7 @@
     "series": "standalone"
   },
   {
-    "id": "vidas-secas-graciliano-ramos",
+    "id": "vidas-secas",
     "title": "Vidas secas",
     "author": "Graciliano Ramos",
     "year": 1938,
@@ -802,7 +802,7 @@
     "series": "standalone"
   },
   {
-    "id": "o-cortico-azevedo",
+    "id": "o-cortico",
     "title": "O Cortiço",
     "author": "Aluísio de Azevedo",
     "year": 1890,
@@ -842,7 +842,7 @@
     "series": "standalone"
   },
   {
-    "id": "2666-nocturno-donoso",
+    "id": "nocturno-de-chile",
     "title": "Nocturno de Chile",
     "author": "Roberto Bolaño",
     "year": 2000,
@@ -882,7 +882,7 @@
     "series": "standalone"
   },
   {
-    "id": "estrella-distante-bolano",
+    "id": "estrella-distante",
     "title": "Estrella distante",
     "author": "Roberto Bolaño",
     "year": 1996,
@@ -922,7 +922,7 @@
     "series": "standalone"
   },
   {
-    "id": "los-cachorros-vargas-llosa",
+    "id": "los-cachorros",
     "title": "Los cachorros",
     "author": "Mario Vargas Llosa",
     "year": 1967,
@@ -962,7 +962,7 @@
     "series": "standalone"
   },
   {
-    "id": "pantaleón-y-las-visitadoras",
+    "id": "pantaleon-y-las-visitadoras",
     "title": "Pantaleón y las visitadoras",
     "author": "Mario Vargas Llosa",
     "year": 1973,
@@ -1002,7 +1002,7 @@
     "series": "standalone"
   },
   {
-    "id": "el-siglo-de-las-luces-carpentier",
+    "id": "el-siglo-de-las-luces",
     "title": "El siglo de las luces",
     "author": "Alejo Carpentier",
     "year": 1962,
@@ -1042,7 +1042,7 @@
     "series": "standalone"
   },
   {
-    "id": "paradiso-lezama-lima",
+    "id": "paradiso",
     "title": "Paradiso",
     "author": "José Lezama Lima",
     "year": 1966,
@@ -1082,7 +1082,7 @@
     "series": "standalone"
   },
   {
-    "id": "sobre-la-pampa-lynch",
+    "id": "el-ingles-de-los-guesos",
     "title": "El inglés de los güesos",
     "author": "Benito Lynch",
     "year": 1924,
@@ -1122,7 +1122,7 @@
     "series": "standalone"
   },
   {
-    "id": "el-reino-de-este-mundo-carpentier",
+    "id": "el-reino-de-este-mundo",
     "title": "El reino de este mundo",
     "author": "Alejo Carpentier",
     "year": 1949,
@@ -1162,7 +1162,7 @@
     "series": "standalone"
   },
   {
-    "id": "juntacadaveres-onetti",
+    "id": "juntacadaveres",
     "title": "Juntacadáveres",
     "author": "Juan Carlos Onetti",
     "year": 1964,
@@ -1201,7 +1201,7 @@
     "series": "series"
   },
   {
-    "id": "los-rios-profundos-arguedas",
+    "id": "los-rios-profundos",
     "title": "Los ríos profundos",
     "author": "José María Arguedas",
     "year": 1958,
@@ -1241,7 +1241,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-ciudad-y-los-perros-vargas-llosa",
+    "id": "la-ciudad-y-los-perros",
     "title": "La ciudad y los perros",
     "author": "Mario Vargas Llosa",
     "year": 1963,
@@ -1281,7 +1281,7 @@
     "series": "standalone"
   },
   {
-    "id": "amado-nervo-la-amada-inmovil",
+    "id": "el-tunel",
     "title": "El túnel",
     "author": "Ernesto Sabato",
     "year": 1948,
@@ -1321,8 +1321,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-wind-up-bird-chronicle",
-    "title": "The Wind-Up Bird Chronicle",
+    "id": "cronache-delluccello-da-corda",
+    "title": "Cronache dell'uccello da corda",
     "author": "Haruki Murakami",
     "year": 1994,
     "original_language": "ja",
@@ -1361,8 +1361,8 @@
     "series": "standalone"
   },
   {
-    "id": "kokoro-no-yaami-kawabata",
-    "title": "Yukiguni / Snow Country",
+    "id": "paese-di-neve",
+    "title": "Paese di neve",
     "author": "Yasunari Kawabata",
     "year": 1937,
     "original_language": "ja",
@@ -1401,7 +1401,7 @@
     "series": "standalone"
   },
   {
-    "id": "ningen-shikkaku-dazai",
+    "id": "indigno-di-essere-umano",
     "title": "Indigno di essere umano",
     "author": "Osamu Dazai",
     "year": 1948,
@@ -1441,7 +1441,7 @@
     "series": "standalone"
   },
   {
-    "id": "wagahai-wa-neko-de-aru-soseki",
+    "id": "sono-un-gatto",
     "title": "Sono un gatto",
     "author": "Natsume Soseki",
     "year": 1906,
@@ -1482,7 +1482,7 @@
     "series": "standalone"
   },
   {
-    "id": "botchan-soseki",
+    "id": "botchan",
     "title": "Botchan",
     "author": "Natsume Soseki",
     "year": 1906,
@@ -1522,7 +1522,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-sailor-who-fell-from-grace-with-the-sea",
+    "id": "il-marinaio-che-aveva-perduto-la-grazia-del-mare",
     "title": "Il marinaio che aveva perduto la grazia del mare",
     "author": "Yukio Mishima",
     "year": 1963,
@@ -1561,7 +1561,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-temple-of-dawn-mishima",
+    "id": "langelo-in-decomposizione",
     "title": "L'angelo in decomposizione",
     "author": "Yukio Mishima",
     "year": 1970,
@@ -1601,7 +1601,7 @@
     "series": "series"
   },
   {
-    "id": "cha-guan-lao-she",
+    "id": "casa-da-te",
     "title": "Casa da tè",
     "author": "Lao She",
     "year": 1957,
@@ -1641,7 +1641,7 @@
     "series": "standalone"
   },
   {
-    "id": "hong-gao-liang-jia-zu-mo-yan",
+    "id": "il-clan-del-sorgo-rosso",
     "title": "Il clan del sorgo rosso",
     "author": "Mo Yan",
     "year": 1987,
@@ -1682,7 +1682,7 @@
     "series": "standalone"
   },
   {
-    "id": "alive-yu-hua",
+    "id": "vivere",
     "title": "Vivere",
     "author": "Yu Hua",
     "year": 1993,
@@ -1722,7 +1722,7 @@
     "series": "standalone"
   },
   {
-    "id": "brothers-yu-hua",
+    "id": "fratelli",
     "title": "Fratelli",
     "author": "Yu Hua",
     "year": 2005,
@@ -1762,7 +1762,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-white-tiger-adiga",
+    "id": "la-tigre-bianca",
     "title": "La tigre bianca",
     "author": "Aravind Adiga",
     "year": 2008,
@@ -1802,7 +1802,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-inheritance-of-loss-desai",
+    "id": "leredita-della-perdita",
     "title": "L'eredità della perdita",
     "author": "Kiran Desai",
     "year": 2006,
@@ -1842,7 +1842,7 @@
     "series": "standalone"
   },
   {
-    "id": "please-look-after-mom",
+    "id": "prenditi-cura-di-mia-madre",
     "title": "Prenditi cura di mia madre",
     "author": "Shin Kyung-sook",
     "year": 2008,
@@ -1882,7 +1882,7 @@
     "series": "standalone"
   },
   {
-    "id": "your-republic-is-calling-you-kim-young-ha",
+    "id": "la-tua-repubblica-ti-chiama",
     "title": "La tua repubblica ti chiama",
     "author": "Kim Young-ha",
     "year": 2006,

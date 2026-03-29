@@ -81,7 +81,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-noia-moravia",
+    "id": "la-noia",
     "title": "La noia",
     "author": "Alberto Moravia",
     "year": 1960,
@@ -285,7 +285,7 @@
     "series": "standalone"
   },
   {
-    "id": "quer-pasticciaccio-brutto",
+    "id": "quer-pasticciaccio-brutto-de-via-merulana",
     "title": "Quer pasticciaccio brutto de via Merulana",
     "author": "Carlo Emilio Gadda",
     "year": 1957,
@@ -366,7 +366,7 @@
     "series": "standalone"
   },
   {
-    "id": "un-amore-buzzati",
+    "id": "un-amore",
     "title": "Un amore",
     "author": "Dino Buzzati",
     "year": 1963,
@@ -486,7 +486,7 @@
     "series": "standalone"
   },
   {
-    "id": "un-uomo-fallaci",
+    "id": "un-uomo",
     "title": "Un uomo",
     "author": "Oriana Fallaci",
     "year": 1979,
@@ -609,7 +609,7 @@
     "series": "standalone"
   },
   {
-    "id": "microcosmi-magris",
+    "id": "microcosmi",
     "title": "Microcosmi",
     "author": "Claudio Magris",
     "year": 1997,
@@ -731,7 +731,7 @@
     "series": "standalone"
   },
   {
-    "id": "q-luther-blissett",
+    "id": "q",
     "title": "Q",
     "author": "Luther Blissett",
     "year": 1999,
@@ -772,7 +772,7 @@
     "series": "standalone"
   },
   {
-    "id": "nanni-balestrini-vogliamo-tutto",
+    "id": "vogliamo-tutto",
     "title": "Vogliamo tutto",
     "author": "Nanni Balestrini",
     "year": 1971,
@@ -853,7 +853,7 @@
     "series": "standalone"
   },
   {
-    "id": "dacia-maraini-lettere-a-marina",
+    "id": "lettere-a-marina",
     "title": "Lettere a Marina",
     "author": "Dacia Maraini",
     "year": 1981,
@@ -893,7 +893,7 @@
     "series": "standalone"
   },
   {
-    "id": "giuseppe-pontiggia-la-grande-sera",
+    "id": "la-grande-sera",
     "title": "La grande sera",
     "author": "Giuseppe Pontiggia",
     "year": 1989,
@@ -932,7 +932,7 @@
     "series": "standalone"
   },
   {
-    "id": "rosetta-loy-le-strade-di-polvere",
+    "id": "le-strade-di-polvere",
     "title": "Le strade di polvere",
     "author": "Rosetta Loy",
     "year": 1987,
@@ -972,7 +972,7 @@
     "series": "standalone"
   },
   {
-    "id": "alberto-arbasino-fratelli-ditalia",
+    "id": "fratelli-ditalia",
     "title": "Fratelli d'Italia",
     "author": "Alberto Arbasino",
     "year": 1963,
@@ -1013,7 +1013,7 @@
     "series": "standalone"
   },
   {
-    "id": "gli-occhiali-doro-bassani",
+    "id": "gli-occhiali-doro",
     "title": "Gli occhiali d'oro",
     "author": "Giorgio Bassani",
     "year": 1958,
@@ -1053,7 +1053,7 @@
     "series": "standalone"
   },
   {
-    "id": "pratolini-lo-scialo",
+    "id": "lo-scialo",
     "title": "Lo scialo",
     "author": "Vasco Pratolini",
     "year": 1960,
@@ -1093,7 +1093,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-chute-camus",
+    "id": "la-chute",
     "title": "La Chute",
     "author": "Albert Camus",
     "year": 1956,
@@ -1214,7 +1214,7 @@
     "series": "standalone"
   },
   {
-    "id": "lamant-duras",
+    "id": "lamant",
     "title": "L'Amant",
     "author": "Marguerite Duras",
     "year": 1984,
@@ -1335,7 +1335,7 @@
     "series": "standalone"
   },
   {
-    "id": "desert-le-clezio",
+    "id": "desert",
     "title": "Désert",
     "author": "J.M.G. Le Clézio",
     "year": 1980,
@@ -1416,7 +1416,7 @@
     "series": "standalone"
   },
   {
-    "id": "les-choses-perec",
+    "id": "les-choses",
     "title": "Les Choses",
     "author": "Georges Perec",
     "year": 1965,
@@ -1456,7 +1456,7 @@
     "series": "standalone"
   },
   {
-    "id": "enfance-sarraute",
+    "id": "enfance",
     "title": "Enfance",
     "author": "Nathalie Sarraute",
     "year": 1983,
@@ -1497,7 +1497,7 @@
     "series": "standalone"
   },
   {
-    "id": "texaco-chamoiseau",
+    "id": "texaco",
     "title": "Texaco",
     "author": "Patrick Chamoiseau",
     "year": 1992,
@@ -1619,7 +1619,7 @@
     "series": "standalone"
   },
   {
-    "id": "die-verlorene-ehre-katharina-blum",
+    "id": "die-verlorene-ehre-der-katharina-blum",
     "title": "Die verlorene Ehre der Katharina Blum",
     "author": "Heinrich Böll",
     "year": 1974,
@@ -1699,7 +1699,7 @@
     "series": "standalone"
   },
   {
-    "id": "christa-wolf-der-geteilte-himmel",
+    "id": "der-geteilte-himmel",
     "title": "Der geteilte Himmel",
     "author": "Christa Wolf",
     "year": 1963,
@@ -1740,7 +1740,7 @@
     "series": "standalone"
   },
   {
-    "id": "das-dreissigste-jahr",
+    "id": "das-drei-igste-jahr",
     "title": "Das Dreißigste Jahr",
     "author": "Ingeborg Bachmann",
     "year": 1961,

@@ -1,0 +1,1749 @@
+[
+  {
+    "id": "moon-palace",
+    "title": "Moon Palace",
+    "author": "Paul Auster",
+    "year": 1989,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "poverty",
+      "family",
+      "history",
+      "loneliness"
+    ],
+    "mood": [
+      "melancholic",
+      "nostalgic"
+    ],
+    "style": [
+      "accessible",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "legs",
+    "title": "Legs",
+    "author": "William Kennedy",
+    "year": 1975,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "crime"
+    ],
+    "themes": [
+      "crime",
+      "power",
+      "history",
+      "corruption",
+      "legend"
+    ],
+    "mood": [
+      "dark",
+      "sardonic"
+    ],
+    "style": [
+      "lyrical",
+      "ironic"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "rock-e-fanteria",
+    "title": "Rock e fanteria",
+    "author": "Robert Stone",
+    "year": 1974,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "addiction",
+      "violence",
+      "corruption",
+      "survival"
+    ],
+    "mood": [
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "immersive",
+      "linear"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "mozzo",
+    "title": "Mozzo",
+    "author": "Denis Johnson",
+    "year": 1992,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "addiction",
+      "violence",
+      "poverty",
+      "alienation",
+      "despair"
+    ],
+    "mood": [
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "minimalist",
+      "visceral"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "albero-di-fumo",
+    "title": "Albero di fumo",
+    "author": "Denis Johnson",
+    "year": 2007,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction",
+      "war"
+    ],
+    "themes": [
+      "war",
+      "identity",
+      "violence",
+      "corruption",
+      "history"
+    ],
+    "mood": [
+      "dark",
+      "epic"
+    ],
+    "style": [
+      "immersive",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "belli-e-dannati",
+    "title": "Belli e dannati",
+    "author": "Bret Easton Ellis",
+    "year": 1994,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "alienation",
+      "consumerism",
+      "sexuality",
+      "violence",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "sardonic"
+    ],
+    "style": [
+      "minimalist",
+      "fragmented"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "linformatore",
+    "title": "L'informatore",
+    "author": "Don DeLillo",
+    "year": 1977,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "spy"
+    ],
+    "themes": [
+      "identity",
+      "politics",
+      "conspiracy",
+      "surveillance",
+      "power"
+    ],
+    "mood": [
+      "dark",
+      "mysterious"
+    ],
+    "style": [
+      "psychological",
+      "dense"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-meccanismo",
+    "title": "Il meccanismo",
+    "author": "Richard Powers",
+    "year": 1991,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "science",
+      "art",
+      "knowledge",
+      "identity",
+      "technology"
+    ],
+    "mood": [
+      "contemplative",
+      "lyrical"
+    ],
+    "style": [
+      "experimental",
+      "non_linear",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "le-operazioni",
+    "title": "Le operazioni",
+    "author": "Richard Powers",
+    "year": 1993,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "illness",
+      "childhood",
+      "loss",
+      "society",
+      "death"
+    ],
+    "mood": [
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "lyrical",
+      "experimental"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "la-solitudine-del-manager",
+    "title": "La solitudine del manager",
+    "author": "Robert Stone",
+    "year": 1986,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "addiction",
+      "corruption",
+      "identity",
+      "violence",
+      "decline"
+    ],
+    "mood": [
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "psychological",
+      "immersive"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "veronica",
+    "title": "Veronica",
+    "author": "Mary Gaitskill",
+    "year": 2005,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "contemporary",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "loss",
+      "sexuality",
+      "illness",
+      "memory"
+    ],
+    "mood": [
+      "melancholic",
+      "dark"
+    ],
+    "style": [
+      "lyrical",
+      "confessional"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "le-notti-di-salem",
+    "title": "Le notti di Salem",
+    "author": "Stephen King",
+    "year": 1975,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "horror"
+    ],
+    "themes": [
+      "evil",
+      "community",
+      "survival",
+      "corruption",
+      "darkness"
+    ],
+    "mood": [
+      "eerie",
+      "dark"
+    ],
+    "style": [
+      "immersive",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "lombra-dello-scorpione",
+    "title": "L'ombra dello scorpione",
+    "author": "Stephen King",
+    "year": 1978,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "horror",
+      "dystopia"
+    ],
+    "themes": [
+      "survival",
+      "good_vs_evil",
+      "apocalypse",
+      "society",
+      "faith"
+    ],
+    "mood": [
+      "epic",
+      "dark"
+    ],
+    "style": [
+      "immersive",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "post_apocalyptic",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "il-centauro",
+    "title": "Il centauro",
+    "author": "John Updike",
+    "year": 1963,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "family",
+      "identity",
+      "myth",
+      "sacrifice",
+      "aging"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "experimental",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "coppie",
+    "title": "Coppie",
+    "author": "John Updike",
+    "year": 1968,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "marriage",
+      "sexuality",
+      "community",
+      "class",
+      "society"
+    ],
+    "mood": [
+      "sardonic",
+      "contemplative"
+    ],
+    "style": [
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "coniglio-in-pace",
+    "title": "Coniglio in pace",
+    "author": "John Updike",
+    "year": 1990,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "aging",
+      "family",
+      "decline",
+      "death",
+      "society"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "il-commesso",
+    "title": "Il commesso",
+    "author": "Bernard Malamud",
+    "year": 1966,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "injustice",
+      "identity",
+      "suffering",
+      "religion",
+      "survival"
+    ],
+    "mood": [
+      "bleak",
+      "dark"
+    ],
+    "style": [
+      "psychological",
+      "linear"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "lassistente",
+    "title": "L'assistente",
+    "author": "Bernard Malamud",
+    "year": 1957,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "identity",
+      "guilt",
+      "redemption",
+      "religion"
+    ],
+    "mood": [
+      "melancholic",
+      "dark"
+    ],
+    "style": [
+      "minimalist",
+      "linear"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "riflessioni-in-un-occhio-doro",
+    "title": "Riflessioni in un occhio d'oro",
+    "author": "Carson McCullers",
+    "year": 1941,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "gothic"
+    ],
+    "themes": [
+      "sexuality",
+      "identity",
+      "violence",
+      "desire",
+      "madness"
+    ],
+    "mood": [
+      "dark",
+      "eerie"
+    ],
+    "style": [
+      "psychological",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "ballata-del-caffe-triste",
+    "title": "Ballata del caffè triste",
+    "author": "Carson McCullers",
+    "year": 1951,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "love",
+      "loneliness",
+      "community",
+      "violence",
+      "desire"
+    ],
+    "mood": [
+      "melancholic",
+      "atmospheric"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "colazione-da-tiffany",
+    "title": "Colazione da Tiffany",
+    "author": "Truman Capote",
+    "year": 1958,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "identity",
+      "love",
+      "freedom",
+      "loneliness",
+      "sexuality"
+    ],
+    "mood": [
+      "nostalgic",
+      "bittersweet"
+    ],
+    "style": [
+      "lyrical",
+      "accessible"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "lincubo-di-hill-house",
+    "title": "L'incubo di Hill House",
+    "author": "Shirley Jackson",
+    "year": 1959,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "horror",
+      "gothic"
+    ],
+    "themes": [
+      "madness",
+      "fear",
+      "identity",
+      "loneliness",
+      "supernatural"
+    ],
+    "mood": [
+      "eerie",
+      "dark"
+    ],
+    "style": [
+      "psychological",
+      "immersive"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "abbiamo-sempre-vissuto-nel-castello",
+    "title": "Abbiamo sempre vissuto nel castello",
+    "author": "Shirley Jackson",
+    "year": 1962,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "horror",
+      "gothic"
+    ],
+    "themes": [
+      "solitude",
+      "family",
+      "madness",
+      "alienation",
+      "fear"
+    ],
+    "mood": [
+      "eerie",
+      "dark"
+    ],
+    "style": [
+      "psychological",
+      "unreliable_narrator"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "domestic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "gatto-nella-culla",
+    "title": "Gatto nella culla",
+    "author": "Kurt Vonnegut",
+    "year": 1963,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "science_fiction",
+      "satire",
+      "absurdist"
+    ],
+    "themes": [
+      "religion",
+      "science",
+      "apocalypse",
+      "humanity",
+      "absurdism"
+    ],
+    "mood": [
+      "sardonic",
+      "absurd"
+    ],
+    "style": [
+      "accessible",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "la-colazione-dei-campioni",
+    "title": "La colazione dei campioni",
+    "author": "Kurt Vonnegut",
+    "year": 1973,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "satire",
+      "postmodern"
+    ],
+    "themes": [
+      "consumerism",
+      "madness",
+      "society",
+      "art",
+      "freedom"
+    ],
+    "mood": [
+      "sardonic",
+      "absurd"
+    ],
+    "style": [
+      "experimental",
+      "ironic"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "da-qui-alleternita",
+    "title": "Da qui all'eternità",
+    "author": "James Jones",
+    "year": 1951,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "war",
+      "historical_fiction"
+    ],
+    "themes": [
+      "war",
+      "identity",
+      "violence",
+      "power",
+      "freedom"
+    ],
+    "mood": [
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "immersive",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "luomo-dal-braccio-doro",
+    "title": "L'uomo dal braccio d'oro",
+    "author": "Nelson Algren",
+    "year": 1949,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "noir"
+    ],
+    "themes": [
+      "addiction",
+      "poverty",
+      "crime",
+      "identity",
+      "despair"
+    ],
+    "mood": [
+      "bleak",
+      "dark"
+    ],
+    "style": [
+      "colloquial",
+      "visceral"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "cryptonomicon",
+    "title": "Cryptonomicon",
+    "author": "Neal Stephenson",
+    "year": 1999,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "thriller",
+      "war"
+    ],
+    "themes": [
+      "technology",
+      "history",
+      "war",
+      "identity",
+      "science"
+    ],
+    "mood": [
+      "intense",
+      "contemplative"
+    ],
+    "style": [
+      "maximalist",
+      "immersive"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "bellefleur",
+    "title": "Bellefleur",
+    "author": "Joyce Carol Oates",
+    "year": 1980,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "gothic",
+      "magical_realism"
+    ],
+    "themes": [
+      "family",
+      "power",
+      "history",
+      "violence",
+      "wealth"
+    ],
+    "mood": [
+      "dark",
+      "haunting"
+    ],
+    "style": [
+      "maximalist",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "il-giardino-delle-delizie",
+    "title": "Il giardino delle delizie",
+    "author": "Joyce Carol Oates",
+    "year": 1967,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "identity",
+      "class",
+      "family",
+      "wealth"
+    ],
+    "mood": [
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-musica-del-caso",
+    "title": "La musica del caso",
+    "author": "Paul Auster",
+    "year": 1990,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "freedom",
+      "fate",
+      "power",
+      "identity",
+      "obsession"
+    ],
+    "mood": [
+      "mysterious",
+      "dark"
+    ],
+    "style": [
+      "accessible",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "billy-bathgate",
+    "title": "Billy Bathgate",
+    "author": "E.L. Doctorow",
+    "year": 1989,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "crime"
+    ],
+    "themes": [
+      "crime",
+      "identity",
+      "power",
+      "coming_of_age",
+      "history"
+    ],
+    "mood": [
+      "dark",
+      "nostalgic"
+    ],
+    "style": [
+      "lyrical",
+      "immersive"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-libro-di-daniel",
+    "title": "Il libro di Daniel",
+    "author": "E.L. Doctorow",
+    "year": 1971,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction",
+      "political"
+    ],
+    "themes": [
+      "politics",
+      "history",
+      "trauma",
+      "family",
+      "justice"
+    ],
+    "mood": [
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "experimental",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "lhotel-new-hampshire",
+    "title": "L'hotel New Hampshire",
+    "author": "John Irving",
+    "year": 1981,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "family",
+      "loss",
+      "sexuality",
+      "violence",
+      "identity"
+    ],
+    "mood": [
+      "bittersweet",
+      "dark"
+    ],
+    "style": [
+      "accessible",
+      "immersive"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "le-regole-della-casa-del-sidro",
+    "title": "Le regole della casa del sidro",
+    "author": "John Irving",
+    "year": 1985,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "freedom",
+      "morality",
+      "coming_of_age",
+      "family",
+      "identity"
+    ],
+    "mood": [
+      "melancholic",
+      "contemplative"
+    ],
+    "style": [
+      "accessible",
+      "descriptive"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "requiem-per-un-sogno",
+    "title": "Requiem per un sogno",
+    "author": "Hubert Selby Jr",
+    "year": 1978,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "addiction",
+      "poverty",
+      "despair",
+      "violence",
+      "alienation"
+    ],
+    "mood": [
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "visceral",
+      "stream_of_consciousness"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "nel-lago-dei-boschi",
+    "title": "Nel lago dei boschi",
+    "author": "Tim O'Brien",
+    "year": 1994,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "thriller"
+    ],
+    "themes": [
+      "war",
+      "trauma",
+      "memory",
+      "secrets",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "mysterious"
+    ],
+    "style": [
+      "non_linear",
+      "fragmented"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "jazz",
+    "title": "Jazz",
+    "author": "Toni Morrison",
+    "year": 1992,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "love",
+      "memory",
+      "race",
+      "violence",
+      "identity"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "tar-baby",
+    "title": "Tar Baby",
+    "author": "Toni Morrison",
+    "year": 1981,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "race",
+      "identity",
+      "class",
+      "love",
+      "belonging"
+    ],
+    "mood": [
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "lyrical",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-bianca-album",
+    "title": "La bianca album",
+    "author": "Joan Didion",
+    "year": 1979,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "essay",
+      "memoir"
+    ],
+    "themes": [
+      "society",
+      "politics",
+      "identity",
+      "history",
+      "consciousness"
+    ],
+    "mood": [
+      "contemplative",
+      "dark"
+    ],
+    "style": [
+      "confessional",
+      "lyrical"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "los-angeles-confidential",
+    "title": "Los Angeles Confidential",
+    "author": "James Ellroy",
+    "year": 1990,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "crime",
+      "noir",
+      "historical_fiction"
+    ],
+    "themes": [
+      "corruption",
+      "crime",
+      "power",
+      "violence",
+      "justice"
+    ],
+    "mood": [
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "immersive",
+      "linear"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "il-grande-nulla",
+    "title": "Il grande nulla",
+    "author": "James Ellroy",
+    "year": 1988,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "crime",
+      "noir",
+      "historical_fiction"
+    ],
+    "themes": [
+      "corruption",
+      "crime",
+      "identity",
+      "violence",
+      "conspiracy"
+    ],
+    "mood": [
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "immersive",
+      "linear"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "le-piccole-contrarieta-della-vita",
+    "title": "Le piccole contrarietà della vita",
+    "author": "Grace Paley",
+    "year": 1959,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "family",
+      "love",
+      "marriage",
+      "humor",
+      "identity"
+    ],
+    "mood": [
+      "warm",
+      "sardonic"
+    ],
+    "style": [
+      "colloquial",
+      "accessible"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "standalone"
+  },
+  {
+    "id": "lonesome-dove",
+    "title": "Lonesome Dove",
+    "author": "Larry McMurtry",
+    "year": 1985,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "western",
+      "adventure"
+    ],
+    "themes": [
+      "friendship",
+      "loss",
+      "freedom",
+      "history",
+      "aging"
+    ],
+    "mood": [
+      "epic",
+      "melancholic"
+    ],
+    "style": [
+      "immersive",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "accessible",
+    "series": "series"
+  },
+  {
+    "id": "v",
+    "title": "V.",
+    "author": "Thomas Pynchon",
+    "year": 1963,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "history",
+      "conspiracy",
+      "war",
+      "time"
+    ],
+    "mood": [
+      "sardonic",
+      "dark"
+    ],
+    "style": [
+      "experimental",
+      "maximalist",
+      "non_linear"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "il-camminatore-nella-notte",
+    "title": "Il camminatore nella notte",
+    "author": "Nelson Algren",
+    "year": 1956,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "noir"
+    ],
+    "themes": [
+      "poverty",
+      "sexuality",
+      "crime",
+      "identity",
+      "alienation"
+    ],
+    "mood": [
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "colloquial",
+      "visceral"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "i-sotterranei",
+    "title": "I sotterranei",
+    "author": "Jack Kerouac",
+    "year": 1958,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "love",
+      "identity",
+      "sexuality",
+      "freedom",
+      "alienation"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "confessional"
+    ],
+    "pacing": "fast",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "big-sur",
+    "title": "Big Sur",
+    "author": "Jack Kerouac",
+    "year": 1962,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "alcoholism",
+      "madness",
+      "identity",
+      "nature",
+      "decline"
+    ],
+    "mood": [
+      "dark",
+      "bleak"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "lyrical"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-pesca-alla-trota-in-america",
+    "title": "La pesca alla trota in America",
+    "author": "Richard Brautigan",
+    "year": 1967,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "nature",
+      "society",
+      "freedom",
+      "alienation",
+      "humor"
+    ],
+    "mood": [
+      "playful",
+      "sardonic"
+    ],
+    "style": [
+      "experimental",
+      "fragmented"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "ultima-fermata-brooklyn",
+    "title": "Ultima fermata Brooklyn",
+    "author": "Hubert Selby Jr",
+    "year": 1964,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "violence",
+      "sexuality",
+      "addiction",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "visceral"
+    ],
+    "style": [
+      "visceral",
+      "stream_of_consciousness"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "urban",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  }
+]

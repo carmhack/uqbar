@@ -1,6 +1,6 @@
 [
   {
-    "id": "de-carlo-treno-di-panna",
+    "id": "treno-di-panna",
     "title": "Treno di panna",
     "author": "Andrea De Carlo",
     "year": 1981,
@@ -40,7 +40,7 @@
     "series": "standalone"
   },
   {
-    "id": "de-carlo-uccelli-da-gabbia",
+    "id": "uccelli-da-gabbia-e-da-voliera",
     "title": "Uccelli da gabbia e da voliera",
     "author": "Andrea De Carlo",
     "year": 1982,
@@ -78,7 +78,7 @@
     "series": "standalone"
   },
   {
-    "id": "tomizza-la-miglior-vita",
+    "id": "la-miglior-vita",
     "title": "La miglior vita",
     "author": "Fulvio Tomizza",
     "year": 1977,
@@ -118,7 +118,7 @@
     "series": "standalone"
   },
   {
-    "id": "lodoli-i-pretendenti",
+    "id": "i-pretendenti",
     "title": "I pretendenti",
     "author": "Marco Lodoli",
     "year": 1990,
@@ -156,7 +156,7 @@
     "series": "standalone"
   },
   {
-    "id": "morante-menzogna-sortilegio",
+    "id": "menzogna-e-sortilegio",
     "title": "Menzogna e sortilegio",
     "author": "Elsa Morante",
     "year": 1948,
@@ -197,7 +197,7 @@
     "series": "standalone"
   },
   {
-    "id": "veronesi-terre-rare",
+    "id": "terre-rare",
     "title": "Terre rare",
     "author": "Sandro Veronesi",
     "year": 2021,
@@ -237,7 +237,7 @@
     "series": "standalone"
   },
   {
-    "id": "maraini-la-lunga-vita-di-marianna",
+    "id": "la-lunga-vita-di-marianna-ucria",
     "title": "La lunga vita di Marianna Ucrìa",
     "author": "Dacia Maraini",
     "year": 1990,
@@ -277,7 +277,7 @@
     "series": "standalone"
   },
   {
-    "id": "jahier-relazione-a-nome",
+    "id": "con-me-e-con-gli-alpini",
     "title": "Con me e con gli alpini",
     "author": "Piero Jahier",
     "year": 1919,
@@ -317,8 +317,8 @@
     "series": "standalone"
   },
   {
-    "id": "franzen-freedom",
-    "title": "Freedom",
+    "id": "liberta",
+    "title": "Libertà",
     "author": "Jonathan Franzen",
     "year": 2010,
     "original_language": "en",
@@ -357,7 +357,7 @@
     "series": "standalone"
   },
   {
-    "id": "eugenides-middlesex",
+    "id": "middlesex",
     "title": "Middlesex",
     "author": "Jeffrey Eugenides",
     "year": 2002,
@@ -397,7 +397,7 @@
     "series": "standalone"
   },
   {
-    "id": "lahiri-omonimo",
+    "id": "lo-stesso-mare",
     "title": "Lo stesso mare",
     "author": "Jhumpa Lahiri",
     "year": 2003,
@@ -437,7 +437,7 @@
     "series": "standalone"
   },
   {
-    "id": "saunders-lincoln-nel-bardo",
+    "id": "lincoln-nel-bardo",
     "title": "Lincoln nel Bardo",
     "author": "George Saunders",
     "year": 2017,
@@ -478,7 +478,7 @@
     "series": "standalone"
   },
   {
-    "id": "powers-albero-della-vita",
+    "id": "lalbero-della-vita",
     "title": "L'albero della vita",
     "author": "Richard Powers",
     "year": 2018,
@@ -518,7 +518,7 @@
     "series": "standalone"
   },
   {
-    "id": "mccarthy-suttree",
+    "id": "suttree",
     "title": "Suttree",
     "author": "Cormac McCarthy",
     "year": 1979,
@@ -557,7 +557,7 @@
     "series": "standalone"
   },
   {
-    "id": "ishiguro-il-gigante-sepolto",
+    "id": "il-gigante-sepolto",
     "title": "Il gigante sepolto",
     "author": "Kazuo Ishiguro",
     "year": 2015,
@@ -597,7 +597,7 @@
     "series": "standalone"
   },
   {
-    "id": "swift-ultima-gita",
+    "id": "lultima-gita",
     "title": "L'ultima gita",
     "author": "Graham Swift",
     "year": 1996,
@@ -636,7 +636,7 @@
     "series": "standalone"
   },
   {
-    "id": "handke-infelicita-senza-desideri",
+    "id": "lora-del-vero-sentire",
     "title": "L'ora del vero sentire",
     "author": "Peter Handke",
     "year": 1975,
@@ -674,7 +674,7 @@
     "series": "standalone"
   },
   {
-    "id": "jelinek-voglia",
+    "id": "voglia",
     "title": "Voglia",
     "author": "Elfriede Jelinek",
     "year": 1989,
@@ -713,7 +713,7 @@
     "series": "standalone"
   },
   {
-    "id": "kehlmann-misurare-il-mondo",
+    "id": "misurare-il-mondo",
     "title": "Misurare il mondo",
     "author": "Daniel Kehlmann",
     "year": 2005,
@@ -753,7 +753,7 @@
     "series": "standalone"
   },
   {
-    "id": "pelevin-omon-ra",
+    "id": "omon-ra",
     "title": "Omon Ra",
     "author": "Viktor Pelevin",
     "year": 1992,
@@ -794,7 +794,7 @@
     "series": "standalone"
   },
   {
-    "id": "perec-la-vita-istruzioni-per-luso",
+    "id": "la-vita-istruzioni-per-luso",
     "title": "La vita istruzioni per l'uso",
     "author": "Georges Perec",
     "year": 1978,
@@ -834,7 +834,7 @@
     "series": "standalone"
   },
   {
-    "id": "queneau-zazie-nel-metro",
+    "id": "zazie-nel-metro",
     "title": "Zazie nel metrò",
     "author": "Raymond Queneau",
     "year": 1959,
@@ -873,7 +873,7 @@
     "series": "standalone"
   },
   {
-    "id": "multaschen-simple-storys",
+    "id": "simple-storys",
     "title": "Simple Storys",
     "author": "Ingo Schulze",
     "year": 1998,
@@ -912,7 +912,7 @@
     "series": "standalone"
   },
   {
-    "id": "couperus-piccole-zieleni",
+    "id": "piccole-anime",
     "title": "Piccole anime",
     "author": "Louis Couperus",
     "year": 1901,
@@ -952,7 +952,7 @@
     "series": "standalone"
   },
   {
-    "id": "seferis-mithistorema",
+    "id": "mitistorima",
     "title": "Mitistòrima",
     "author": "Giorgos Seferis",
     "year": 1935,
@@ -991,7 +991,7 @@
     "series": "standalone"
   },
   {
-    "id": "obreht-la-moglie-della-tigre",
+    "id": "la-moglie-della-tigre",
     "title": "La moglie della tigre",
     "author": "Téa Obreht",
     "year": 2011,
@@ -1031,7 +1031,7 @@
     "series": "standalone"
   },
   {
-    "id": "pamuk-il-museo-dellinnocenza",
+    "id": "il-museo-dellinnocenza",
     "title": "Il museo dell'innocenza",
     "author": "Orhan Pamuk",
     "year": 2008,
@@ -1071,7 +1071,7 @@
     "series": "standalone"
   },
   {
-    "id": "de-aanslag",
+    "id": "lattentato",
     "title": "L'attentato",
     "author": "Harry Mulisch",
     "year": 1982,
@@ -1112,7 +1112,7 @@
     "series": "standalone"
   },
   {
-    "id": "de-ontdekking-van-de-hemel",
+    "id": "la-scoperta-del-cielo",
     "title": "La scoperta del cielo",
     "author": "Harry Mulisch",
     "year": 1992,
@@ -1152,7 +1152,7 @@
     "series": "standalone"
   },
   {
-    "id": "turks-fruit",
+    "id": "carne-viva",
     "title": "Carne viva",
     "author": "Jan Wolkers",
     "year": 1969,
@@ -1192,7 +1192,7 @@
     "series": "standalone"
   },
   {
-    "id": "de-avonden",
+    "id": "le-serate",
     "title": "Le serate",
     "author": "Gerard Reve",
     "year": 1947,
@@ -1232,7 +1232,7 @@
     "series": "standalone"
   },
   {
-    "id": "het-gouden-ei",
+    "id": "luovo-doro",
     "title": "L'uovo d'oro",
     "author": "Tim Krabbé",
     "year": 1984,
@@ -1273,7 +1273,7 @@
     "series": "standalone"
   },
   {
-    "id": "het-verdriet-van-belgie",
+    "id": "il-dolore-del-belgio",
     "title": "Il dolore del Belgio",
     "author": "Hugo Claus",
     "year": 1983,
@@ -1314,7 +1314,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-promesse-de-laube",
+    "id": "la-promessa-dellalba",
     "title": "La promessa dell'alba",
     "author": "Romain Gary",
     "year": 1960,
@@ -1354,7 +1354,7 @@
     "series": "standalone"
   },
   {
-    "id": "les-gommes-robbe-grillet",
+    "id": "le-gomme",
     "title": "Le gomme",
     "author": "Alain Robbe-Grillet",
     "year": 1953,
@@ -1394,7 +1394,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-modification-butor",
+    "id": "la-modificazione",
     "title": "La modificazione",
     "author": "Michel Butor",
     "year": 1957,
@@ -1433,7 +1433,7 @@
     "series": "standalone"
   },
   {
-    "id": "soldados-de-salamina",
+    "id": "soldati-di-salamina",
     "title": "Soldati di Salamina",
     "author": "Javier Cercas",
     "year": 2001,
@@ -1473,7 +1473,7 @@
     "series": "standalone"
   },
   {
-    "id": "anatomia-de-un-instante",
+    "id": "anatomia-di-un-istante",
     "title": "Anatomia di un istante",
     "author": "Javier Cercas",
     "year": 2009,
@@ -1513,7 +1513,7 @@
     "series": "standalone"
   },
   {
-    "id": "el-corazon-helado",
+    "id": "il-cuore-ghiacciato",
     "title": "Il cuore ghiacciato",
     "author": "Almudena Grandes",
     "year": 2007,
@@ -1553,7 +1553,7 @@
     "series": "standalone"
   },
   {
-    "id": "vila-matas-historia-abreviada",
+    "id": "storia-abbreviata-della-letteratura-portatile",
     "title": "Storia abbreviata della letteratura portatile",
     "author": "Enrique Vila-Matas",
     "year": 1985,
@@ -1593,7 +1593,7 @@
     "series": "standalone"
   },
   {
-    "id": "prowadz-swoj-plug",
+    "id": "guida-il-tuo-aratro-sulle-ossa-dei-morti",
     "title": "Guida il tuo aratro sulle ossa dei morti",
     "author": "Olga Tokarczuk",
     "year": 2009,
@@ -1634,7 +1634,7 @@
     "series": "standalone"
   },
   {
-    "id": "dom-dzienny-dom-nocny",
+    "id": "casa-di-giorno-casa-di-notte",
     "title": "Casa di giorno, casa di notte",
     "author": "Olga Tokarczuk",
     "year": 1998,
@@ -1674,7 +1674,7 @@
     "series": "standalone"
   },
   {
-    "id": "prolis-hlucna-samota",
+    "id": "una-solitudine-troppo-rumorosa",
     "title": "Una solitudine troppo rumorosa",
     "author": "Bohumil Hrabal",
     "year": 1976,
@@ -1713,7 +1713,7 @@
     "series": "standalone"
   },
   {
-    "id": "bavlnkari",
+    "id": "bambini-alla-tintoria",
     "title": "Bambini alla tintoria",
     "author": "Bohumil Hrabal",
     "year": 1954,

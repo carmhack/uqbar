@@ -243,7 +243,7 @@
     "series": "standalone"
   },
   {
-    "id": "due-vite-trevi",
+    "id": "due-vite",
     "title": "Due vite",
     "author": "Emanuele Trevi",
     "year": 2021,
@@ -404,7 +404,7 @@
     "series": "standalone"
   },
   {
-    "id": "prima-di-noi-fontana",
+    "id": "prima-di-noi",
     "title": "Prima di noi",
     "author": "Giorgio Fontana",
     "year": 2016,
@@ -485,7 +485,7 @@
     "series": "standalone"
   },
   {
-    "id": "stabat-mater-scarpa",
+    "id": "stabat-mater",
     "title": "Stabat Mater",
     "author": "Tiziano Scarpa",
     "year": 2008,
@@ -848,7 +848,7 @@
     "series": "standalone"
   },
   {
-    "id": "confidenza-starnone",
+    "id": "confidenza",
     "title": "Confidenza",
     "author": "Domenico Starnone",
     "year": 2019,
@@ -1085,7 +1085,7 @@
     "series": "standalone"
   },
   {
-    "id": "city-baricco",
+    "id": "city",
     "title": "City",
     "author": "Alessandro Baricco",
     "year": 1999,
@@ -1166,7 +1166,7 @@
     "series": "standalone"
   },
   {
-    "id": "un-giorno-perfetto-mazzucco",
+    "id": "un-giorno-perfetto",
     "title": "Un giorno perfetto",
     "author": "Melania Mazzucco",
     "year": 2005,
@@ -1246,7 +1246,7 @@
     "series": "standalone"
   },
   {
-    "id": "invernale-voltolini",
+    "id": "invernale",
     "title": "Invernale",
     "author": "Dario Voltolini",
     "year": 2024,
@@ -1286,48 +1286,8 @@
     "series": "standalone"
   },
   {
-    "id": "on-the-road",
-    "title": "On the Road",
-    "author": "Jack Kerouac",
-    "year": 1957,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "mid_20th_century",
-    "genres": [
-      "literary_fiction",
-      "coming_of_age",
-      "adventure"
-    ],
-    "themes": [
-      "freedom",
-      "identity",
-      "friendship",
-      "youth",
-      "rebellion",
-      "journey",
-      "alienation"
-    ],
-    "mood": [
-      "nostalgic",
-      "intense",
-      "epic"
-    ],
-    "style": [
-      "stream_of_consciousness",
-      "colloquial",
-      "visceral"
-    ],
-    "pacing": "fast",
-    "length": "medium",
-    "narrative_perspective": "first_person",
-    "setting_type": "mixed",
-    "target_audience": "adult",
-    "complexity": "moderate",
-    "series": "standalone"
-  },
-  {
-    "id": "naked-lunch",
-    "title": "Naked Lunch",
+    "id": "pasto-nudo",
+    "title": "Pasto nudo",
     "author": "William S. Burroughs",
     "year": 1959,
     "original_language": "en",
@@ -1366,8 +1326,8 @@
     "series": "standalone"
   },
   {
-    "id": "catch-22",
-    "title": "Catch-22",
+    "id": "comma-22",
+    "title": "Comma 22",
     "author": "Joseph Heller",
     "year": 1961,
     "original_language": "en",
@@ -1407,8 +1367,8 @@
     "series": "standalone"
   },
   {
-    "id": "slaughterhouse-five",
-    "title": "Slaughterhouse-Five",
+    "id": "mattatoio-n-5",
+    "title": "Mattatoio n. 5",
     "author": "Kurt Vonnegut",
     "year": 1969,
     "original_language": "en",
@@ -1448,8 +1408,8 @@
     "series": "standalone"
   },
   {
-    "id": "cats-cradle",
-    "title": "Cat's Cradle",
+    "id": "la-culla-del-gatto",
+    "title": "La culla del gatto",
     "author": "Kurt Vonnegut",
     "year": 1963,
     "original_language": "en",
@@ -1487,8 +1447,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-bell-jar",
-    "title": "The Bell Jar",
+    "id": "la-campana-di-vetro",
+    "title": "La campana di vetro",
     "author": "Sylvia Plath",
     "year": 1963,
     "original_language": "en",
@@ -1527,48 +1487,8 @@
     "series": "standalone"
   },
   {
-    "id": "invisible-man",
-    "title": "Invisible Man",
-    "author": "Ralph Ellison",
-    "year": 1952,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "mid_20th_century",
-    "genres": [
-      "literary_fiction",
-      "coming_of_age"
-    ],
-    "themes": [
-      "race",
-      "identity",
-      "racism",
-      "freedom",
-      "society",
-      "power",
-      "alienation",
-      "self_discovery"
-    ],
-    "mood": [
-      "dark",
-      "intense",
-      "unsettling"
-    ],
-    "style": [
-      "lyrical",
-      "dense",
-      "psychological"
-    ],
-    "pacing": "moderate",
-    "length": "long",
-    "narrative_perspective": "first_person",
-    "setting_type": "historical",
-    "target_audience": "adult",
-    "complexity": "challenging",
-    "series": "standalone"
-  },
-  {
-    "id": "go-tell-it-on-the-mountain",
-    "title": "Go Tell It on the Mountain",
+    "id": "va-e-racconta-al-monte",
+    "title": "Va' e racconta al monte",
     "author": "James Baldwin",
     "year": 1953,
     "original_language": "en",
@@ -1607,8 +1527,8 @@
     "series": "standalone"
   },
   {
-    "id": "another-country",
-    "title": "Another Country",
+    "id": "un-altro-mondo",
+    "title": "Un altro mondo",
     "author": "James Baldwin",
     "year": 1962,
     "original_language": "en",
@@ -1647,48 +1567,8 @@
     "series": "standalone"
   },
   {
-    "id": "to-kill-a-mockingbird",
-    "title": "To Kill a Mockingbird",
-    "author": "Harper Lee",
-    "year": 1960,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "mid_20th_century",
-    "genres": [
-      "literary_fiction",
-      "coming_of_age"
-    ],
-    "themes": [
-      "justice",
-      "racism",
-      "innocence",
-      "class",
-      "community",
-      "courage",
-      "family",
-      "childhood"
-    ],
-    "mood": [
-      "warm",
-      "melancholic",
-      "atmospheric"
-    ],
-    "style": [
-      "accessible",
-      "descriptive",
-      "colloquial"
-    ],
-    "pacing": "moderate",
-    "length": "medium",
-    "narrative_perspective": "first_person",
-    "setting_type": "historical",
-    "target_audience": "adult",
-    "complexity": "accessible",
-    "series": "standalone"
-  },
-  {
-    "id": "the-crying-of-lot-49",
-    "title": "The Crying of Lot 49",
+    "id": "lincanto-del-lotto-49",
+    "title": "L'incanto del lotto 49",
     "author": "Thomas Pynchon",
     "year": 1966,
     "original_language": "en",
@@ -1728,8 +1608,8 @@
     "series": "standalone"
   },
   {
-    "id": "gravitys-rainbow",
-    "title": "Gravity's Rainbow",
+    "id": "larcobaleno-della-gravita",
+    "title": "L'arcobaleno della gravità",
     "author": "Thomas Pynchon",
     "year": 1973,
     "original_language": "en",
@@ -1768,46 +1648,6 @@
     "target_audience": "adult",
     "complexity": "challenging",
     "series": "standalone"
-  },
-  {
-    "id": "rabbit-run",
-    "title": "Rabbit, Run",
-    "author": "John Updike",
-    "year": 1960,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "mid_20th_century",
-    "genres": [
-      "literary_fiction",
-      "contemporary_fiction"
-    ],
-    "themes": [
-      "freedom",
-      "conformity",
-      "marriage",
-      "identity",
-      "society",
-      "alienation",
-      "guilt",
-      "solitude"
-    ],
-    "mood": [
-      "melancholic",
-      "bleak",
-      "atmospheric"
-    ],
-    "style": [
-      "descriptive",
-      "accessible",
-      "psychological"
-    ],
-    "pacing": "moderate",
-    "length": "medium",
-    "narrative_perspective": "third_person",
-    "setting_type": "contemporary",
-    "target_audience": "adult",
-    "complexity": "moderate",
-    "series": "series"
   },
   {
     "id": "rabbit-redux",
@@ -1850,8 +1690,8 @@
     "series": "series"
   },
   {
-    "id": "the-left-hand-of-darkness",
-    "title": "The Left Hand of Darkness",
+    "id": "la-mano-sinistra-delle-tenebre",
+    "title": "La mano sinistra delle tenebre",
     "author": "Ursula K. Le Guin",
     "year": 1969,
     "original_language": "en",
@@ -1890,8 +1730,8 @@
     "series": "series"
   },
   {
-    "id": "the-dispossessed",
-    "title": "The Dispossessed",
+    "id": "i-reietti-dellaltro-pianeta",
+    "title": "I reietti dell'altro pianeta",
     "author": "Ursula K. Le Guin",
     "year": 1974,
     "original_language": "en",
@@ -1931,8 +1771,8 @@
     "series": "series"
   },
   {
-    "id": "song-of-solomon",
-    "title": "Song of Solomon",
+    "id": "la-canzone-di-salomone",
+    "title": "La canzone di Salomone",
     "author": "Toni Morrison",
     "year": 1977,
     "original_language": "en",
@@ -1971,8 +1811,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-bluest-eye",
-    "title": "The Bluest Eye",
+    "id": "gli-occhi-piu-azzurri",
+    "title": "Gli occhi più azzurri",
     "author": "Toni Morrison",
     "year": 1970,
     "original_language": "en",

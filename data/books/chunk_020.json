@@ -1,6 +1,6 @@
 [
   {
-    "id": "half-of-a-yellow-sun-adichie",
+    "id": "meta-di-un-sole-giallo",
     "title": "Metà di un sole giallo",
     "author": "Chimamanda Ngozi Adichie",
     "year": 2006,
@@ -41,7 +41,7 @@
     "series": "standalone"
   },
   {
-    "id": "a-long-way-gone-beah",
+    "id": "un-lungo-cammino",
     "title": "Un lungo cammino",
     "author": "Ishmael Beah",
     "year": 2007,
@@ -82,7 +82,7 @@
     "series": "standalone"
   },
   {
-    "id": "so-long-a-letter-ba",
+    "id": "una-lettera-cosi-lunga",
     "title": "Una lettera così lunga",
     "author": "Mariama Bâ",
     "year": 1979,
@@ -122,7 +122,7 @@
     "series": "standalone"
   },
   {
-    "id": "anthills-of-the-savannah-achebe",
+    "id": "i-formicai-della-savana",
     "title": "I formicai della savana",
     "author": "Chinua Achebe",
     "year": 1987,
@@ -162,7 +162,7 @@
     "series": "standalone"
   },
   {
-    "id": "midaq-alley-mahfouz",
+    "id": "il-vicolo-dei-miracoli",
     "title": "Il vicolo dei miracoli",
     "author": "Naguib Mahfouz",
     "year": 1947,
@@ -202,7 +202,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-map-of-love-soueif",
+    "id": "la-mappa-dellamore",
     "title": "La mappa dell'amore",
     "author": "Ahdaf Soueif",
     "year": 1999,
@@ -243,7 +243,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-blood-of-flowers-amirrezvani",
+    "id": "la-sposa-del-vento",
     "title": "La sposa del vento",
     "author": "Anita Amirrezvani",
     "year": 2007,
@@ -283,7 +283,7 @@
     "series": "standalone"
   },
   {
-    "id": "beirut-blues-hanan-al-shaykh",
+    "id": "beirut-blues",
     "title": "Beirut Blues",
     "author": "Hanan al-Shaykh",
     "year": 1992,
@@ -324,8 +324,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-piano-lesson-campion",
-    "title": "Tirra Lirra by the River",
+    "id": "tirra-lirra-sul-fiume",
+    "title": "Tirra Lirra sul fiume",
     "author": "Jessica Anderson",
     "year": 1978,
     "original_language": "en",
@@ -364,7 +364,7 @@
     "series": "standalone"
   },
   {
-    "id": "voss-patrick-white",
+    "id": "locchio-della-tempesta",
     "title": "L'occhio della tempesta",
     "author": "Patrick White",
     "year": 1973,
@@ -403,7 +403,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-book-thief-zusak",
+    "id": "la-ladra-di-libri",
     "title": "La ladra di libri",
     "author": "Markus Zusak",
     "year": 2005,
@@ -444,7 +444,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-tiger-by-the-tail-rumiz",
+    "id": "il-processo-di-kafka",
     "title": "Il processo di Kafka",
     "author": "Péter Nádas",
     "year": 1986,
@@ -484,7 +484,7 @@
     "series": "standalone"
   },
   {
-    "id": "herta-muller-the-land-of-green-plums",
+    "id": "in-viaggio-su-una-gamba-sola",
     "title": "In viaggio su una gamba sola",
     "author": "Herta Müller",
     "year": 1992,
@@ -523,7 +523,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-tin-drum-grassroots",
+    "id": "la-risata-del-diavolo",
     "title": "La risata del diavolo",
     "author": "Mircea Cărtărescu",
     "year": 1996,
@@ -564,7 +564,7 @@
     "series": "series"
   },
   {
-    "id": "the-last-unicorn-miklosh",
+    "id": "il-libro-dei-ricordi",
     "title": "Il libro dei ricordi",
     "author": "Péter Nádas",
     "year": 1986,
@@ -603,7 +603,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-sorrows-of-belgium-claus",
+    "id": "le-pene-del-belgio",
     "title": "Le pene del Belgio",
     "author": "Hugo Claus",
     "year": 1983,
@@ -644,7 +644,7 @@
     "series": "standalone"
   },
   {
-    "id": "death-ceremony-kazantzakis",
+    "id": "cristo-di-nuovo-in-croce",
     "title": "Cristo di nuovo in croce",
     "author": "Nikos Kazantzakis",
     "year": 1954,
@@ -684,7 +684,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-appointed-hour-andric",
+    "id": "la-cronaca-di-travnik",
     "title": "La cronaca di Travnik",
     "author": "Ivo Andrić",
     "year": 1945,
@@ -724,7 +724,7 @@
     "series": "standalone"
   },
   {
-    "id": "season-of-migration-extra",
+    "id": "allah-nest-pas-oblige",
     "title": "Allah n'est pas obligé",
     "author": "Ahmadou Kourouma",
     "year": 2000,
@@ -765,7 +765,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-no-1-ladies-detective-mccall-smith",
+    "id": "la-prima-detective-del-botswana",
     "title": "La prima detective del Botswana",
     "author": "Alexander McCall Smith",
     "year": 1998,
@@ -806,7 +806,7 @@
     "series": "series"
   },
   {
-    "id": "the-story-of-zahra-al-shaykh",
+    "id": "la-storia-di-zahra",
     "title": "La storia di Zahra",
     "author": "Hanan al-Shaykh",
     "year": 1980,
@@ -846,7 +846,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-patience-stone-rahimi",
+    "id": "la-pietra-della-pazienza",
     "title": "La pietra della pazienza",
     "author": "Atiq Rahimi",
     "year": 2008,
@@ -886,7 +886,7 @@
     "series": "standalone"
   },
   {
-    "id": "mr-gwyn-baricco",
+    "id": "orfani-con-gli-stivali",
     "title": "Orfani con gli stivali",
     "author": "Georgi Gospodinov",
     "year": 2011,
@@ -925,7 +925,7 @@
     "series": "standalone"
   },
   {
-    "id": "your-face-tomorrow-marias",
+    "id": "ferit",
     "title": "Ferit",
     "author": "Ismail Kadare",
     "year": 1978,
@@ -965,7 +965,7 @@
     "series": "standalone"
   },
   {
-    "id": "the-general-of-the-dead-army-kadare",
+    "id": "il-generale-dellarmata-morta",
     "title": "Il generale dell'armata morta",
     "author": "Ismail Kadare",
     "year": 1963,
@@ -1005,7 +1005,7 @@
     "series": "standalone"
   },
   {
-    "id": "solzhenitsyn-one-day",
+    "id": "una-giornata-di-ivan-denisovic",
     "title": "Una giornata di Ivan Denisovič",
     "author": "Aleksandr Solzhenitsyn",
     "year": 1962,
@@ -1045,7 +1045,7 @@
     "series": "standalone"
   },
   {
-    "id": "venedikt-erofeev-moskva",
+    "id": "mosca-petuski",
     "title": "Mosca-Petuški",
     "author": "Venedikt Erofeev",
     "year": 1973,
@@ -1083,5 +1083,811 @@
     "target_audience": "adult",
     "complexity": "moderate",
     "series": "standalone"
+  },
+  {
+    "id": "la-macchia-umana",
+    "title": "La macchia umana",
+    "author": "Philip Roth",
+    "year": 2000,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "identity",
+      "racism",
+      "politics",
+      "memory",
+      "secrets"
+    ],
+    "mood": [
+      "melancholic",
+      "dark"
+    ],
+    "style": [
+      "dense",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "anni-luce",
+    "title": "Anni luce",
+    "author": "James Salter",
+    "year": 1975,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "memory",
+      "loss",
+      "family",
+      "time",
+      "love"
+    ],
+    "mood": [
+      "melancholic",
+      "lyrical"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "ironweed",
+    "title": "Ironweed",
+    "author": "William Kennedy",
+    "year": 1983,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "poverty",
+      "grief",
+      "guilt",
+      "alcoholism",
+      "redemption"
+    ],
+    "mood": [
+      "bleak",
+      "haunting"
+    ],
+    "style": [
+      "lyrical",
+      "stream_of_consciousness"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "il-teatro-di-sabbath",
+    "title": "Il teatro di Sabbath",
+    "author": "Philip Roth",
+    "year": 1995,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "desire",
+      "mortality",
+      "sexuality",
+      "aging",
+      "grief"
+    ],
+    "mood": [
+      "dark",
+      "visceral"
+    ],
+    "style": [
+      "maximalist",
+      "confessional"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "lezioni-di-anatomia",
+    "title": "Lezioni di anatomia",
+    "author": "Philip Roth",
+    "year": 1983,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "art",
+      "creativity",
+      "aging",
+      "illness"
+    ],
+    "mood": [
+      "sardonic",
+      "dark"
+    ],
+    "style": [
+      "psychological",
+      "ironic"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
+  },
+  {
+    "id": "americana",
+    "title": "Americana",
+    "author": "Don DeLillo",
+    "year": 1971,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "consumerism",
+      "alienation",
+      "reality",
+      "society"
+    ],
+    "mood": [
+      "sardonic",
+      "dark"
+    ],
+    "style": [
+      "experimental",
+      "ironic"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "jr",
+    "title": "JR",
+    "author": "William Gaddis",
+    "year": 1975,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire",
+      "postmodern"
+    ],
+    "themes": [
+      "greed",
+      "corruption",
+      "society",
+      "work",
+      "consumerism"
+    ],
+    "mood": [
+      "sardonic",
+      "absurd"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "dialogue_driven"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "le-regole-dellattrazione",
+    "title": "Le regole dell'attrazione",
+    "author": "Bret Easton Ellis",
+    "year": 1987,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "youth",
+      "sexuality",
+      "addiction",
+      "alienation",
+      "identity"
+    ],
+    "mood": [
+      "dark",
+      "sardonic"
+    ],
+    "style": [
+      "non_linear",
+      "fragmented"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "mao-ii",
+    "title": "Mao II",
+    "author": "Don DeLillo",
+    "year": 1991,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "art",
+      "violence",
+      "reality",
+      "identity",
+      "society"
+    ],
+    "mood": [
+      "dark",
+      "contemplative"
+    ],
+    "style": [
+      "dense",
+      "philosophical"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "i-nomi",
+    "title": "I nomi",
+    "author": "Don DeLillo",
+    "year": 1982,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "thriller"
+    ],
+    "themes": [
+      "language",
+      "violence",
+      "identity",
+      "politics",
+      "obsession"
+    ],
+    "mood": [
+      "dark",
+      "mysterious"
+    ],
+    "style": [
+      "dense",
+      "psychological"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "rock-springs",
+    "title": "Rock Springs",
+    "author": "Richard Ford",
+    "year": 1987,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "short_stories"
+    ],
+    "themes": [
+      "poverty",
+      "family",
+      "loneliness",
+      "despair",
+      "hope"
+    ],
+    "mood": [
+      "melancholic",
+      "bleak"
+    ],
+    "style": [
+      "minimalist",
+      "linear"
+    ],
+    "pacing": "medium",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "rural",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "la-scopa-del-sistema",
+    "title": "La scopa del sistema",
+    "author": "David Foster Wallace",
+    "year": 1987,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern"
+    ],
+    "themes": [
+      "identity",
+      "language",
+      "philosophy",
+      "society",
+      "existence"
+    ],
+    "mood": [
+      "absurd",
+      "sardonic"
+    ],
+    "style": [
+      "experimental",
+      "philosophical",
+      "maximalist"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "multiple_pov",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "snow-crash",
+    "title": "Snow Crash",
+    "author": "Neal Stephenson",
+    "year": 1992,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "science_fiction",
+      "dystopia"
+    ],
+    "themes": [
+      "technology",
+      "language",
+      "politics",
+      "identity",
+      "society"
+    ],
+    "mood": [
+      "intense",
+      "sardonic"
+    ],
+    "style": [
+      "accessible",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "long",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "futuristic",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-lamento-di-portnoy",
+    "title": "Il lamento di Portnoy",
+    "author": "Philip Roth",
+    "year": 1969,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "sexuality",
+      "identity",
+      "family",
+      "guilt",
+      "humor"
+    ],
+    "mood": [
+      "sardonic",
+      "humorous"
+    ],
+    "style": [
+      "confessional",
+      "ironic"
+    ],
+    "pacing": "fast",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "il-cinefilo",
+    "title": "Il cinefilo",
+    "author": "Walker Percy",
+    "year": 1961,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "identity",
+      "alienation",
+      "existence",
+      "philosophy",
+      "loneliness"
+    ],
+    "mood": [
+      "contemplative",
+      "melancholic"
+    ],
+    "style": [
+      "philosophical",
+      "ironic"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "un-gioco-e-un-passatempo",
+    "title": "Un gioco e un passatempo",
+    "author": "James Salter",
+    "year": 1967,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction"
+    ],
+    "themes": [
+      "desire",
+      "love",
+      "youth",
+      "sexuality",
+      "memory"
+    ],
+    "mood": [
+      "lyrical",
+      "melancholic"
+    ],
+    "style": [
+      "lyrical",
+      "descriptive"
+    ],
+    "pacing": "slow",
+    "length": "short",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "i-riconoscimenti",
+    "title": "I riconoscimenti",
+    "author": "William Gaddis",
+    "year": 1955,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "postmodern",
+      "satire"
+    ],
+    "themes": [
+      "art",
+      "creativity",
+      "deception",
+      "identity",
+      "religion"
+    ],
+    "mood": [
+      "dark",
+      "sardonic"
+    ],
+    "style": [
+      "maximalist",
+      "experimental",
+      "erudite"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "la-confessione-di-nat-turner",
+    "title": "La confessione di Nat Turner",
+    "author": "William Styron",
+    "year": 1967,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "historical_fiction"
+    ],
+    "themes": [
+      "slavery",
+      "racism",
+      "violence",
+      "religion",
+      "freedom"
+    ],
+    "mood": [
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "lyrical"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "gli-eserciti-della-notte",
+    "title": "Gli eserciti della notte",
+    "author": "Norman Mailer",
+    "year": 1968,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "political"
+    ],
+    "themes": [
+      "politics",
+      "war",
+      "society",
+      "identity",
+      "history"
+    ],
+    "mood": [
+      "intense",
+      "sardonic"
+    ],
+    "style": [
+      "experimental",
+      "confessional"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "qualcosa-e-successo",
+    "title": "Qualcosa è successo",
+    "author": "Joseph Heller",
+    "year": 1974,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "satire"
+    ],
+    "themes": [
+      "alienation",
+      "work",
+      "family",
+      "fear",
+      "society"
+    ],
+    "mood": [
+      "dark",
+      "sardonic"
+    ],
+    "style": [
+      "stream_of_consciousness",
+      "ironic"
+    ],
+    "pacing": "slow",
+    "length": "long",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "challenging",
+    "series": "standalone"
+  },
+  {
+    "id": "il-te-nel-deserto",
+    "title": "Il tè nel deserto",
+    "author": "Paul Bowles",
+    "year": 1949,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "adventure"
+    ],
+    "themes": [
+      "alienation",
+      "identity",
+      "death",
+      "marriage",
+      "exile"
+    ],
+    "mood": [
+      "dark",
+      "atmospheric",
+      "bleak"
+    ],
+    "style": [
+      "descriptive",
+      "immersive"
+    ],
+    "pacing": "slow",
+    "length": "medium",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "mixed",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "qualcuno-volo-sul-nido-del-cuculo",
+    "title": "Qualcuno volò sul nido del cuculo",
+    "author": "Ken Kesey",
+    "year": 1962,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "coming_of_age"
+    ],
+    "themes": [
+      "freedom",
+      "madness",
+      "conformity",
+      "rebellion",
+      "power"
+    ],
+    "mood": [
+      "dark",
+      "intense"
+    ],
+    "style": [
+      "immersive",
+      "accessible"
+    ],
+    "pacing": "medium",
+    "length": "medium",
+    "narrative_perspective": "first_person",
+    "setting_type": "contemporary",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  },
+  {
+    "id": "coniglio-e-ricco",
+    "title": "Coniglio è ricco",
+    "author": "John Updike",
+    "year": 1981,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "late_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "family",
+      "aging",
+      "wealth",
+      "marriage",
+      "class"
+    ],
+    "mood": [
+      "contemplative",
+      "sardonic"
+    ],
+    "style": [
+      "descriptive",
+      "psychological"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_limited",
+    "setting_type": "suburban",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "series"
   }
 ]

@@ -39,7 +39,7 @@
     "series": "standalone"
   },
   {
-    "id": "uno-nessuno-centomila",
+    "id": "uno-nessuno-e-centomila",
     "title": "Uno, nessuno e centomila",
     "author": "Luigi Pirandello",
     "year": 1926,
@@ -727,7 +727,7 @@
     "series": "standalone"
   },
   {
-    "id": "verga-i-malavoglia",
+    "id": "i-malavoglia",
     "title": "I Malavoglia",
     "author": "Giovanni Verga",
     "year": 1881,
@@ -1185,8 +1185,8 @@
     "series": "standalone"
   },
   {
-    "id": "mrs-dalloway",
-    "title": "Mrs Dalloway",
+    "id": "la-signora-dalloway",
+    "title": "La signora Dalloway",
     "author": "Virginia Woolf",
     "year": 1925,
     "original_language": "en",
@@ -1471,8 +1471,8 @@
     "series": "standalone"
   },
   {
-    "id": "white-noise",
-    "title": "White Noise",
+    "id": "rumore-bianco",
+    "title": "Rumore bianco",
     "author": "Don DeLillo",
     "year": 1985,
     "original_language": "en",
@@ -1637,7 +1637,7 @@
     "series": "standalone"
   },
   {
-    "id": "il-vecchio-e-il-bambino",
+    "id": "ne-parliamo-a-gennaio",
     "title": "Ne parliamo a gennaio",
     "author": "Brendan Graham",
     "year": 1997,
@@ -1758,7 +1758,7 @@
     "series": "standalone"
   },
   {
-    "id": "dottor-zivago",
+    "id": "il-dottor-zivago",
     "title": "Il dottor Živago",
     "author": "Boris Pasternak",
     "year": 1957,

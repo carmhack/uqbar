@@ -39,48 +39,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-color-purple",
-    "title": "The Color Purple",
-    "author": "Alice Walker",
-    "year": 1982,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "late_20th_century",
-    "genres": [
-      "literary_fiction",
-      "coming_of_age"
-    ],
-    "themes": [
-      "racism",
-      "feminism",
-      "oppression",
-      "family",
-      "love",
-      "redemption",
-      "identity",
-      "community"
-    ],
-    "mood": [
-      "dark",
-      "hopeful",
-      "intense"
-    ],
-    "style": [
-      "epistolary",
-      "accessible",
-      "visceral"
-    ],
-    "pacing": "moderate",
-    "length": "medium",
-    "narrative_perspective": "first_person",
-    "setting_type": "historical",
-    "target_audience": "adult",
-    "complexity": "accessible",
-    "series": "standalone"
-  },
-  {
-    "id": "humboldts-gift",
-    "title": "Humboldt's Gift",
+    "id": "il-dono-di-humboldt",
+    "title": "Il dono di Humboldt",
     "author": "Saul Bellow",
     "year": 1975,
     "original_language": "en",
@@ -119,8 +79,8 @@
     "series": "standalone"
   },
   {
-    "id": "henderson-the-rain-king",
-    "title": "Henderson the Rain King",
+    "id": "henderson-re-della-pioggia",
+    "title": "Henderson re della pioggia",
     "author": "Saul Bellow",
     "year": 1959,
     "original_language": "en",
@@ -200,7 +160,7 @@
     "series": "standalone"
   },
   {
-    "id": "libra-delillo",
+    "id": "libra",
     "title": "Libra",
     "author": "Don DeLillo",
     "year": 1988,
@@ -241,8 +201,8 @@
     "series": "standalone"
   },
   {
-    "id": "pale-fire",
-    "title": "Pale Fire",
+    "id": "fuoco-pallido",
+    "title": "Fuoco pallido",
     "author": "Vladimir Nabokov",
     "year": 1962,
     "original_language": "en",
@@ -322,8 +282,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-world-according-to-garp",
-    "title": "The World According to Garp",
+    "id": "il-mondo-secondo-garp",
+    "title": "Il mondo secondo Garp",
     "author": "John Irving",
     "year": 1978,
     "original_language": "en",
@@ -362,8 +322,8 @@
     "series": "standalone"
   },
   {
-    "id": "a-prayer-for-owen-meany",
-    "title": "A Prayer for Owen Meany",
+    "id": "una-preghiera-per-owen",
+    "title": "Una preghiera per Owen",
     "author": "John Irving",
     "year": 1989,
     "original_language": "en",
@@ -402,8 +362,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-shining",
-    "title": "The Shining",
+    "id": "shining",
+    "title": "Shining",
     "author": "Stephen King",
     "year": 1977,
     "original_language": "en",
@@ -442,8 +402,8 @@
     "series": "series"
   },
   {
-    "id": "breakfast-of-champions",
-    "title": "Breakfast of Champions",
+    "id": "colazione-con-i-campioni",
+    "title": "Colazione con i campioni",
     "author": "Kurt Vonnegut",
     "year": 1973,
     "original_language": "en",
@@ -483,8 +443,8 @@
     "series": "standalone"
   },
   {
-    "id": "sophies-choice",
-    "title": "Sophie's Choice",
+    "id": "la-scelta-di-sophie",
+    "title": "La scelta di Sophie",
     "author": "William Styron",
     "year": 1979,
     "original_language": "en",
@@ -523,8 +483,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-bonfire-of-the-vanities",
-    "title": "The Bonfire of the Vanities",
+    "id": "il-falo-delle-vanita",
+    "title": "Il falò delle vanità",
     "author": "Tom Wolfe",
     "year": 1987,
     "original_language": "en",
@@ -564,8 +524,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-poisonwood-bible",
-    "title": "The Poisonwood Bible",
+    "id": "la-bibbia-del-veleno",
+    "title": "La Bibbia del veleno",
     "author": "Barbara Kingsolver",
     "year": 1998,
     "original_language": "en",
@@ -605,8 +565,8 @@
     "series": "standalone"
   },
   {
-    "id": "house-of-leaves",
-    "title": "House of Leaves",
+    "id": "casa-di-foglie",
+    "title": "Casa di foglie",
     "author": "Mark Z. Danielewski",
     "year": 2000,
     "original_language": "en",
@@ -646,49 +606,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-kite-runner",
-    "title": "The Kite Runner",
-    "author": "Khaled Hosseini",
-    "year": 2003,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "contemporary",
-    "genres": [
-      "literary_fiction",
-      "historical_fiction",
-      "coming_of_age"
-    ],
-    "themes": [
-      "guilt",
-      "redemption",
-      "friendship",
-      "war",
-      "family",
-      "betrayal",
-      "love",
-      "identity"
-    ],
-    "mood": [
-      "melancholic",
-      "intense",
-      "hopeful"
-    ],
-    "style": [
-      "accessible",
-      "descriptive",
-      "linear"
-    ],
-    "pacing": "moderate",
-    "length": "medium",
-    "narrative_perspective": "first_person",
-    "setting_type": "historical",
-    "target_audience": "adult",
-    "complexity": "accessible",
-    "series": "standalone"
-  },
-  {
-    "id": "the-woman-warrior",
-    "title": "The Woman Warrior",
+    "id": "la-donna-guerriero",
+    "title": "La donna guerriero",
     "author": "Maxine Hong Kingston",
     "year": 1976,
     "original_language": "en",
@@ -728,8 +647,8 @@
     "series": "standalone"
   },
   {
-    "id": "a-lesson-before-dying",
-    "title": "A Lesson Before Dying",
+    "id": "una-lezione-prima-di-morire",
+    "title": "Una lezione prima di morire",
     "author": "Ernest J. Gaines",
     "year": 1993,
     "original_language": "en",
@@ -768,49 +687,8 @@
     "series": "standalone"
   },
   {
-    "id": "interpreter-of-maladies",
-    "title": "Interpreter of Maladies",
-    "author": "Jhumpa Lahiri",
-    "year": 1999,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "late_20th_century",
-    "genres": [
-      "short_stories",
-      "literary_fiction",
-      "contemporary_fiction"
-    ],
-    "themes": [
-      "immigration",
-      "identity",
-      "marriage",
-      "loneliness",
-      "belonging",
-      "family",
-      "love",
-      "community"
-    ],
-    "mood": [
-      "melancholic",
-      "contemplative",
-      "bittersweet"
-    ],
-    "style": [
-      "minimalist",
-      "descriptive",
-      "accessible"
-    ],
-    "pacing": "moderate",
-    "length": "short",
-    "narrative_perspective": "third_person",
-    "setting_type": "mixed",
-    "target_audience": "adult",
-    "complexity": "accessible",
-    "series": "standalone"
-  },
-  {
-    "id": "east-of-eden",
-    "title": "East of Eden",
+    "id": "la-valle-delleden",
+    "title": "La valle dell'Eden",
     "author": "John Steinbeck",
     "year": 1952,
     "original_language": "en",
@@ -849,49 +727,8 @@
     "series": "standalone"
   },
   {
-    "id": "no-country-for-old-men",
-    "title": "No Country for Old Men",
-    "author": "Cormac McCarthy",
-    "year": 2005,
-    "original_language": "en",
-    "author_nationality": "american",
-    "historical_period": "contemporary",
-    "genres": [
-      "crime",
-      "literary_fiction",
-      "thriller"
-    ],
-    "themes": [
-      "evil",
-      "fate",
-      "violence",
-      "mortality",
-      "justice",
-      "freedom",
-      "aging",
-      "society"
-    ],
-    "mood": [
-      "dark",
-      "tense",
-      "bleak"
-    ],
-    "style": [
-      "minimalist",
-      "accessible",
-      "dry"
-    ],
-    "pacing": "fast",
-    "length": "medium",
-    "narrative_perspective": "multiple_pov",
-    "setting_type": "historical",
-    "target_audience": "adult",
-    "complexity": "moderate",
-    "series": "standalone"
-  },
-  {
-    "id": "the-executioners-song",
-    "title": "The Executioner's Song",
+    "id": "la-canzone-del-boia",
+    "title": "La canzone del boia",
     "author": "Norman Mailer",
     "year": 1979,
     "original_language": "en",
@@ -931,8 +768,8 @@
     "series": "standalone"
   },
   {
-    "id": "the-hours",
-    "title": "The Hours",
+    "id": "le-ore",
+    "title": "Le ore",
     "author": "Michael Cunningham",
     "year": 1998,
     "original_language": "en",
@@ -1010,8 +847,8 @@
     "series": "series"
   },
   {
-    "id": "the-known-world",
-    "title": "The Known World",
+    "id": "il-mondo-conosciuto",
+    "title": "Il mondo conosciuto",
     "author": "Edward P. Jones",
     "year": 2003,
     "original_language": "en",
@@ -1050,8 +887,8 @@
     "series": "standalone"
   },
   {
-    "id": "middle-passage-johnson",
-    "title": "Middle Passage",
+    "id": "il-passaggio",
+    "title": "Il passaggio",
     "author": "Charles Johnson",
     "year": 1990,
     "original_language": "en",
@@ -1091,8 +928,8 @@
     "series": "standalone"
   },
   {
-    "id": "a-fable-faulkner",
-    "title": "A Fable",
+    "id": "una-favola",
+    "title": "Una favola",
     "author": "William Faulkner",
     "year": 1954,
     "original_language": "en",
@@ -1132,8 +969,8 @@
     "series": "standalone"
   },
   {
-    "id": "kindred",
-    "title": "Kindred",
+    "id": "legami-di-sangue",
+    "title": "Legami di sangue",
     "author": "Octavia E. Butler",
     "year": 1979,
     "original_language": "en",
@@ -1173,8 +1010,8 @@
     "series": "standalone"
   },
   {
-    "id": "do-androids-dream-of-electric-sheep",
-    "title": "Do Androids Dream of Electric Sheep?",
+    "id": "ma-gli-androidi-sognano-pecore-elettriche",
+    "title": "Ma gli androidi sognano pecore elettriche?",
     "author": "Philip K. Dick",
     "year": 1968,
     "original_language": "en",
@@ -1213,7 +1050,7 @@
     "series": "standalone"
   },
   {
-    "id": "calvino-marcovaldo",
+    "id": "marcovaldo-ovvero-le-stagioni-in-citta",
     "title": "Marcovaldo ovvero Le stagioni in città",
     "author": "Italo Calvino",
     "year": 1963,
@@ -1415,7 +1252,7 @@
     "series": "standalone"
   },
   {
-    "id": "la-storia-morante",
+    "id": "la-storia",
     "title": "La storia",
     "author": "Elsa Morante",
     "year": 1974,
@@ -1694,7 +1531,7 @@
     "series": "standalone"
   },
   {
-    "id": "lalla-romano-le-parole-tra-noi-leggere",
+    "id": "le-parole-tra-noi-leggere",
     "title": "Le parole tra noi leggere",
     "author": "Lalla Romano",
     "year": 1969,
@@ -1735,7 +1572,7 @@
     "series": "standalone"
   },
   {
-    "id": "giovanni-arpino-unalma-persa",
+    "id": "unanima-persa",
     "title": "Un'anima persa",
     "author": "Giovanni Arpino",
     "year": 1966,
@@ -1775,7 +1612,7 @@
     "series": "standalone"
   },
   {
-    "id": "mario-soldati-lettere-da-capri",
+    "id": "le-lettere-da-capri",
     "title": "Le lettere da Capri",
     "author": "Mario Soldati",
     "year": 1954,
@@ -1815,7 +1652,7 @@
     "series": "standalone"
   },
   {
-    "id": "ignazio-silone-il-segreto-di-luca",
+    "id": "il-segreto-di-luca",
     "title": "Il segreto di Luca",
     "author": "Ignazio Silone",
     "year": 1956,
@@ -1854,7 +1691,7 @@
     "series": "standalone"
   },
   {
-    "id": "italo-calvino-ti-con-zero",
+    "id": "ti-con-zero",
     "title": "Ti con zero",
     "author": "Italo Calvino",
     "year": 1967,

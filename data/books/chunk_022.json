@@ -1,0 +1,37 @@
+[
+  {
+    "id": "il-gruppo",
+    "title": "Il gruppo",
+    "author": "Mary McCarthy",
+    "year": 1963,
+    "original_language": "en",
+    "author_nationality": "american",
+    "historical_period": "mid_20th_century",
+    "genres": [
+      "literary_fiction",
+      "contemporary_fiction"
+    ],
+    "themes": [
+      "feminism",
+      "identity",
+      "class",
+      "friendship",
+      "sexuality"
+    ],
+    "mood": [
+      "sardonic",
+      "contemplative"
+    ],
+    "style": [
+      "descriptive",
+      "ironic"
+    ],
+    "pacing": "medium",
+    "length": "long",
+    "narrative_perspective": "third_person_omniscient",
+    "setting_type": "historical",
+    "target_audience": "adult",
+    "complexity": "moderate",
+    "series": "standalone"
+  }
+]
